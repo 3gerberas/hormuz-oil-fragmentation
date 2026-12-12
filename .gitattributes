@@ -1,0 +1,2 @@
+*.ipynb diff=ipynb
+*.zpln filter=nbstripout

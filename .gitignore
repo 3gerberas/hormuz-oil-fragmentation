@@ -1,0 +1,43 @@
+# Data: never committed
+data/raw/
+data/interim/
+data/processed/
+data/frozen/
+
+# Copyrighted papers: local only. The PDFs moved on 2026-10-06 to
+# docs/papers/precedented_papers/ (renamed from quantitative_papers), so this
+# pattern must name the new path. Left at the old path it would silently stop
+# matching and the PDFs would become committable, which copyright forbids.
+docs/papers/precedented_papers/
+
+# Reference reports used as layout templates: local only
+reports/references/
+
+# Environment and secrets
+.venv/
+.env
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# reports/thesis/thesis.pdf is COMMITTED, as of 2026-10-08, so the deliverable
+# is available without a local Typst install.
+# Rebuild it with the pinned timestamp, or every compile rewrites the file:
+#   SOURCE_DATE_EPOCH=1767200400 typst compile --input public=true reports/thesis/main.typ reports/thesis/thesis.pdf
+# A stale PDF beside fresh sources is now possible, so recompile before pushing.
+
+# Run logs: the directory is committed, its contents are not, except the
+# provenance manifest (committed; sha256 per downloaded file),
+# which lives here too (decision log D-012) rather than at data/MANIFEST.csv
+data/log/*
+!data/log/.gitkeep
+!data/log/MANIFEST.csv

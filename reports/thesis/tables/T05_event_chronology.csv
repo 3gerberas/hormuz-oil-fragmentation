@@ -1,0 +1,21 @@
+date,event,source,candidate_break
+2026-02-02,Reference date for a calm market in the independent option-pricing study,Aluigi et al.,no
+2026-02-28,The United States and Israel begin military operations against Iran,"OEF 149, Tchilinguirian",yes
+2026-03,"Platts cuts the Dubai basket from five eligible grades to two, Murban and Oman, as shipping disruption blocks nomination; with Upper Zakum gone the assessment skews higher","OEF 149, Tchilinguirian",no
+2026-03,GCC crude production falls from 19.1 to 11.1 mb/d month on month and exports of crude and products fall 48 per cent,"OEF 149, Fattouh & Economou",no
+2026-03,The Dubai physical premium to the second-month swap peaks as Asian buyers scramble for prompt Gulf barrels,"OEF 149, Tchilinguirian",no
+2026-03,Platts consults on Dubai deliverability and suspends the negative Murban quality adjustment,VERIFY,no
+2026-03-02,An adviser to the IRGC's commander says the Strait is closed and that any ship trying to pass will be set ablaze; the break date this thesis is split on,Al Jazeera,yes
+2026-03-12,Brent front month first settles above $100/bbl,"This thesis, panel_daily",no
+2026-03-31,Brent front month reaches its highest post-break settlement,"This thesis, panel_daily",no
+2026-04,"Only Oman appears in Dubai convergences, setting the benchmark alone","OEF 149, Tchilinguirian",no
+2026-04,The United Arab Emirates leaves OPEC during the conflict,"OEF 149, Tchilinguirian",no
+2026-04,Iran restricts most passage through the Strait again,VERIFY,no
+2026-04-08,Ceasefire and partial reopening; Iran conditions passage on its own coordinated route,"OEF 149, Fattouh & Economou",yes
+2026-04-21,Reference date for a highly stressed market in the independent option-pricing study,Aluigi et al.,no
+2026-05,EIA-estimated closure-related shut-ins peak at 11.2 mb/d,"EIA STEO, July 2026",no
+2026-05-26,Later reference date in the independent option-pricing study,Aluigi et al.,no
+2026-06-18,The United States and Iran sign a memorandum of understanding to end the conflict and open the Strait,"EIA STEO, July 2026",yes
+2026-07-01,Brent front month reaches its lowest post-break settlement,"This thesis, panel_daily",no
+2026-09,Renewed strikes on Gulf energy infrastructure,VERIFY,no
+2026-09-30,"Data cutoff; the thesis analyses a window, not a finished event","This thesis, panel_daily",no

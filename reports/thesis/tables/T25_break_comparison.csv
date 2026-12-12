@@ -1,0 +1,120 @@
+method,spec,frequency,calendar,currency,trim,break_date,ci_lo_date,ci_hi_date,at_range_edge,ci_clipped,supf_rejects_at_m,chronology_date,chronology_days,near_event,ci_holds_event,roll_date,roll_series,roll_days,in_roll_window,window_share
+Bai-Perron,break 1 of 4,Daily,Nulls preserved,USD,0.15,2019-08-01,2019-06-05,2019-09-27,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8370406189555126
+Bai-Perron,break 2 of 4,Daily,Nulls preserved,USD,0.15,2022-03-17,2021-06-04,2022-12-26,false,false,true,2026-02-28,-1444,false,false,2022-03-22,CL=F,-5,true,0.8370406189555126
+Bai-Perron,break 3 of 4,Daily,Nulls preserved,USD,0.15,2023-07-12,2023-03-23,2023-10-31,false,false,true,2026-02-28,-962,false,false,2023-07-20,CL=F,-8,false,0.8370406189555126
+Bai-Perron,break 4 of 4,Daily,Nulls preserved,USD,0.15,2025-06-26,2024-10-23,2026-03-03,true,false,true,2026-02-28,-247,false,true,2025-06-23,CL=F,3,true,0.8370406189555126
+Bai-Perron,break 1 of 5,Daily,Nulls preserved,USD,0.1,2019-08-01,2019-06-18,2019-09-17,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8370406189555126
+Bai-Perron,break 2 of 5,Daily,Nulls preserved,USD,0.1,2022-03-17,2021-09-28,2022-08-29,false,false,true,2026-02-28,-1444,false,false,2022-03-22,CL=F,-5,true,0.8370406189555126
+Bai-Perron,break 3 of 5,Daily,Nulls preserved,USD,0.1,2023-04-04,2022-12-14,2023-07-24,false,false,true,2026-02-28,-1061,false,false,2023-04-03,SC,1,true,0.8370406189555126
+Bai-Perron,break 4 of 5,Daily,Nulls preserved,USD,0.1,2024-12-16,2023-11-24,2026-01-06,false,false,true,2026-02-28,-439,false,false,2024-12-20,CL=F,-4,true,0.8370406189555126
+Bai-Perron,break 5 of 5,Daily,Nulls preserved,USD,0.1,2025-11-24,2025-09-26,2026-01-14,false,false,true,2026-02-28,-96,false,false,2025-11-20,CL=F,4,true,0.8370406189555126
+Bai-Perron,break 1 of 5,Daily,Nulls preserved,USD,0.05,2019-08-01,2019-06-27,2019-09-05,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8370406189555126
+Bai-Perron,break 2 of 5,Daily,Nulls preserved,USD,0.05,2020-10-30,2019-03-06,2022-06-27,false,false,true,2026-02-28,-1947,false,false,2020-10-30,BZ=F,0,true,0.8370406189555126
+Bai-Perron,break 3 of 5,Daily,Nulls preserved,USD,0.05,2022-10-19,2022-06-21,2023-02-16,false,false,true,2026-02-28,-1228,false,false,2022-10-20,CL=F,-1,true,0.8370406189555126
+Bai-Perron,break 4 of 5,Daily,Nulls preserved,USD,0.05,2023-04-04,2023-02-21,2023-05-22,false,false,true,2026-02-28,-1061,false,false,2023-04-03,SC,1,true,0.8370406189555126
+Bai-Perron,break 5 of 5,Daily,Nulls preserved,USD,0.05,2026-03-17,2026-01-22,2026-05-06,false,false,true,2026-03-02,15,true,true,2026-03-20,CL=F,-3,true,0.8370406189555126
+Bai-Perron,break 1 of 4,Daily,Nulls preserved,CNY,0.15,2019-08-01,2019-07-01,2019-09-03,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8370406189555126
+Bai-Perron,break 2 of 4,Daily,Nulls preserved,CNY,0.15,2022-02-18,2021-08-10,2022-08-22,false,false,true,2026-02-28,-1471,false,false,2022-02-22,CL=F,-4,true,0.8370406189555126
+Bai-Perron,break 3 of 4,Daily,Nulls preserved,CNY,0.15,2023-06-26,2023-04-17,2023-08-28,false,false,true,2026-02-28,-978,false,false,2023-06-30,BZ=F,-4,true,0.8370406189555126
+Bai-Perron,break 4 of 4,Daily,Nulls preserved,CNY,0.15,2025-06-26,2025-01-07,2025-12-08,true,false,true,2026-02-28,-247,false,false,2025-06-23,CL=F,3,true,0.8370406189555126
+Bai-Perron,break 1 of 5,Daily,Nulls preserved,CNY,0.1,2019-08-01,2019-07-11,2019-08-22,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8370406189555126
+Bai-Perron,break 2 of 5,Daily,Nulls preserved,CNY,0.1,2022-02-22,2021-11-23,2022-05-23,false,false,true,2026-02-28,-1467,false,false,2022-02-22,CL=F,0,true,0.8370406189555126
+Bai-Perron,break 3 of 5,Daily,Nulls preserved,CNY,0.1,2023-04-04,2023-02-09,2023-06-01,false,false,true,2026-02-28,-1061,false,false,2023-04-03,SC,1,true,0.8370406189555126
+Bai-Perron,break 4 of 5,Daily,Nulls preserved,CNY,0.1,2024-07-01,2023-08-08,2025-05-22,false,false,true,2026-02-28,-607,false,false,2024-07-01,SC,0,true,0.8370406189555126
+Bai-Perron,break 5 of 5,Daily,Nulls preserved,CNY,0.1,2025-11-26,2025-10-24,2025-12-29,false,false,true,2026-02-28,-94,false,false,2025-11-28,BZ=F,-2,true,0.8370406189555126
+Bai-Perron,break 1 of 5,Daily,Nulls preserved,CNY,0.05,2019-08-01,2019-07-12,2019-08-21,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8370406189555126
+Bai-Perron,break 2 of 5,Daily,Nulls preserved,CNY,0.05,2022-02-22,2021-11-26,2022-05-18,false,false,true,2026-02-28,-1467,false,false,2022-02-22,CL=F,0,true,0.8370406189555126
+Bai-Perron,break 3 of 5,Daily,Nulls preserved,CNY,0.05,2023-04-04,2023-02-13,2023-05-30,false,false,true,2026-02-28,-1061,false,false,2023-04-03,SC,1,true,0.8370406189555126
+Bai-Perron,break 4 of 5,Daily,Nulls preserved,CNY,0.05,2024-07-01,2023-07-17,2025-06-16,false,false,true,2026-02-28,-607,false,false,2024-07-01,SC,0,true,0.8370406189555126
+Bai-Perron,break 5 of 5,Daily,Nulls preserved,CNY,0.05,2026-01-08,2025-12-11,2026-02-03,false,false,true,2026-02-28,-51,true,false,2026-01-05,SC,3,false,0.8370406189555126
+Bai-Perron,break 1 of 4,Daily,"Nulls preserved, day dropped",USD,0.15,2019-08-01,2019-06-24,2019-09-10,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8369617803580067
+Bai-Perron,break 2 of 4,Daily,"Nulls preserved, day dropped",USD,0.15,2022-03-17,2021-07-07,2022-11-24,false,false,true,2026-02-28,-1444,false,false,2022-03-22,CL=F,-5,true,0.8369617803580067
+Bai-Perron,break 3 of 4,Daily,"Nulls preserved, day dropped",USD,0.15,2023-07-12,2023-03-20,2023-11-03,false,false,true,2026-02-28,-962,false,false,2023-07-20,CL=F,-8,false,0.8369617803580067
+Bai-Perron,break 4 of 4,Daily,"Nulls preserved, day dropped",USD,0.15,2025-06-26,2024-10-17,2026-03-09,true,false,true,2026-02-28,-247,false,true,2025-06-23,CL=F,3,true,0.8369617803580067
+Bai-Perron,break 1 of 5,Daily,"Nulls preserved, day dropped",USD,0.1,2019-08-01,2019-07-01,2019-09-03,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8369617803580067
+Bai-Perron,break 2 of 5,Daily,"Nulls preserved, day dropped",USD,0.1,2022-03-17,2021-10-19,2022-08-15,false,false,true,2026-02-28,-1444,false,false,2022-03-22,CL=F,-5,true,0.8369617803580067
+Bai-Perron,break 3 of 5,Daily,"Nulls preserved, day dropped",USD,0.1,2023-04-04,2022-12-08,2023-07-28,false,false,true,2026-02-28,-1061,false,false,2023-04-03,SC,1,true,0.8369617803580067
+Bai-Perron,break 4 of 5,Daily,"Nulls preserved, day dropped",USD,0.1,2024-12-16,2023-11-21,2026-01-09,false,false,true,2026-02-28,-439,false,false,2024-12-20,CL=F,-4,true,0.8369617803580067
+Bai-Perron,break 5 of 5,Daily,"Nulls preserved, day dropped",USD,0.1,2025-11-24,2025-09-25,2026-01-15,false,false,true,2026-02-28,-96,false,false,2025-11-20,CL=F,4,true,0.8369617803580067
+Bai-Perron,break 1 of 5,Daily,"Nulls preserved, day dropped",USD,0.05,2018-08-23,2018-03-26,2019-03-19,true,true,true,2026-02-28,-2746,false,false,2018-08-21,CL=F,2,true,0.8369617803580067
+Bai-Perron,break 2 of 5,Daily,"Nulls preserved, day dropped",USD,0.05,2019-08-01,2019-07-05,2019-08-28,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8369617803580067
+Bai-Perron,break 3 of 5,Daily,"Nulls preserved, day dropped",USD,0.05,2022-09-22,2022-07-08,2022-12-13,false,false,true,2026-02-28,-1255,false,false,2022-09-20,CL=F,2,true,0.8369617803580067
+Bai-Perron,break 4 of 5,Daily,"Nulls preserved, day dropped",USD,0.05,2023-04-04,2023-02-20,2023-05-23,false,false,true,2026-02-28,-1061,false,false,2023-04-03,SC,1,true,0.8369617803580067
+Bai-Perron,break 5 of 5,Daily,"Nulls preserved, day dropped",USD,0.05,2026-03-17,2026-01-20,2026-05-08,false,false,true,2026-03-02,15,true,true,2026-03-20,CL=F,-3,true,0.8369617803580067
+Bai-Perron,break 1 of 4,Daily,"Nulls preserved, day dropped",CNY,0.15,2019-08-01,2019-06-28,2019-09-04,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8369617803580067
+Bai-Perron,break 2 of 4,Daily,"Nulls preserved, day dropped",CNY,0.15,2022-02-22,2021-06-15,2022-10-31,false,false,true,2026-02-28,-1467,false,false,2022-02-22,CL=F,0,true,0.8369617803580067
+Bai-Perron,break 3 of 4,Daily,"Nulls preserved, day dropped",CNY,0.15,2023-06-26,2023-03-10,2023-10-10,false,false,true,2026-02-28,-978,false,false,2023-06-30,BZ=F,-4,true,0.8369617803580067
+Bai-Perron,break 4 of 4,Daily,"Nulls preserved, day dropped",CNY,0.15,2025-06-26,2024-10-21,2026-03-05,true,false,true,2026-02-28,-247,false,true,2025-06-23,CL=F,3,true,0.8369617803580067
+Bai-Perron,break 1 of 5,Daily,"Nulls preserved, day dropped",CNY,0.1,2019-08-01,2019-07-16,2019-08-19,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8369617803580067
+Bai-Perron,break 2 of 5,Daily,"Nulls preserved, day dropped",CNY,0.1,2022-02-22,2021-11-24,2022-05-20,false,false,true,2026-02-28,-1467,false,false,2022-02-22,CL=F,0,true,0.8369617803580067
+Bai-Perron,break 3 of 5,Daily,"Nulls preserved, day dropped",CNY,0.1,2023-04-04,2023-02-01,2023-06-09,false,false,true,2026-02-28,-1061,false,false,2023-04-03,SC,1,true,0.8369617803580067
+Bai-Perron,break 4 of 5,Daily,"Nulls preserved, day dropped",CNY,0.1,2024-07-01,2023-09-01,2025-04-23,false,false,true,2026-02-28,-607,false,false,2024-07-01,SC,0,true,0.8369617803580067
+Bai-Perron,break 5 of 5,Daily,"Nulls preserved, day dropped",CNY,0.1,2025-11-24,2025-10-21,2025-12-26,false,false,true,2026-02-28,-96,false,false,2025-11-20,CL=F,4,true,0.8369617803580067
+Bai-Perron,break 1 of 5,Daily,"Nulls preserved, day dropped",CNY,0.05,2018-08-24,2018-05-14,2018-12-13,false,false,true,2026-02-28,-2745,false,false,2018-08-21,CL=F,3,true,0.8369617803580067
+Bai-Perron,break 2 of 5,Daily,"Nulls preserved, day dropped",CNY,0.05,2019-08-01,2019-07-19,2019-08-14,false,false,true,2026-02-28,-2403,false,false,2019-08-01,BZ=F,0,true,0.8369617803580067
+Bai-Perron,break 3 of 5,Daily,"Nulls preserved, day dropped",CNY,0.05,2022-02-22,2021-11-30,2022-05-16,false,false,true,2026-02-28,-1467,false,false,2022-02-22,CL=F,0,true,0.8369617803580067
+Bai-Perron,break 4 of 5,Daily,"Nulls preserved, day dropped",CNY,0.05,2023-04-04,2023-02-24,2023-05-17,false,false,true,2026-02-28,-1061,false,false,2023-04-03,SC,1,true,0.8369617803580067
+Bai-Perron,break 5 of 5,Daily,"Nulls preserved, day dropped",CNY,0.05,2026-01-16,2025-12-10,2026-03-02,false,false,true,2026-02-28,-43,true,true,2026-01-20,CL=F,-4,true,0.8369617803580067
+Bai-Perron,break 1 of 4,Weekly,Nulls preserved,USD,0.15,2019-08-05,2019-04-01,2019-12-09,true,false,true,2026-02-28,-2399,false,false,2019-08-01,BZ=F,4,true,0.8118811881188119
+Bai-Perron,break 2 of 4,Weekly,Nulls preserved,USD,0.15,2020-11-02,2020-02-24,2021-07-19,true,false,true,2026-02-28,-1944,false,false,2020-11-02,SC,0,true,0.8118811881188119
+Bai-Perron,break 3 of 4,Weekly,Nulls preserved,USD,0.15,2023-07-03,2023-02-27,2023-11-06,false,false,true,2026-02-28,-971,false,false,2023-07-03,SC,0,true,0.8118811881188119
+Bai-Perron,break 4 of 4,Weekly,Nulls preserved,USD,0.15,2025-07-07,2024-10-28,2026-03-16,true,false,true,2026-02-28,-236,false,true,2025-07-01,SC,6,true,0.8118811881188119
+Bai-Perron,break 1 of 4,Weekly,Nulls preserved,USD,0.1,2019-06-24,2019-03-25,2019-09-16,true,false,true,2026-02-28,-2441,false,false,2019-06-20,CL=F,4,true,0.8118811881188119
+Bai-Perron,break 2 of 4,Weekly,Nulls preserved,USD,0.1,2020-04-20,2019-10-21,2020-10-19,true,false,true,2026-02-28,-2140,false,false,2020-04-20,CL=F,0,true,0.8118811881188119
+Bai-Perron,break 3 of 4,Weekly,Nulls preserved,USD,0.1,2023-07-03,2023-02-20,2023-11-13,false,false,true,2026-02-28,-971,false,false,2023-07-03,SC,0,true,0.8118811881188119
+Bai-Perron,break 4 of 4,Weekly,Nulls preserved,USD,0.1,2025-12-01,2025-08-18,2026-03-23,true,false,true,2026-02-28,-89,false,true,2025-12-01,SC,0,true,0.8118811881188119
+Bai-Perron,break 1 of 4,Weekly,Nulls preserved,USD,0.05,2019-08-05,2019-06-10,2019-09-30,false,false,true,2026-02-28,-2399,false,false,2019-08-01,BZ=F,4,true,0.8118811881188119
+Bai-Perron,break 2 of 4,Weekly,Nulls preserved,USD,0.05,2020-04-20,2019-12-23,2020-08-10,false,false,true,2026-02-28,-2140,false,false,2020-04-20,CL=F,0,true,0.8118811881188119
+Bai-Perron,break 3 of 4,Weekly,Nulls preserved,USD,0.05,2023-07-03,2023-02-27,2023-11-06,false,false,true,2026-02-28,-971,false,false,2023-07-03,SC,0,true,0.8118811881188119
+Bai-Perron,break 4 of 4,Weekly,Nulls preserved,USD,0.05,2026-03-30,2026-02-02,2026-05-25,false,false,true,2026-04-08,-9,true,true,2026-04-01,BZ=F,-2,true,0.8118811881188119
+Bai-Perron,break 1 of 4,Weekly,Nulls preserved,CNY,0.15,2019-08-05,2019-06-10,2019-09-30,false,false,true,2026-02-28,-2399,false,false,2019-08-01,BZ=F,4,true,0.8118811881188119
+Bai-Perron,break 2 of 4,Weekly,Nulls preserved,CNY,0.15,2021-01-11,2020-08-17,2021-06-28,false,false,true,2026-02-28,-1874,false,false,2021-01-20,CL=F,-9,false,0.8118811881188119
+Bai-Perron,break 3 of 4,Weekly,Nulls preserved,CNY,0.15,2023-06-12,2023-04-03,2023-08-14,false,false,true,2026-02-28,-992,false,false,2023-06-20,CL=F,-8,true,0.8118811881188119
+Bai-Perron,break 4 of 4,Weekly,Nulls preserved,CNY,0.15,2025-07-07,2025-02-10,2025-11-24,true,false,true,2026-02-28,-236,false,false,2025-07-01,SC,6,true,0.8118811881188119
+Bai-Perron,break 1 of 4,Weekly,Nulls preserved,CNY,0.1,2019-08-05,2019-06-17,2019-09-23,false,false,true,2026-02-28,-2399,false,false,2019-08-01,BZ=F,4,true,0.8118811881188119
+Bai-Perron,break 2 of 4,Weekly,Nulls preserved,CNY,0.1,2021-01-11,2020-09-07,2021-05-31,false,false,true,2026-02-28,-1874,false,false,2021-01-20,CL=F,-9,false,0.8118811881188119
+Bai-Perron,break 3 of 4,Weekly,Nulls preserved,CNY,0.1,2023-06-12,2023-04-17,2023-07-31,false,false,true,2026-02-28,-992,false,false,2023-06-20,CL=F,-8,true,0.8118811881188119
+Bai-Perron,break 4 of 4,Weekly,Nulls preserved,CNY,0.1,2025-12-01,2025-10-13,2026-01-19,true,false,true,2026-02-28,-89,false,false,2025-12-01,SC,0,true,0.8118811881188119
+Bai-Perron,break 1 of 4,Weekly,Nulls preserved,CNY,0.05,2019-08-05,2019-06-24,2019-09-16,false,false,true,2026-02-28,-2399,false,false,2019-08-01,BZ=F,4,true,0.8118811881188119
+Bai-Perron,break 2 of 4,Weekly,Nulls preserved,CNY,0.05,2021-01-11,2020-09-14,2021-05-24,false,false,true,2026-02-28,-1874,false,false,2021-01-20,CL=F,-9,false,0.8118811881188119
+Bai-Perron,break 3 of 4,Weekly,Nulls preserved,CNY,0.05,2023-06-12,2023-04-17,2023-07-31,false,false,true,2026-02-28,-992,false,false,2023-06-20,CL=F,-8,true,0.8118811881188119
+Bai-Perron,break 4 of 4,Weekly,Nulls preserved,CNY,0.05,2026-03-23,2026-02-09,2026-04-27,false,false,true,2026-04-08,-16,true,true,2026-03-20,CL=F,3,true,0.8118811881188119
+Bai-Perron,break 1 of 4,Weekly,"Nulls preserved, day dropped",USD,0.15,2019-08-05,2019-06-03,2019-10-14,false,false,true,2026-02-28,-2399,false,false,2019-08-01,BZ=F,4,true,0.8114143920595533
+Bai-Perron,break 2 of 4,Weekly,"Nulls preserved, day dropped",USD,0.15,2022-02-28,2021-03-08,2023-02-13,false,false,true,2026-02-28,-1461,false,false,2022-02-28,BZ=F,0,true,0.8114143920595533
+Bai-Perron,break 3 of 4,Weekly,"Nulls preserved, day dropped",USD,0.15,2023-07-03,2023-02-06,2023-11-27,false,false,true,2026-02-28,-971,false,false,2023-07-03,SC,0,true,0.8114143920595533
+Bai-Perron,break 4 of 4,Weekly,"Nulls preserved, day dropped",USD,0.15,2025-07-07,2024-07-15,2026-06-29,true,false,true,2026-02-28,-236,false,true,2025-07-01,SC,6,true,0.8114143920595533
+Bai-Perron,break 1 of 4,Weekly,"Nulls preserved, day dropped",USD,0.1,2019-08-05,2019-07-01,2019-09-09,false,false,true,2026-02-28,-2399,false,false,2019-08-01,BZ=F,4,true,0.8114143920595533
+Bai-Perron,break 2 of 4,Weekly,"Nulls preserved, day dropped",USD,0.1,2022-02-28,2021-08-09,2022-09-05,false,false,true,2026-02-28,-1461,false,false,2022-02-28,BZ=F,0,true,0.8114143920595533
+Bai-Perron,break 3 of 4,Weekly,"Nulls preserved, day dropped",USD,0.1,2023-07-03,2023-04-10,2023-09-18,false,false,true,2026-02-28,-971,false,false,2023-07-03,SC,0,true,0.8114143920595533
+Bai-Perron,break 4 of 4,Weekly,"Nulls preserved, day dropped",USD,0.1,2025-11-24,2025-09-01,2026-02-09,false,false,true,2026-02-28,-96,false,false,2025-11-20,CL=F,4,true,0.8114143920595533
+Bai-Perron,break 1 of 5,Weekly,"Nulls preserved, day dropped",USD,0.05,2018-08-27,2018-04-02,2019-01-28,true,false,true,2026-02-28,-2742,false,false,2018-08-31,BZ=F,-4,true,0.8114143920595533
+Bai-Perron,break 2 of 5,Weekly,"Nulls preserved, day dropped",USD,0.05,2019-08-05,2019-07-08,2019-09-02,false,false,true,2026-02-28,-2399,false,false,2019-08-01,BZ=F,4,true,0.8114143920595533
+Bai-Perron,break 3 of 5,Weekly,"Nulls preserved, day dropped",USD,0.05,2022-10-24,2022-08-15,2022-12-19,false,false,true,2026-02-28,-1223,false,false,2022-10-20,CL=F,4,true,0.8114143920595533
+Bai-Perron,break 4 of 5,Weekly,"Nulls preserved, day dropped",USD,0.05,2023-04-10,2023-03-06,2023-05-22,false,false,true,2026-02-28,-1055,false,false,2023-04-03,SC,7,true,0.8114143920595533
+Bai-Perron,break 5 of 5,Weekly,"Nulls preserved, day dropped",USD,0.05,2026-03-23,2026-01-26,2026-05-18,false,false,true,2026-04-08,-16,true,true,2026-03-20,CL=F,3,true,0.8114143920595533
+Bai-Perron,break 1 of 4,Weekly,"Nulls preserved, day dropped",CNY,0.15,2019-08-05,2019-06-17,2019-09-23,false,false,true,2026-02-28,-2399,false,false,2019-08-01,BZ=F,4,true,0.8114143920595533
+Bai-Perron,break 2 of 4,Weekly,"Nulls preserved, day dropped",CNY,0.15,2022-02-28,2021-04-26,2022-12-19,false,false,true,2026-02-28,-1461,false,false,2022-02-28,BZ=F,0,true,0.8114143920595533
+Bai-Perron,break 3 of 4,Weekly,"Nulls preserved, day dropped",CNY,0.15,2023-06-26,2023-02-20,2023-10-30,false,false,true,2026-02-28,-978,false,false,2023-06-30,BZ=F,-4,true,0.8114143920595533
+Bai-Perron,break 4 of 4,Weekly,"Nulls preserved, day dropped",CNY,0.15,2025-07-07,2024-09-09,2026-04-27,true,false,true,2026-02-28,-236,false,true,2025-07-01,SC,6,true,0.8114143920595533
+Bai-Perron,break 1 of 5,Weekly,"Nulls preserved, day dropped",CNY,0.1,2019-08-05,2019-07-08,2019-09-02,false,false,true,2026-02-28,-2399,false,false,2019-08-01,BZ=F,4,true,0.8114143920595533
+Bai-Perron,break 2 of 5,Weekly,"Nulls preserved, day dropped",CNY,0.1,2022-02-28,2021-10-11,2022-07-18,false,false,true,2026-02-28,-1461,false,false,2022-02-28,BZ=F,0,true,0.8114143920595533
+Bai-Perron,break 3 of 5,Weekly,"Nulls preserved, day dropped",CNY,0.1,2023-04-10,2022-12-26,2023-07-17,false,false,true,2026-02-28,-1055,false,false,2023-04-03,SC,7,true,0.8114143920595533
+Bai-Perron,break 4 of 5,Weekly,"Nulls preserved, day dropped",CNY,0.1,2024-07-01,2022-12-19,2026-01-05,false,false,true,2026-02-28,-607,false,false,2024-07-01,SC,0,true,0.8114143920595533
+Bai-Perron,break 5 of 5,Weekly,"Nulls preserved, day dropped",CNY,0.1,2025-11-24,2025-09-22,2026-01-19,false,false,true,2026-02-28,-96,false,false,2025-11-20,CL=F,4,true,0.8114143920595533
+Bai-Perron,break 1 of 5,Weekly,"Nulls preserved, day dropped",CNY,0.05,2018-08-27,2018-04-09,2019-01-21,true,false,true,2026-02-28,-2742,false,false,2018-08-31,BZ=F,-4,true,0.8114143920595533
+Bai-Perron,break 2 of 5,Weekly,"Nulls preserved, day dropped",CNY,0.05,2019-08-05,2019-07-15,2019-08-26,false,false,true,2026-02-28,-2399,false,false,2019-08-01,BZ=F,4,true,0.8114143920595533
+Bai-Perron,break 3 of 5,Weekly,"Nulls preserved, day dropped",CNY,0.05,2022-02-28,2021-10-25,2022-07-04,false,false,true,2026-02-28,-1461,false,false,2022-02-28,BZ=F,0,true,0.8114143920595533
+Bai-Perron,break 4 of 5,Weekly,"Nulls preserved, day dropped",CNY,0.05,2023-04-10,2023-02-06,2023-06-19,false,false,true,2026-02-28,-1055,false,false,2023-04-03,SC,7,true,0.8114143920595533
+Bai-Perron,break 5 of 5,Weekly,"Nulls preserved, day dropped",CNY,0.05,2026-02-09,2025-12-22,2026-04-20,false,false,true,2026-02-28,-19,true,true,2026-02-02,SC,7,false,0.8114143920595533
+Gregory-Hansen,C ADF*,Daily,Nulls preserved,USD,,2020-04-15,,,,,,2026-02-28,-2145,false,,2020-04-20,CL=F,-5,true,0.8370406189555126
+Gregory-Hansen,CT ADF*,Daily,Nulls preserved,USD,,2020-04-15,,,,,,2026-02-28,-2145,false,,2020-04-20,CL=F,-5,true,0.8370406189555126
+Gregory-Hansen,CS ADF*,Daily,Nulls preserved,USD,,2020-06-24,,,,,,2026-02-28,-2075,false,,2020-06-22,CL=F,2,true,0.8370406189555126
+Gregory-Hansen,C ADF*,Weekly,Nulls preserved,USD,,2019-07-29,,,,,,2026-02-28,-2406,false,,2019-08-01,BZ=F,-3,true,0.8118811881188119
+Gregory-Hansen,CT ADF*,Weekly,Nulls preserved,USD,,2019-07-29,,,,,,2026-02-28,-2406,false,,2019-08-01,BZ=F,-3,true,0.8118811881188119
+Gregory-Hansen,CS ADF*,Weekly,Nulls preserved,USD,,2019-07-29,,,,,,2026-02-28,-2406,false,,2019-08-01,BZ=F,-3,true,0.8118811881188119
+Gregory-Hansen,C Zt*,Daily,Nulls preserved,USD,,2019-08-02,,,,,,2026-02-28,-2402,false,,2019-08-01,BZ=F,1,true,0.8370406189555126
+Gregory-Hansen,CT Zt*,Daily,Nulls preserved,USD,,2019-08-02,,,,,,2026-02-28,-2402,false,,2019-08-01,BZ=F,1,true,0.8370406189555126
+Gregory-Hansen,CS Zt*,Daily,Nulls preserved,USD,,2019-08-02,,,,,,2026-02-28,-2402,false,,2019-08-01,BZ=F,1,true,0.8370406189555126
+Gregory-Hansen,C Zt*,Weekly,Nulls preserved,USD,,2020-05-11,,,,,,2026-02-28,-2119,false,,2020-05-06,SC,5,false,0.8118811881188119
+Gregory-Hansen,CT Zt*,Weekly,Nulls preserved,USD,,2020-05-11,,,,,,2026-02-28,-2119,false,,2020-05-06,SC,5,false,0.8118811881188119
+Gregory-Hansen,CS Zt*,Weekly,Nulls preserved,USD,,2022-07-18,,,,,,2026-02-28,-1321,false,,2022-07-20,CL=F,-2,true,0.8118811881188119

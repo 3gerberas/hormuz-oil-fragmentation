@@ -1,0 +1,17 @@
+series,window,quantity,n,mean,sd,skew,excess_kurtosis,jarque_bera,jb_p
+Brent,pre-war,log level,1921,4.2505,0.2637,-1.303,3.254,1391.0,< 0.001
+Brent,pre-war,log return,1920,0.0,0.026,-1.286,18.891,29079.9,< 0.001
+Brent,post-break,log level,147,4.5415,0.1215,-0.473,-0.497,7.0,0.030
+Brent,post-break,log return,146,0.002,0.0425,-0.975,2.005,47.6,< 0.001
+WTI,pre-war,log level,1920,4.1798,0.2866,-1.523,5.144,2859.1,< 0.001
+WTI,pre-war,log return,1918,0.0003,0.0306,0.079,25.827,53307.4,< 0.001
+WTI,post-break,log level,147,4.482,0.1187,-0.383,-0.502,5.1,0.077
+WTI,post-break,log return,146,0.0016,0.0432,-0.744,2.411,48.8,< 0.001
+"Shanghai SC, USD",pre-war,log level,1921,4.2446,0.2572,-0.96,1.114,394.5,< 0.001
+"Shanghai SC, USD",pre-war,log return,1920,0.0,0.0224,-0.25,4.601,1713.6,< 0.001
+"Shanghai SC, USD",post-break,log level,147,4.5073,0.1593,-0.119,-0.31,0.9,0.626
+"Shanghai SC, USD",post-break,log return,146,0.0023,0.038,-0.045,1.186,8.6,0.014
+"Shanghai SC, CNY",pre-war,log level,1921,6.1753,0.2628,-0.908,0.735,307.4,< 0.001
+"Shanghai SC, CNY",pre-war,log return,1920,0.0,0.0222,-0.221,4.923,1954.9,< 0.001
+"Shanghai SC, CNY",post-break,log level,147,6.4225,0.1602,-0.135,-0.43,1.6,0.455
+"Shanghai SC, CNY",post-break,log return,146,0.0021,0.0384,-0.044,1.212,9.0,0.011

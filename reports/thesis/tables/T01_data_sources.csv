@@ -1,0 +1,8 @@
+series,role,instrument,series_id,vendor,first_obs,last_obs,observations,unit
+Brent,System variable,"Futures, NYMEX Brent Last Day Financial",BZ=F,yfinance,2018-03-01,2026-09-30,2161,trading days
+WTI,System variable,"Futures, NYMEX light sweet front month",CL=F,yfinance,2018-03-01,2026-09-30,2160,trading days
+Shanghai SC,System variable,"Futures, INE, every listed contract",SC_ALL,akshare,2018-03-26,2026-09-30,41135,contract-days
+"Shanghai SC, main contract",Cross-check only (D-009),"Futures, INE main contract",SC0,akshare,2018-03-26,2026-09-30,2068,trading days
+CNY per USD,Currency conversion,"Exchange rate, noon New York",DEXCHUS,FRED,2018-03-01,2026-09-30,2145,business days
+"Brent, spot",Robustness only,Spot assessment,DCOILBRENTEU,FRED,2018-03-01,2026-09-30,2174,business days
+"WTI, spot",Robustness only,Spot assessment,DCOILWTICO,FRED,2018-03-01,2026-09-30,2146,business days

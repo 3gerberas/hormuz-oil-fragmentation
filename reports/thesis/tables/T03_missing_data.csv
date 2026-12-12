@@ -1,0 +1,32 @@
+series,reason,days
+Brent,Good Friday,9
+Brent,Labor Day,9
+Brent,Memorial Day,9
+Brent,Christmas Day,8
+Brent,Independence Day,8
+Brent,Martin Luther King Jr. Day,8
+Brent,Washington's Birthday,8
+Brent,New Year's Day,7
+Brent,Thanksgiving Day,7
+Brent,Juneteenth National Independence Day,5
+Brent,Unexplained,1
+SC,Spring Festival,43
+SC,National Day,40
+SC,Labor Day,26
+SC,Qingming Festival,12
+SC,Dragon Boat Festival,11
+SC,Mid-Autumn Festival,11
+SC,New Year's Day,10
+SC,Exchange closure adjacent to a holiday,1
+SC,Unexplained,1
+WTI,Good Friday,9
+WTI,Labor Day,9
+WTI,Memorial Day,9
+WTI,Christmas Day,8
+WTI,Independence Day,8
+WTI,Martin Luther King Jr. Day,8
+WTI,Thanksgiving Day,8
+WTI,Washington's Birthday,8
+WTI,New Year's Day,7
+WTI,Juneteenth National Independence Day,5
+WTI,Unexplained,1

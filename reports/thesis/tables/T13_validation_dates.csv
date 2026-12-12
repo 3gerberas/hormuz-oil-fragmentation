@@ -1,0 +1,29 @@
+method,frequency,calendar,currency,trim,breaks,nearest_date,distance_days,near,ci_lo,ci_hi,holds,reps,null_share,null_se,found_share,found_se,found_median_abs_error,found_holds_share,removed,statistic,specs,near_share,covered_share,placebo_share
+Bai-Perron,Daily,Nulls preserved,USD,0.15,4,2022-03-17,21,true,2021-06-04,2022-12-26,true,1000,0.157,0.0115043904663,0.655,0.0150324648677,21.0,0.998473282443,1,,,,,
+Bai-Perron,Daily,Nulls preserved,USD,0.1,5,2022-03-17,21,true,2021-09-28,2022-08-29,true,1000,0.152,0.0113532374237,0.671,0.0148579608291,22.0,0.974664679583,1,,,,,
+Bai-Perron,Daily,Nulls preserved,USD,0.05,5,2022-10-19,237,false,2022-06-21,2023-02-16,false,1000,0.059,0.00745110730026,0.06,0.00750999334221,35.5,0.983333333333,0,,,,,
+Bai-Perron,Daily,Nulls preserved,CNY,0.15,4,2022-02-18,-6,true,2021-08-10,2022-08-22,true,,,,,,,,,,,,,
+Bai-Perron,Daily,Nulls preserved,CNY,0.1,5,2022-02-22,-2,true,2021-11-23,2022-05-23,true,,,,,,,,,,,,,
+Bai-Perron,Daily,Nulls preserved,CNY,0.05,5,2022-02-22,-2,true,2021-11-26,2022-05-18,true,,,,,,,,,,,,,
+Bai-Perron,Daily,"Nulls preserved, day dropped",USD,0.15,4,2022-03-17,21,true,2021-07-07,2022-11-24,true,,,,,,,,,,,,,
+Bai-Perron,Daily,"Nulls preserved, day dropped",USD,0.1,5,2022-03-17,21,true,2021-10-19,2022-08-15,true,,,,,,,,,,,,,
+Bai-Perron,Daily,"Nulls preserved, day dropped",USD,0.05,5,2022-09-22,210,false,2022-07-08,2022-12-13,false,,,,,,,,,,,,,
+Bai-Perron,Daily,"Nulls preserved, day dropped",CNY,0.15,4,2022-02-22,-2,true,2021-06-15,2022-10-31,true,,,,,,,,,,,,,
+Bai-Perron,Daily,"Nulls preserved, day dropped",CNY,0.1,5,2022-02-22,-2,true,2021-11-24,2022-05-20,true,,,,,,,,,,,,,
+Bai-Perron,Daily,"Nulls preserved, day dropped",CNY,0.05,5,2022-02-22,-2,true,2021-11-30,2022-05-16,true,,,,,,,,,,,,,
+Bai-Perron,Weekly,Nulls preserved,USD,0.15,4,2020-11-02,-479,false,2020-02-24,2021-07-19,false,1000,0.033,0.00564898220921,0.021,0.00453420334789,17.0,1.0,0,,,,,
+Bai-Perron,Weekly,Nulls preserved,USD,0.1,4,2023-07-03,494,false,2023-02-20,2023-11-13,false,1000,0.018,0.00420428352993,0.023,0.00474035863622,38.0,1.0,0,,,,,
+Bai-Perron,Weekly,Nulls preserved,USD,0.05,4,2023-07-03,494,false,2023-02-27,2023-11-06,false,1000,0.021,0.00453420334789,0.026,0.00503229569878,28.0,1.0,0,,,,,
+Bai-Perron,Weekly,Nulls preserved,CNY,0.15,4,2021-01-11,-409,false,2020-08-17,2021-06-28,false,,,,,,,,,,,,,
+Bai-Perron,Weekly,Nulls preserved,CNY,0.1,4,2021-01-11,-409,false,2020-09-07,2021-05-31,false,,,,,,,,,,,,,
+Bai-Perron,Weekly,Nulls preserved,CNY,0.05,4,2021-01-11,-409,false,2020-09-14,2021-05-24,false,,,,,,,,,,,,,
+Bai-Perron,Weekly,"Nulls preserved, day dropped",USD,0.15,4,2022-02-28,4,true,2021-03-08,2023-02-13,true,,,,,,,,,,,,,
+Bai-Perron,Weekly,"Nulls preserved, day dropped",USD,0.1,4,2022-02-28,4,true,2021-08-09,2022-09-05,true,,,,,,,,,,,,,
+Bai-Perron,Weekly,"Nulls preserved, day dropped",USD,0.05,5,2022-10-24,242,false,2022-08-15,2022-12-19,false,,,,,,,,,,,,,
+Bai-Perron,Weekly,"Nulls preserved, day dropped",CNY,0.15,4,2022-02-28,4,true,2021-04-26,2022-12-19,true,,,,,,,,,,,,,
+Bai-Perron,Weekly,"Nulls preserved, day dropped",CNY,0.1,5,2022-02-28,4,true,2021-10-11,2022-07-18,true,,,,,,,,,,,,,
+Bai-Perron,Weekly,"Nulls preserved, day dropped",CNY,0.05,5,2022-02-28,4,true,2021-10-25,2022-07-04,true,,,,,,,,,,,,,
+Gregory-Hansen,Daily,,,,,2022-07-19,145,,,,,,,,,,,,,ADF*,60,0.0,0.196132596685,1.0
+Gregory-Hansen,Daily,,,,,2022-08-02,159,,,,,,,,,,,,,Zt*,60,0.0,0.191298342541,1.0
+Gregory-Hansen,Weekly,,,,,2022-08-29,186,,,,,,,,,,,,,ADF*,60,0.0,0.253521126761,1.0
+Gregory-Hansen,Weekly,,,,,2022-07-18,144,,,,,,,,,,,,,Zt*,60,0.0,0.172535211268,1.0

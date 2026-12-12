@@ -1,0 +1,82 @@
+table,quantity,series,specification,ours,published,places,reproduced,grid
+Sample,rows through the event day,all,common days,1514.0,1514.0,0,true,false
+Sample,rows after it,all,common days,939.0,939.0,0,true,false
+Sample,rows in all,all,common days,2453.0,2453.0,0,true,false
+Table 2,"ADF, level",Brent,7 lags,-2.38531254926,-2.385,3,true,false
+Table 2,"PP, level",Brent,7 lags,-2.04521279711,-2.045,3,true,false
+Table 2,"KPSS, level",Brent,7 lags,2.44786048206,2.448,3,true,false
+Table 2,"ADF, difference",Brent,7 lags,-12.4653388223,-12.465,3,true,false
+Table 2,"PP, difference",Brent,7 lags,-40.7492278412,-40.749,3,true,false
+Table 2,"KPSS, difference",Brent,7 lags,0.0733973235051,0.073,3,true,false
+Table 2,"ADF, level",USD/EUR,7 lags,-2.2110841408,-2.211,3,true,false
+Table 2,"PP, level",USD/EUR,7 lags,-2.35722714614,-2.357,3,true,false
+Table 2,"KPSS, level",USD/EUR,7 lags,3.0321315048,3.032,3,true,false
+Table 2,"ADF, difference",USD/EUR,7 lags,-14.4853242143,-14.485,3,true,false
+Table 2,"PP, difference",USD/EUR,7 lags,-37.0697449448,-37.075,3,false,false
+Table 2,"KPSS, difference",USD/EUR,7 lags,0.104418245483,0.104,3,true,false
+Table 2,"ADF, level",Gold,7 lags,-2.01929725468,-2.019,3,true,false
+Table 2,"PP, level",Gold,7 lags,-2.12542945756,-2.125,3,true,false
+Table 2,"KPSS, level",Gold,7 lags,3.85935503705,3.859,3,true,false
+Table 2,"ADF, difference",Gold,7 lags,-14.5729551833,-14.573,3,true,false
+Table 2,"PP, difference",Gold,7 lags,-37.7161444883,-37.716,3,true,false
+Table 2,"KPSS, difference",Gold,7 lags,0.0795774657218,0.08,3,true,false
+Table 3,trace,r <= 0,"constant, 2 lagged differences",35.6656001744,35.666,3,true,false
+Table 3,trace,r <= 1,"constant, 2 lagged differences",14.0508667134,14.051,3,true,false
+Table 3,trace,r <= 2,"constant, 2 lagged differences",5.63104497275,5.631,3,true,false
+Table 3,5% critical value,r <= 0,"constant, 2 lagged differences",29.7961,31.52,3,false,false
+Table 3,5% critical value,r <= 1,"constant, 2 lagged differences",15.4943,17.95,3,false,false
+Table 3,5% critical value,r <= 2,"constant, 2 lagged differences",3.8415,8.18,3,false,false
+Table 4,alpha,Brent,"constant, 0 lagged differences",-0.00492264447966,-0.0119,4,false,true
+Table 4,alpha,USD/EUR,"constant, 0 lagged differences",-0.000108335264618,-0.0004,4,false,true
+Table 4,alpha,Gold,"constant, 0 lagged differences",-0.00297590759083,-0.0012,4,false,true
+Table 4,beta,Brent,"constant, 0 lagged differences",1.0,1.0,4,true,true
+Table 4,beta,USD/EUR,"constant, 0 lagged differences",0.75443271377,-2.4418,4,false,true
+Table 4,beta,Gold,"constant, 0 lagged differences",4.9606100179,1.5337,4,false,true
+Table 4,alpha,Brent,"constant, 1 lagged differences",-0.00327989729569,-0.0119,4,false,true
+Table 4,alpha,USD/EUR,"constant, 1 lagged differences",-0.000264413278831,-0.0004,4,false,true
+Table 4,alpha,Gold,"constant, 1 lagged differences",-0.00297221521788,-0.0012,4,false,true
+Table 4,beta,Brent,"constant, 1 lagged differences",1.0,1.0,4,true,true
+Table 4,beta,USD/EUR,"constant, 1 lagged differences",1.32885923328,-2.4418,4,false,true
+Table 4,beta,Gold,"constant, 1 lagged differences",5.16040335298,1.5337,4,false,true
+Table 4,alpha,Brent,"constant, 2 lagged differences",-0.00105899787034,-0.0119,4,false,false
+Table 4,alpha,USD/EUR,"constant, 2 lagged differences",-0.00028145378116,-0.0004,4,false,false
+Table 4,alpha,Gold,"constant, 2 lagged differences",-0.00278679185638,-0.0012,4,false,false
+Table 4,beta,Brent,"constant, 2 lagged differences",1.0,1.0,4,true,false
+Table 4,beta,USD/EUR,"constant, 2 lagged differences",1.9083060471,-2.4418,4,false,false
+Table 4,beta,Gold,"constant, 2 lagged differences",5.5443447199,1.5337,4,false,false
+Table 4,alpha,Brent,"constant, 3 lagged differences",-0.00199746185812,-0.0119,4,false,true
+Table 4,alpha,USD/EUR,"constant, 3 lagged differences",-0.000436880034778,-0.0004,4,true,true
+Table 4,alpha,Gold,"constant, 3 lagged differences",-0.00287963230279,-0.0012,4,false,true
+Table 4,beta,Brent,"constant, 3 lagged differences",1.0,1.0,4,true,true
+Table 4,beta,USD/EUR,"constant, 3 lagged differences",1.75161091574,-2.4418,4,false,true
+Table 4,beta,Gold,"constant, 3 lagged differences",5.26314296441,1.5337,4,false,true
+Table 4,alpha,Brent,"constant, 4 lagged differences",-0.00355874280843,-0.0119,4,false,true
+Table 4,alpha,USD/EUR,"constant, 4 lagged differences",-0.000561700649006,-0.0004,4,false,true
+Table 4,alpha,Gold,"constant, 4 lagged differences",-0.00309365534132,-0.0012,4,false,true
+Table 4,beta,Brent,"constant, 4 lagged differences",1.0,1.0,4,true,true
+Table 4,beta,USD/EUR,"constant, 4 lagged differences",1.29220268349,-2.4418,4,false,true
+Table 4,beta,Gold,"constant, 4 lagged differences",4.82551672486,1.5337,4,false,true
+Table 4,alpha,Brent,"constant, 5 lagged differences",-0.00414426337301,-0.0119,4,false,true
+Table 4,alpha,USD/EUR,"constant, 5 lagged differences",-0.00070131199541,-0.0004,4,false,true
+Table 4,alpha,Gold,"constant, 5 lagged differences",-0.00326019049425,-0.0012,4,false,true
+Table 4,beta,Brent,"constant, 5 lagged differences",1.0,1.0,4,true,true
+Table 4,beta,USD/EUR,"constant, 5 lagged differences",1.2121825101,-2.4418,4,false,true
+Table 4,beta,Gold,"constant, 5 lagged differences",4.46151638141,1.5337,4,false,true
+Table 4,alpha,Brent,"constant, 6 lagged differences",-0.00740234573878,-0.0119,4,false,true
+Table 4,alpha,USD/EUR,"constant, 6 lagged differences",-0.000878963499138,-0.0004,4,false,true
+Table 4,alpha,Gold,"constant, 6 lagged differences",-0.00329984608422,-0.0012,4,false,true
+Table 4,beta,Brent,"constant, 6 lagged differences",1.0,1.0,4,true,true
+Table 4,beta,USD/EUR,"constant, 6 lagged differences",0.807244771633,-2.4418,4,false,true
+Table 4,beta,Gold,"constant, 6 lagged differences",3.89718705997,1.5337,4,false,true
+Table 4,alpha,Brent,"constant, 7 lagged differences",-0.00579705064751,-0.0119,4,false,true
+Table 4,alpha,USD/EUR,"constant, 7 lagged differences",-0.000766890512202,-0.0004,4,false,true
+Table 4,alpha,Gold,"constant, 7 lagged differences",-0.0033252445641,-0.0012,4,false,true
+Table 4,beta,Brent,"constant, 7 lagged differences",1.0,1.0,4,true,true
+Table 4,beta,USD/EUR,"constant, 7 lagged differences",0.980944098147,-2.4418,4,false,true
+Table 4,beta,Gold,"constant, 7 lagged differences",4.13949844931,1.5337,4,false,true
+Table 4,alpha,Brent,"constant, 8 lagged differences",-0.0119267706648,-0.0119,4,true,true
+Table 4,alpha,USD/EUR,"constant, 8 lagged differences",-0.000770679196542,-0.0004,4,false,true
+Table 4,alpha,Gold,"constant, 8 lagged differences",-0.00325684314413,-0.0012,4,false,true
+Table 4,beta,Brent,"constant, 8 lagged differences",1.0,1.0,4,true,true
+Table 4,beta,USD/EUR,"constant, 8 lagged differences",-0.153027401175,-2.4418,4,false,true
+Table 4,beta,Gold,"constant, 8 lagged differences",3.42942964367,1.5337,4,false,true
