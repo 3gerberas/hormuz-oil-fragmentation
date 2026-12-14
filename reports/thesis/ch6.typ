@@ -624,13 +624,13 @@ WTI in dollars, a mixed system that the trace test mostly finds full rank, it is
 significant in #num("reconcile_yuan_sc") of #num("reconcile_yuan_runs") runs; the
 exceptions are runs of the weekly cell that holds the day, and runs of the weekly
 short-sample cell with the thesis's calendar at fewer than two lagged differences.
-At three lagged differences, as in the study of Di et al., the weekly cell that holds
+At three lagged differences, as in the study of #cite(<di2021shanghai>, form: "prose"), the weekly cell that holds
 the day gives a $p$-value for Shanghai of #num("reconcile_k3_p_sc_kept", digits: 2)
 (for WTI #num("reconcile_k3_p_wti_kept", digits: 4)), and without the day
 #num("reconcile_k3_p_sc_dropped", digits: 3) (for WTI
 #num("reconcile_k3_p_wti_dropped", digits: 2)): the same split.
 
-A last check puts the model closer to the study of Di et al. The padded daily rows
+A last check puts the model closer to the study of #cite(<di2021shanghai>, form: "prose"). The padded daily rows
 of the short sample number #num("reconcile_di_n"), as in that study, though not
 necessarily on the same days. On them, with
 two cointegrating relations and up to three lagged differences, the likelihood-ratio
@@ -642,7 +642,7 @@ other two does, which is the reverse of the pattern they report. Neither the ran
 the lag order explains the disagreement. In the cells at the headline order
 neither Brent nor WTI adjusts significantly in #num("reconcile_others_cells") of
 the #num("reconcile_cells"). WTI adjusts in the two daily cells on the short
-sample, as Di et al. found, and Brent in neither, although its $p$-value is at the line in one; both adjust in the daily cell on the
+sample, as #cite(<di2021shanghai>, form: "prose") found, and Brent in neither, although its $p$-value is at the line in one; both adjust in the daily cell on the
 replication sample that holds the day, and WTI in the weekly one.
 
 // The bootstrap at the block length: the cells below 5 per cent are all daily (T23).
@@ -657,7 +657,7 @@ ruled out. On the asymptotic test, in this system of three series in dollar pric
 frequency, the sample, the calendar, the rank or the lag order makes Shanghai stop
 adjusting once the one day is dealt with. Logarithms and yuan add a few weekly
 runs in which it does not, listed above. What remains is what the data held here
-do not allow: the other series of the study of Di et al., such as the OPEC basket and
+do not allow: the other series of the study of #cite(<di2021shanghai>, form: "prose"), such as the OPEC basket and
 Dubai, which are not in the archive and for which a free daily source was not
 available to this thesis. At the block length set in advance, which is read first, the bootstrap puts Shanghai's adjustment below
 5 per cent in #num("reconcile_boot_sig") of the #num("reconcile_boot_cells") cells, all of them daily: in no weekly

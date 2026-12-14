@@ -62,7 +62,7 @@ imposes a different obligation on the pipeline.
 | **Q2** | Has Shanghai's adjustment coefficient $\alpha_{SC}$ fallen towards zero? | **Formal, falsifiable** | FFR: $0.419$ (se $0.121$) | Estimate pre and post **separately** — a full-sample fit assumes the stability under test; carry a standard error on every estimate |
 | **Q2b** | Did the no-arbitrage band widen, and is the spread a partial unit root inside it? | **Formal**, via bootstrap CIs | Fattouh: \$11.70–13.30/bbl for physical pairs | Report **every** delay $m$, lag and trimming searched, not the winner; a widening claim needs non-overlapping 90% CIs |
 | **Q1** | Did the cointegrating rank fall? | **Descriptive only** | FFR: $r = 1$ | Label it descriptive in the output itself, and publish the Reinsel–Ahn-corrected statistic alongside the raw one |
-| **Q3** | How much did cross-hedge basis risk rise for an Asian refiner? | Applied payoff | Di et al.: HE $0.109$ Brent/Shengli vs $0.359$ SC/Shengli | Carry a **second return convention** — roll-gap-adjusted — in the same repository as the unadjusted levels |
+| **Q3** | How much did cross-hedge basis risk rise for an Asian refiner? | Applied payoff | Zhang et al. (2021): HE $0.109$ Brent/Shengli vs $0.359$ SC/Shengli | Carry a **second return convention** — roll-gap-adjusted — in the same repository as the unadjusted levels |
 
 Q1 is descriptive because Johansen asymptotics cannot be trusted on roughly 140
 post-break daily observations; Liao & Wang (2026) report power of 0.252 at

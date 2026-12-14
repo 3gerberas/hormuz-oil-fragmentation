@@ -4612,3 +4612,12 @@ of Shanghai puts the pre-war threshold 16 per cent above the dollar one and the 
 **Why.** The band claim appears in five places and has to read the same in all of them. The counts restricted to delays where linearity is rejected are computed in Typst from the band tables the chapters already load, so no stage is rerun and no number is typed.
 
 **Cost.** The thesis says less in favour of a wider band. The low findings (126, mostly long sentences and drifting terms) are applied only where they sit in a sentence that is being changed anyway.
+
+### Errata (2026-12-14)
+
+- Chapter 6, Reconciling the Adjustment Estimates, typed "Di et al." four times for the paper that
+  `refs.bib` and Crossref (DOI 10.1016/j.energy.2021.120050) give as Zhang, Di and Farnoosh (2021),
+  and that every `#cite` in the thesis renders as "Zhang et al. (2021)". A reader saw two names for one
+  paper. The four are now `#cite(<di2021shanghai>, form: "prose")`. The bibliography key and the code's
+  `di_` names keep the old label: renaming them would change fingerprinted sources and numbers keys
+  after the freeze.

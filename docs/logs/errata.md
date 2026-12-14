@@ -98,6 +98,7 @@ wrong. "Shipped value" means the number a reader would have seen.
 | 2026-12-12 | Whole-thesis review (V4): Chapter 7 said the arm that keeps every row is reported beside the headline; for the measures of risk it was not, and three readings change in it | "reported beside it" | three readings named | D-094 |
 | 2026-12-12 | Whole-thesis review (V5): Chapter 4 said an Atlantic gap carries the contract's last settlement; it carries the previous Shanghai row's value, which differs on 19 February 2024 | last settlement | previous Shanghai row | D-094 |
 | 2026-12-12 | Whole-thesis review (V6): Chapter 4 called the FRED spot series robustness comparisons; no stage uses them | "robustness comparison" | archived, unused | D-094 |
+| 2026-12-14 | Chapter 6 typed "Di et al." four times for Zhang, Di and Farnoosh (2021), cited everywhere else as "Zhang et al. (2021)" | "Di et al." | "Zhang et al. (2021)" | D-094 Errata |
 
 ### The pattern, which is the reason this section exists
 
