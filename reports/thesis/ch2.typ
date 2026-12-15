@@ -17,7 +17,7 @@
 = Background <ch-background>
 
 This chapter sets out the background on which the rest of the thesis builds. It first describes
-the closure of the Strait of Hormuz in 2026, then the three benchmarks the thesis compares, Brent,
+the closure of the Strait of Hormuz in 2026. Next come the three benchmarks the thesis compares, Brent,
 WTI and Shanghai crude, and the futures contracts through which they trade, including how the
 prices of successive contracts are joined into one series. It then explains what it means for two
 markets to be integrated, and the statistical ideas used to judge every estimate. The models of the
@@ -29,7 +29,7 @@ closes with returns, hedging and the measures of risk used in @ch-risk.
 
 === The Strait of Hormuz and Its Oil Trade
 
-Oil loaded inside the Persian Gulf has only one way out to the open sea, and that way is the
+Oil loaded inside the Persian Gulf has only one way out by sea, and that way is the
 Strait of Hormuz. The Strait lies between Oman and Iran and connects the Persian Gulf with the
 Gulf of Oman and the Arabian Sea. It is deep and wide enough for the largest crude oil tankers
 in the world. A tanker loading at a terminal inside the Gulf must therefore pass through it to
@@ -314,7 +314,7 @@ relation between prices. The difficulty is that the prices of traded goods wande
 practical question is therefore whether the gap between two of them stays within bounds, however
 far each price drifts. Two walkers joined by an elastic cord can wander anywhere, but never far
 from each other, since the further apart they stray the harder the cord pulls. The relation that holds between the prices on average over the long run is the weak form,
-$y_(1t) = a + b thin y_(2t)$, and the amount by which the first price departs from it is the
+$y_(1t) = a + b thin y_(2t)$. The amount by which the first price departs from it is the
 spread
 $ s_t = y_(1t) - a - b thin y_(2t). $
 A positive spread means that the first price is above the relation, a negative one that it is
@@ -882,9 +882,9 @@ series that is stationary around a single break.
 
 == Cointegration and the Vector Error-Correction Model <sec-cointegration>
 
-This section sets out cointegration as the statistical form of a long-run price relation: what a
-cointegrating relation and the cointegrating rank are, how a gap between series is corrected and how
-fast, the vector error-correction model that estimates this, the Johansen trace test for the rank,
+This section sets out cointegration as the statistical form of a long-run price relation. It defines a
+cointegrating relation and the cointegrating rank, and explains how a gap between series is corrected and how
+fast. It then covers the vector error-correction model that estimates this, the Johansen trace test for the rank,
 restrictions on the model, the residual-based tests, and how the fitted model is checked.
 
 === Cointegrating Relations and Common Stochastic Trends
@@ -948,8 +948,8 @@ $ h = (ln 2) / abs(ln abs(1 + rho)). $
 A short half-life describes a gap that closes quickly, a long one a gap that lingers. The half-life
 is measured in the interval of the data, so a daily and a weekly half-life are compared only after
 conversion. Its confidence interval comes from the interval for $rho$ (@sec-inference) through
-$abs(1 + rho)$, on which the half-life rises steadily: its ends are the half-lives at the smallest
-and the largest $abs(1 + rho)$ in the interval, and an interval that contains $rho = -1$ has a
+$abs(1 + rho)$, on which the half-life rises steadily. The ends of the half-life interval are therefore the half-lives at the smallest
+and the largest $abs(1 + rho)$ in the interval for $rho$, and an interval that contains $rho = -1$ has a
 lower end of zero. Where that interval reaches $rho = 0$ or $rho = -2$, the gap does not shrink at
 all, and the half-life has no upper end.
 
@@ -1083,8 +1083,8 @@ the whole path at once.
 A structural break is a lasting change, at some date, in the relationship a model describes: the
 weights, the constant, the adjustment coefficients or the mean of the gap take one value before the
 date and another after it. A single dramatic day is not a break. A jump that fades within days
-leaves the relationship as it was, whereas a break changes the rule the series follow from then on,
-much as a change of address alters a daily route for good while a road closed for one day does not. A model estimated across a break blends two regimes and describes neither. This
+leaves the relationship as it was, whereas a break changes the rule the series follow from then on.
+In the same way, a change of address alters a daily route for good, and a road closed for one day does not. A model estimated across a break blends two regimes and describes neither. This
 section sets out, in turn, the tests for a break at a known date and at an unknown date, the test of
 cointegration that allows one shift, the search for several breaks in a mean, and the critical
 values that a persistent series needs.
@@ -1109,8 +1109,8 @@ the difference. Anything else that changed near the date would produce the same 
 
 === Break Tests at an Unknown Date
 
-Often no event fixes the date, and the test must search for it. An F statistic $F(lambda)$, which compares
-the fit with and without a break, much as the LR test of @sec-inference does, is computed for every
+Often no event fixes the date, and the test must search for it. An F statistic $F(lambda)$ compares
+the fit with and without a break, much as the LR test of @sec-inference does. It is computed for every
 candidate break fraction $lambda$, the share of the sample that lies before the
 candidate date, and the largest value is taken, with its date,
 $ F_"sup" = max_(lambda in [lambda_0, 1 - lambda_0]) F(lambda), $
@@ -1199,8 +1199,8 @@ statistics is the 5 per cent critical value.
 
 The same experiment answers a second question: how often the search places a break near a given date
 by chance. Series are generated with no change at that date, keeping the persistence of the data and
-any breaks the data had before that date. The share of them in which the chosen partition, the division of the sample into regimes that the
-search selects, has a break within a set
+any breaks the data had before that date. The chosen partition is the division of the sample into regimes that the
+search selects. The share of the generated series in which the chosen partition has a break within a set
 window of the date is the false-alarm rate, the counterpart of an alarm that sounds with no fire.
 Set beside the share found when the mean does move at the date, it says how much a break found there
 is worth (@sec-bootstrap).
@@ -1281,7 +1281,7 @@ $Theta$ is trimmed so that each regime has enough observations to be estimated. 
 between two percentiles of the size of the lagged spread, such as the 10th and 90th, since a
 candidate near either extreme would leave almost no observations on one side of it. Because the
 grid follows the spread, a spread that ranges more widely moves the grid further out and can move the
-estimate with it, with no change in what arbitrage costs, which is one reason the threshold is not a measure of
+estimate with it, with no change in what arbitrage costs. That is one reason the threshold is not a measure of
 those costs. The search is repeated at every
 delay.
 
@@ -1325,7 +1325,7 @@ band.
 === Bootstrap Intervals for the Threshold
 
 An estimated threshold is uncertain, and an interval says how uncertain. The interval is a bootstrap
-percentile interval of the kind described in @sec-bootstrap: new series
+percentile interval of the kind described in @sec-bootstrap. New series
 are simulated from the fitted model, the threshold is re-estimated on each, and the range that holds
 the central 90 per cent of the estimates is the interval. A wide interval means that the estimate
 moves a good deal from one simulated sample to the next, and a narrow one that it hardly moves.
@@ -1414,7 +1414,7 @@ $r^h_t$ for the holder, and the upper tail for the refiner.
 A hedge removes risk only to the extent that the futures price moves with the price of the
 exposure. The gap between the two prices is the basis. When the exposure is the very asset that
 the contract delivers, the basis narrows as the contract nears expiry, and little risk remains.
-When the futures are on a different asset, the hedge is a cross-hedge, and the basis can move for
+When the futures are on a different asset, the hedge is a cross-hedge. The basis of a cross-hedge can move for
 reasons of its own: a change in the relative supply of the two goods, in the cost of moving one to
 the market of the other, or in the premium for quality. The part of the exposure's movement that
 the futures do not follow is called basis risk. Cross-hedging therefore depends directly on how
@@ -1463,8 +1463,8 @@ A hedge reduces risk, but it does not say how bad a bad day can be. Two measures
 question by looking at the tail of the distribution of returns. The value at risk (VaR) at a
 confidence level $c$ is the loss exceeded on only a share $1 - c$ of days. At 95 per cent it is the
 loss exceeded on one day in twenty. The expected shortfall (ES) is the average loss on those days.
-For the holder, whose loss lies in the lower tail, with $Q_(1 - c)$ the $(1 - c)$-quantile of the return, the value below which that share of returns
-falls,
+Let $Q_(1 - c)$ be the $(1 - c)$-quantile of the return, the value below which that share of returns
+falls. For the holder, whose loss lies in the lower tail,
 $ "VaR"_c = -Q_(1 - c)(r), quad "ES"_c = -E[r | r <= -"VaR"_c]. $
 For the refiner the same measures are read on the upper tail, with the sign of every return
 reversed. Both are in units of return. Multiplied by the value of the position, they become a loss

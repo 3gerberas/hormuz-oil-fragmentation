@@ -99,6 +99,10 @@ wrong. "Shipped value" means the number a reader would have seen.
 | 2026-12-12 | Whole-thesis review (V5): Chapter 4 said an Atlantic gap carries the contract's last settlement; it carries the previous Shanghai row's value, which differs on 19 February 2024 | last settlement | previous Shanghai row | D-094 |
 | 2026-12-12 | Whole-thesis review (V6): Chapter 4 called the FRED spot series robustness comparisons; no stage uses them | "robustness comparison" | archived, unused | D-094 |
 | 2026-12-14 | Chapter 6 typed "Di et al." four times for Zhang, Di and Farnoosh (2021), cited everywhere else as "Zhang et al. (2021)" | "Di et al." | "Zhang et al. (2021)" | D-094 Errata |
+| 2026-12-15 | Review of the PDF (H1): the abstract credited the count of delays at which the band claim stands to "the rule fixed in advance"; that count also needs the reliability condition added later. Written by the correction of 12 December. Chapters 1, 6 and 8 were right | 8 under the rule fixed in advance | 8 with the added condition (9 under the rule alone) | D-096 |
+| 2026-12-15 | Review of the PDF: Chapter 7 introduced the readings of the arm that keeps every row as holding "only with the roll rows dropped"; the numbers were right | readings with the roll rows dropped | readings with every row kept | D-096 |
+| 2026-12-15 | Review of the PDF: Chapter 7 cited Table 7.3 for the hedge ratios, and its column "Pre-war ratio" holds effectiveness | hedge ratios | effectiveness | D-096 |
+| 2026-12-15 | Review of the PDF: Chapter 6 announced "four checks" of the headline and gave five, and cited a rank table that does not exist | four; "the rank table above" | five; the count of ranks in the text | D-096 |
 
 ### The pattern, which is the reason this section exists
 

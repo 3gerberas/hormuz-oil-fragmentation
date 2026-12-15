@@ -8,13 +8,13 @@
 
 = Methodology <ch-methods>
 
-This chapter sets out the methods and the rules fixed before they were applied: the order of integration and
-the decision rules (@sec-rules), the Johansen system and its restriction tests (@sec-vecm-method), the break
+This chapter sets out the methods and the rules fixed before they were applied. It covers the order of
+integration and the decision rules (@sec-rules), the Johansen system and its restriction tests (@sec-vecm-method), the break
 tests (@sec-break-method), the estimation before and after the closure (@sec-split) and the threshold model
 (@sec-threshold). Two words recur throughout. A cell is one combination of the choices on which a model is
 estimated or a measure computed. In this chapter and the next those choices are the frequency, the sample, the
 calendar (@sec-panel), whether the day on which WTI settled below zero is kept, and the currency of Shanghai
-crude, and each section names the combinations it uses. An arm is one of several versions of the same comparison
+crude. Each section names the combinations it uses. An arm is one of several versions of the same comparison
 that differ in one element, such as the long-run relation held fixed. One arm is the headline, and the others are
 reported beside it without replacing it. The
 parts of the design added after earlier estimates had been seen are listed together at the end of the chapter
@@ -44,7 +44,7 @@ stationary, and was not part of the rule as it was fixed. The tests are applied 
 in levels and in first differences, and the replication window is tested on
 dollar prices as well, because the replication is estimated on them. The baseline
 specification has a constant and no trend, with the number of lagged differences of the ADF, DF-GLS and Zivot--Andrews tests
-chosen by the Schwarz criterion @schwarz1978estimating; the PP and KPSS tests take no lag and use an automatic bandwidth. The Akaike criterion
+chosen by the Schwarz criterion @schwarz1978estimating. The PP and KPSS tests take no lag and use an automatic bandwidth. The Akaike criterion
 @akaike1974new and a constant with a linear trend are reported beside it, and
 the verdict is read from the baseline alone. The Zivot--Andrews test
 @zivot1992further, which allows one break at an unknown date under the
@@ -65,7 +65,7 @@ The rules for the rest of the analysis were fixed in the same way, and @ch-resul
   gap that decides which regime applies. Every delay $m$ is reported, not only the one that fits best, with
   90 per cent bootstrap intervals for the thresholds.
 - *Widening.* A widening of the band is claimed only where those intervals do not overlap. That condition is
-  demanding only for intervals that have their stated coverage (@sec-bands), and its failure is not
+  demanding only for intervals that have their stated coverage (@sec-bands). A failure of that condition is not
   evidence that the band did not widen.
 - *Fragmentation.* The absence of cointegration after the closure is not described as fragmentation unless
   the threshold model also finds no mean-reverting outer regime. That regime is read from the slope outside
@@ -116,7 +116,9 @@ the constant, and the statistic for the null that there are at most $r$ relation
 
 $ Q(r) = -T sum_(j=r+1)^(3) ln(1 - hat(lambda)_j) $ <eq-trace>
 
-where $T$ is the number of observations the regression uses; the correction factor below is computed with all rows of the window, the lagged ones included, which moves it little in the long windows and by several hundredths in the short weekly window after the closure. The nulls are tested
+where $T$ is the number of observations the regression uses. The correction factor below is computed with all
+rows of the window, the lagged ones included. Counting the lagged rows moves the factor little in the long windows, and by several
+hundredths in the short weekly window after the closure. The nulls are tested
 in order from $r = 0$, and the rank is the first for which the null is not
 rejected against the 5 per cent asymptotic critical values
 @mackinnon1999numerical. In a short sample the statistic over-rejects, and the
@@ -149,24 +151,25 @@ for $bold(beta)$: it does not respond to departures from the relation, and its o
 change carries no information about $bold(beta)$. The restriction-test apparatus
 follows #cite(<di2021shanghai>, form: "prose"). The test compares the squared
 canonical correlations of the unrestricted system with those $hat(lambda)^*_j$ of
-the system that conditions on the current change of the series tested (the test of a restriction on $bold(alpha)$ in Johansen's procedure),
+the system that conditions on the current change of the series tested. This is the test of a restriction on
+$bold(alpha)$ in Johansen's procedure, and its statistic is
 
 $ "LR" = T sum_(j=1)^(r) ln((1 - hat(lambda)^*_j) / (1 - hat(lambda)_j)) $ <eq-lr>
 
-and is compared with a chi-squared distribution with $r$ degrees of freedom: one
+The statistic is compared with a chi-squared distribution with $r$ degrees of freedom: one
 for a single relation, and two when two are imposed, where the restriction is that
 the row of $bold(alpha)$ is zero across both. It is preferred to the $t$-test
 on the coefficient, whose standard error is taken conditional on the estimated
-$bold(beta)$. Both are asymptotic, and the samples of this thesis are short, the
-shortest being a sample that ends on #longdate("reconcile_end_early"), used to compare the estimates with an
-earlier study (@sec-reconciliation), and the period after the closure, so that approximation cannot be taken on trust. The test is
-therefore checked by a bootstrap. The model with the restriction imposed is
+$bold(beta)$. Both are asymptotic, and the samples of this thesis are short. The shortest are the period after the closure
+and a sample that ends on #longdate("reconcile_end_early"), used to compare the estimates with an
+earlier study (@sec-reconciliation). The approximation cannot be taken on trust in samples this short, so the
+test is checked by a bootstrap. The model with the restriction imposed is
 estimated, its residuals are resampled in rows by the stationary bootstrap, data
 are generated from it recursively, and the statistic is recomputed on each. The
 $p$-value is the share of statistics at least as large as the observed one, with
 one added to the numerator and the denominator. The resampling is run at the mean
-block length fixed in advance and with single rows resampled independently, and
-both are reported, because a long block can inflate the null distribution of a residual bootstrap in samples of this size, while single rows discard any serial dependence left in the residuals (@sec-reconciliation). In samples this short the test has little power, so a failure
+block length fixed in advance and with single rows resampled independently.
+Both are reported, because a long block can inflate the null distribution of a residual bootstrap in samples of this size, while single rows discard any serial dependence left in the residuals (@sec-reconciliation). In samples this short the test has little power, so a failure
 to reject is weaker evidence than a rejection: a series that does not respond may
 simply be one that the sample cannot tell from a series that does.
 
@@ -189,8 +192,8 @@ window's vector (@sec-split) compares like with like.
 A coefficient is easier to interpret as a half-life. With one relation, the
 deviation of the spread from its mean, $s_t = bold(beta)' bold(y)_t - c$, obeys
 $Delta s_t = rho thin s_(t-1)$ once the constant and the lagged
-differences are set aside, where $rho = bold(beta)' bold(alpha)$ is the speed of the spread, so it is multiplied by
-$1 + rho$ in each period. The half-life is the number of periods in which half of a deviation is
+differences are set aside. Here $rho = bold(beta)' bold(alpha)$ is the speed of the spread, so the deviation is
+multiplied by $1 + rho$ in each period. The half-life is the number of periods in which half of a deviation is
 gone,
 
 $ h = ln(2) / abs(ln abs(1 + bold(beta)' bold(alpha))) $ <eq-halflife>
@@ -207,13 +210,13 @@ and not on its own.
 
 The split at #longdate("break_date") is fixed in advance, so nothing in the
 design depends on a break being found there. The searches of this section ask
-whether the data, left to choose, place a break near that date, and where else: one
+whether the data, left to choose, place a break near that date, and where else. One search
 looks for a break in the cointegrating relation, the other for breaks in the mean of
 the spread that the relation leaves.
 
 The first is the residual-based test of
 #cite(<gregory1996residual>, form: "prose"). Brent is regressed on Shanghai SC
-and WTI, the relation is allowed to shift at an unknown date, and the ADF and
+and WTI, and the relation is allowed to shift at an unknown date. The ADF and
 Phillips $Z_t$ statistics of the residuals are computed at every candidate date
 from 15 to 85 per cent of the sample. The smallest is the test statistic and its
 date the estimated break. The null is no cointegration and the alternative is
@@ -236,13 +239,13 @@ The second is the search of Bai and Perron
 (#cite(<bai1998estimating>, form: "year"), #cite(<bai2003computation>, form: "year"))
 for several breaks in a mean. Its series is the spread: Brent less the
 least-squares relation on Shanghai SC and WTI fitted to the rows up to
-#longdate("prewar_end") and evaluated on every row, so the rows after that date are
-out of sample and a shift in its mean is what the pre-war relation failing to hold
+#longdate("prewar_end") and evaluated on every row. The rows after that date are therefore
+out of sample, and a shift in the mean of the spread is what the pre-war relation failing to hold
 would look like. The theory requires the spread to be stationary about its means, which the thesis
 tests and does not assume (@sec-break-premises). With $q$ breaks at dates $T_1 < dots < T_q$, where
 $T_0 = 0$ and $T_(q+1)$ is the sample size, the spread $s_t$ has a constant mean
-$overline(s)_j$ within each of the $q + 1$ regimes, and the breaks are chosen to
-minimise the sum of squared deviations from them,
+$overline(s)_j$ within each of the $q + 1$ regimes. The breaks are chosen to
+minimise the sum of squared deviations from these means,
 
 $ (hat(T)_1, dots, hat(T)_q) = arg min sum_(j=0)^q sum_(t=T_j + 1)^(T_(j+1)) (s_t - overline(s)_j)^2 $ <eq-breaks>
 
@@ -250,7 +253,7 @@ subject to a minimum length for each regime. The minimum is found exactly by dyn
 programming, for every $q$ up to five. At a trimming of 15 per cent a regime is at
 least #num("bp_min_len_daily_t15") daily or #num("bp_min_len_weekly_t15") weekly rows,
 more than the #cnt("gh_post_rows_daily") and #cnt("gh_post_rows_weekly") that follow
-the closure, so 10 and 5 per cent are run as well, down to
+the closure. Trimmings of 10 and 5 per cent are therefore run as well, down to
 #num("bp_min_len_daily_t05") and #num("bp_min_len_weekly_t05") rows, and all three are
 reported in each of the #num("bp_cells") combinations of frequency, calendar, currency
 and trimming.
@@ -258,10 +261,10 @@ and trimming.
 The number of breaks is chosen by the Schwarz criterion
 @schwarz1978estimating, which assumes uncorrelated errors; the spread is persistent,
 so the criterion is expected to choose too many. The sup-F test of no
-break against $q$ breaks is therefore reported for every $q$ from one to five, with
-critical values simulated for each trimming and, in the headline cells, which are the dollar levels with the
-negative price kept at each frequency and trimming, for the cell's
-own persistence. Each break comes with a 90 per cent interval from the
+break against $q$ breaks is therefore reported for every $q$ from one to five. Its
+critical values are simulated for each trimming and, in the headline cells, for the cell's
+own persistence. The headline cells here are the dollar levels with the
+negative price kept, at each frequency and trimming. Each break comes with a 90 per cent interval from the
 limiting distribution of the break date @bai1997estimation. Every break found, in both searches, is set against the
 dates of the event chronology (@sec-chronology) and the roll dates of the three
 contracts, and is near an event if it lies within #num("bc_near_days") days of it.
@@ -278,8 +281,8 @@ autocovariances with Bartlett weights. Three baselines are reported, the spread 
 before the war than in 2018 and 2019: the last 250 daily rows (50 weeks), the last 500
 and all pre-war rows.
 
-The long-run variance is estimated at two bandwidths at each frequency, 20 and 60 days on daily data and 4 and 12 weeks on weekly data, and the statistic is also computed on two
-sub-windows after the closure, from the closure to the ceasefire and from the ceasefire on, at a shorter bandwidth. With the longer bandwidth, 60 days (12 weeks), on so short a window the $z$ rejects far too often when
+The long-run variance is estimated at two bandwidths at each frequency: 20 and 60 days on daily data, and 4 and 12 weeks on weekly data. The statistic is also
+computed on two sub-windows after the closure, from the closure to the ceasefire and from the ceasefire on, at a shorter bandwidth. With the longer bandwidth, 60 days (12 weeks), on so short a window the $z$ rejects far too often when
 nothing moved. Each reading is therefore compared with a reference simulated for its own window, baseline and
 bandwidth, built in three steps:
 
@@ -296,19 +299,19 @@ with as many rows on either side, a placebo in time. The windows overlap, and a 
 them, so the comparison is conservative.
 
 What a break near the closure is worth depends on how often the search puts one there
-when nothing moved, its false-alarm rate (@sec-breaks), so that rate is simulated. Each simulated series is built from the regimes of the pre-war spread,
-keeping only the breaks dated more than 180 days before the closure so that none is planted near it, plus autoregressive
-noise fitted to the residuals about them, and the search and the selection are run on each of #cnt("cl_reps") such series.
-In one version the mean after the closure is left at that of the last regime, which measures how often a break is placed near
-the closure when nothing changed there; in the other it is set to the mean the data show, which measures how often a real shift of that
+when nothing moved, its false-alarm rate (@sec-breaks), so that rate is simulated. Each simulated series is built from the regimes of the pre-war spread, plus autoregressive
+noise fitted to the residuals about them. Only the pre-war breaks dated more than 180 days before the closure are kept,
+so that none is planted near it. The search and the selection are run on each of #cnt("cl_reps") such series.
+In one version the mean after the closure is left at that of the last regime. This measures how often a break is placed near
+the closure when nothing changed there. In the other it is set to the mean the data show, which measures how often a real shift of that
 size is found. The noise after the closure is left as before the war or scaled to one of two observed ratios, that of its standard deviation to the standard deviation of the pre-war residuals or to that of the whole pre-war spread. A break counts as near the closure
-if it lies within #num("cl_window_days") days of it. The same searches and the same count are run around the invasion of Ukraine in 2022, a date at which a break is documented, to see what the method returns where the answer is known; that validation and its design are set out with its results (@sec-validation).
+if it lies within #num("cl_window_days") days of it. The same searches and the same count are run around the invasion of Ukraine in 2022, a date at which a break is documented, to see what the method returns where the answer is known. That validation and its design are set out with its results (@sec-validation).
 
 Two checks test what the searches take for granted. The stationarity of the spread is
 tested by the residual-based tests of Engle and Granger @engle1987cointegration and of
 Phillips and Ouliaris @phillips1990asymptotic on the pre-war regression of Brent on
-Shanghai SC and WTI of each cell, with critical values that allow for estimated
-coefficients and, for the first, a lag chosen by the Schwarz criterion and by the Akaike
+Shanghai SC and WTI of each cell. Their critical values allow for estimated
+coefficients, and the first takes a lag chosen by the Schwarz criterion and by the Akaike
 criterion @akaike1974new. The second check concerns the roll of the Shanghai contract,
 which adds the gap between the two contracts to the unadjusted level, on
 #longdate("break_date") among other days. The gap is removed by scaling the level at each
@@ -326,12 +329,12 @@ before the closure runs from the start of the sample to #longdate("prewar_end"),
 (@sec-break-method), so nothing in the comparison depends on a break having been found there.
 
 In each window the trace test of @sec-vecm-method is applied to the dollar system in levels, and in logarithms where
-every price is positive, which rules out logarithms in the earlier window on the calendar that keeps the day on which WTI
-settled below zero. It is applied at zero, one and two lagged differences and at the orders that the Schwarz and Akaike
+every price is positive. That rules out logarithms in the earlier window on the calendar that keeps the day on which WTI
+settled below zero. The trace test is applied at zero, one and two lagged differences and at the orders that the Schwarz and Akaike
 criteria select, on the daily and on the weekly panel, and in the earlier window on both treatments of that day. The
 window after the closure holds #num("split_n_post_daily", digits: 0) daily and #num("split_n_post_weekly", digits: 0)
 weekly rows, so the rank found there is labelled descriptive wherever it is quoted: the asymptotic critical values do not
-suit samples of that size, and the correction of #cite(<reinsel1992vector>, form: "prose"), reported beside the
+suit samples of that size. The correction of #cite(<reinsel1992vector>, form: "prose"), reported beside the
 statistic, is only a partial remedy. A specification whose regressors in each equation take up most of the rows its
 statistic is computed on is flagged as thin and reported, not dropped, because the pre-registered search over orders is
 not capped to avoid it. After the closure #num("split_thin_post_weekly", digits: 0) of the
@@ -339,9 +342,9 @@ not capped to avoid it. After the closure #num("split_thin_post_weekly", digits:
 a test.
 
 Whatever the trace test finds, the error-correction model of the headline comparison imposes one relation in each
-window, as the replication does, so the estimates of adjustment in both windows are conditional on a rank that the test
+window, as the replication does. The estimates of adjustment in both windows are therefore conditional on a rank that the test
 does not always support, and before the war it finds full rank (@sec-prewar). Full rank is also what stationary series produce, and the trace test can
-reject too often when the series are persistent, so it is read with caution: the headline keeps one relation for comparability with the
+reject too often when the series are persistent, so it is read with caution. In practice the headline keeps one relation for comparability with the
 replication, and the test of weak exogeneity at rank two is run only in the setting of the reconciliation (@sec-reconciliation). Each window has its own cointegrating vector, because the two are
 estimated apart, and the adjustment coefficients of the two windows are then the speeds of two spreads that need not be
 the same. The comparison of @eq-z, which is the headline, uses each window's own relation. A second arm holds the vector
@@ -349,26 +352,28 @@ of the earlier window and estimates the adjustment after the closure at it, so t
 same spread. It is reported beside the headline and does not replace it.
 
 The same model is also estimated on rolling windows of #num("rolling_width", digits: 0) daily rows, as long as the sample
-after the closure, laid back from the end of the sample #num("rolling_step", digits: 0) rows at a time, with the vector
+after the closure. The windows are laid back from the end of the sample #num("rolling_step", digits: 0) rows at a time, with the vector
 estimated again in each window and, as a second arm, held at the pre-war one. Each estimate carries a studentised
 bootstrap band, and windows that straddle the closure or hold the day on which WTI settled below zero are marked and
 not dropped. Consecutive windows share rows, so the sequence is read as a description and not as a test of a trend
 (@sec-rolling).
 
-In the bootstrap of the comparison each window is simulated from its own fitted rank-one model, its residual rows resampled by the stationary
-bootstrap independently for the two windows, at the block length fixed in advance and with single rows, #cnt("reconcile_boot_draws") draws each.
-The cointegrating vector is estimated again on every draw, the statistic is the difference of the draws centred on the observed difference and
-scaled by its own standard error, and the interval for the difference is the 5th to 95th percentile of the draws, with no correction for the distance of the draws from the estimate, which is large in the weekly cell.
-The bootstrap checks of the headline comparison, the studentised statistic, the interval for the difference of the two
-coefficients and the likelihood-ratio test that the coefficient after the closure is zero, are run only on the cells of
+In the bootstrap of the comparison each window is simulated from its own fitted rank-one model. Its residual rows are resampled by the stationary
+bootstrap, independently for the two windows, at the block length fixed in advance and with single rows,
+#cnt("reconcile_boot_draws") draws each. The cointegrating vector is estimated again on every draw. The
+statistic is the difference of the draws centred on the observed difference and scaled by its own standard
+error. The interval for the difference is the 5th to 95th percentile of the draws, with no correction for the distance of the draws from the estimate, which is large in the weekly cell.
+The bootstrap checks of the headline comparison are run only on the cells of
 the headline specification: dollar prices in levels, two lagged differences, the negative day kept, at each frequency.
+The three checks are the studentised statistic, the interval for the difference of the two
+coefficients and the likelihood-ratio test that the coefficient after the closure is zero.
 The other specifications carry asymptotic $p$-values, which are not corrected for the number of specifications tried.
 Every specification is reported and none is picked.
 
 Every cell and specification is estimated a second time with Shanghai crude priced in yuan, on the same rows, so that a
 difference between the two currencies is the currency and not the sample. Brent and WTI stay in dollars. The statistic
-$z$ is a ratio of an estimated difference to its standard error and does not depend on the units of Shanghai's price,
-while the cointegrating vector and the adjustment coefficients are in the units of their currency and are not compared
+$z$ is a ratio of an estimated difference to its standard error and does not depend on the units of Shanghai's price.
+The cointegrating vector and the adjustment coefficients, by contrast, are in the units of their currency and are not compared
 across currencies. The headline cell in yuan has its own bootstrap checks of the same kind. The dollar system is the
 headline and the yuan system a check that never replaces it. Neither is
 taken to measure the adjustment of the contract better: the dollar price combines a Shanghai settlement with a New York
@@ -378,10 +383,10 @@ The strong form of the law of one price is tested inside the same system. The li
 #cite(<johansen1991estimation>, form: "prose") asks whether the single cointegrating vector equals the equal-weight
 differential of a pair, Brent and Shanghai, Brent and WTI, or Shanghai and WTI, and is compared with a chi-squared
 distribution with two degrees of freedom. A rejection is a statement about the vector and not about whether the pair is
-cointegrated: a pair that the estimated relation leaves out is rejected as a matter of course, and the three tests are
+cointegrated: a pair that the estimated relation leaves out is rejected as a matter of course. The three tests are
 not corrected for their number. The test is run in dollars only. A price in yuan is the dollar price multiplied by
-the exchange rate, which is well above one, so an equal-weight restriction on a vector that includes it rejects by construction and says nothing about the
-market, and Brent and WTI, both in dollars, need no second run.
+the exchange rate, which is well above one. An equal-weight restriction on a vector that includes it therefore rejects by
+construction and says nothing about the market. Brent and WTI, both in dollars, need no second run.
 
 // "Weiner" is the author of the 1991 and 1993 papers (the objection that cointegration is
 // silent on the short run), not the Wiener measure; the heading names the objection so it cannot be misread.
@@ -394,25 +399,26 @@ short run, which is the horizon of decisions in a supply disruption and is at mo
 parts of the design answer it, and three limits remain.
 
 First, the quantity estimated is the right one for the objection. The question is not whether prices converged during the
-disruption, which a long-run relation cannot show, but whether the error-correction structure changed: whether Shanghai
-crude responds to a departure from its relation with Brent and WTI as quickly as it did before. The adjustment
+disruption, which a long-run relation cannot show. It is whether the error-correction structure changed:
+whether Shanghai crude responds to a departure from its relation with Brent and WTI as quickly as it did
+before. The adjustment
 coefficient after the closure is estimated from the window after the closure itself, from #longdate("break_date") to
-#longdate("sample_end"), so it is a statement about that window and not an inference from a long run, and the window is
+#longdate("sample_end"). It is therefore a statement about that window and not an inference from a long run. The window is
 longer than the few months that Weiner takes as the relevant horizon, which also means that the estimate averages
 the disruption with what followed it. That coefficient is conditional on a cointegrating
-vector, and the vector is itself estimated on the short window, so the comparison is repeated at the vector of the earlier
+vector. The vector is itself estimated on the short window, so the comparison is repeated at the vector of the earlier
 window (@sec-split), which makes no use of a long-run relation estimated after the closure. That earlier vector is itself shaped in part by the roll days of the earlier window (@sec-postbreak), so the arm fixes the spread without removing that dependence.
 
-Secondly, the mechanism that Weiner gives (@sec-origins) is the basis of the hypothesis and not a refutation of it: when
+Secondly, the mechanism that Weiner gives (@sec-origins) is the basis of the hypothesis and not a refutation of it. When
 the capacity that has not been disrupted is strained, a price difference no longer calls forth the supply response that
 would remove it. The closure of the Strait of Hormuz is a disruption
-to which that mechanism may apply, and the design treats it as the reason to expect weaker adjustment after the closure,
+to which that mechanism may apply. The design treats it as the reason to expect weaker adjustment after the closure,
 which is the alternative that the headline comparison of @eq-z is built to detect.
 
 Thirdly, the threshold model is the formal answer to the claim that arbitrage switches off. The band threshold
-autoregression of @sec-threshold estimates the switch as a band of deviations inside which the spread does not revert,
-and the size of the band, in dollars per barrel, is the size of deviation beyond which the model allows the spread to revert, where reversion is detected at all.
-Comparing the band before and after the closure bears on the short run, although the band is weakly identified and, after the closure, reversion outside it is found at only
+autoregression of @sec-threshold estimates the switch as a band of deviations inside which the spread does not revert.
+The size of the band, in dollars per barrel, is the size of deviation beyond which the model allows the spread to revert, where reversion is detected at all.
+Comparing the band before and after the closure bears on the short run. The band is weakly identified, however, and after the closure reversion outside it is found at only
 #num("tarpost_t_out_sig", digits: 0) of the delays and not at the headline delay (@sec-band). The band is a description of how the
 spread behaved and not a measured cost of arbitrage.
 
@@ -426,21 +432,22 @@ market unless the threshold test also finds no mean-reverting outer regime, beca
 
 The cointegration tests above treat adjustment as linear: a deviation from the long-run relation is corrected at
 the same rate whatever its size. Where arbitrage is costly, adjustment can instead be absent inside a band of
-deviations too small to pay for the trade and present outside it, and a linear test applied to such a series
+deviations too small to pay for the trade and present outside it. A linear test applied to such a series
 blends the two regimes. A failure to find cointegration in a short sample after the closure then has two
-readings, a market that has fragmented and a test with little power against a non-linear alternative, and the
+readings, a market that has fragmented and a test with little power against a non-linear alternative. The
 threshold model is meant to separate them, where its own test of linearity rejects. It is the band TAR of
-#cite(<balke1997threshold>, form: "prose"), estimated in the four steps of #cite(<fattouh2010dynamics>, form: "prose"),
-whose own model has two regimes on the signed spread and a delay chosen by the largest statistic where this one has a symmetric band and a delay fixed in advance,
-on the spread before the war, the deviation of Brent from its fitted relation with Shanghai crude and WTI, so that the
-threshold is a number of dollars per barrel.
+#cite(<balke1997threshold>, form: "prose"), estimated in the four steps of #cite(<fattouh2010dynamics>, form: "prose")
+on the spread before the war. The spread is the deviation of Brent from its fitted relation with Shanghai crude
+and WTI, so that the threshold is a number of dollars per barrel. Fattouh's own model has two regimes on the
+signed spread and a delay chosen by the largest statistic, where the model here has a symmetric band and a delay
+fixed in advance.
 
 Let $s_t$ be the spread and $m$ the delay with which the market responds to it. The change in the spread is
 regressed on its lagged level and on $k$ lagged changes, and the regression is allowed to differ with the position
 of $s_(t-m)$ relative to two thresholds, $-theta$ and $theta$ (@eq-band). Inside the band the constant $c_0$, the slope
 $rho_"in"$ and the lagged changes have their own values. Below and above it the two sides have each their own
 constant, $c_-$ and $c_+$, and share the slope $rho_"out"$ and the lagged changes. The separate constants let a spread
-that reverts to the edge of the band, and not to zero, be fitted, which is what a no-trade band implies; with one constant for both sides the estimated threshold was biased upward in simulation.
+that reverts to the edge of the band, and not to zero, be fitted, which is what a no-trade band implies. With one constant for both sides, the estimated threshold was biased upward in simulation. A test kept with the code checks that the separate constants recover a band planted in simulated data (@app-code).
 
 $ Delta s_t = cases(
   c_- + rho_"out" s_(t-1) + sum_(j=1)^(k) gamma_j^"out" Delta s_(t-j) + u_t & "if" s_(t-m) < -theta,
@@ -448,29 +455,31 @@ $ Delta s_t = cases(
   c_+ + rho_"out" s_(t-1) + sum_(j=1)^(k) gamma_j^"out" Delta s_(t-j) + u_t & "if" s_(t-m) > theta,
 ) $ <eq-band>
 
-A random walk inside the band, $rho_"in" = 0$, with reversion outside it, $rho_"out" < 0$, is a partial unit root,
-and the $t$ statistics of the two slopes, $t_1$ inside and $t_2$ outside, are its test: the first does not reject a
+A random walk inside the band, $rho_"in" = 0$, with reversion outside it, $rho_"out" < 0$, is a partial unit root.
+The $t$ statistics of the two slopes, $t_1$ inside and $t_2$ outside, are its test: the first does not reject a
 unit root and the second does.
 
 The procedure has four steps for each specification. The unit-root tests of the pre-registered rule are applied to
 the spread. The linearity of the model is tested by the largest Wald statistic over the thresholds. The unit-root
 statistics of the two slopes are computed at the estimated threshold. Wald tests then say which coefficients differ
-between the regimes, the slope on the level, the lagged changes or only the constants, which matters because a
+between the regimes: the slope on the level, the lagged changes or only the constants. This matters because a
 threshold effect confined to the constants is a shift in the level of the spread and not a change in how it adjusts.
 The threshold is not identified when the model is linear, so none of these statistics has a standard distribution.
 They are read against the bootstraps of #cite(<caner2001threshold>, form: "prose"), one simulating the series as
-stationary and one as a random walk. The test of linearity and its decomposition take the larger of the two $p$-values, because the order of integration is unknown; the unit-root statistics of the slopes are read against the random-walk bootstrap alone, under which their null holds. The switching variable here is a level and not a lagged change as in their application, so the second is an
+stationary and one as a random walk. The test of linearity and its decomposition take the larger of the two $p$-values, because the order of integration is unknown. The unit-root statistics of the slopes are read against the random-walk bootstrap alone, under which their null holds. The switching variable here is a level and not a lagged change as in their application, so the second is an
 analogue of theirs and not their own. The $p$-values of these bootstraps are from independent draws; only the interval of the threshold is drawn both ways.
 The spread is a least-squares residual whose coefficients carry no standard error, and the unit-root tests and the bootstraps of this section treat it as observed,
-so their $p$-values are conditional on the estimated relation. The residual-based tests of the stationarity of the spread (Engle--Granger, Phillips--Ouliaris and Gregory--Hansen) use critical values that allow for the estimation, whereas the search for breaks and the test of the closure shift treat the spread as observed, as this section does.
+so their $p$-values are conditional on the estimated relation. The residual-based tests of the stationarity of the spread (Engle--Granger, Phillips--Ouliaris and Gregory--Hansen) use critical values that allow for the estimation. The search for breaks and the test of the closure shift,
+by contrast, treat the spread as observed, as this section does.
 
 The threshold is the value that minimises the residual sum of squares over #num("tar_grid", digits: 0) candidates
-between the 10th and 90th percentile of $|s_(t-m)|$, the pre-registered trimming, so that at least a tenth of the
-observations lie inside the band and outside it. The number of lags is chosen once for each cell by the Akaike
-criterion, as fixed in advance for this model, on the linear model because the rows of the band model move with the threshold, from at most #num("tar_kmax_daily", digits: 0) lags on daily data and
-#num("tar_kmax_weekly", digits: 0) on weekly data, with the Schwarz choice reported beside it. Every delay is reported
+between the 10th and 90th percentile of $|s_(t-m)|$. This is the pre-registered trimming, and it keeps at
+least a tenth of the observations inside the band and outside it. The number of lags is chosen once for each cell by the Akaike
+criterion, as fixed in advance for this model, from at most #num("tar_kmax_daily", digits: 0) lags on daily data and
+#num("tar_kmax_weekly", digits: 0) on weekly data. The choice is made on the linear model, because the rows of
+the band model move with the threshold, and the Schwarz choice is reported beside it. Every delay is reported
 and not only the one that fits best: 1 to #num("tar_daily_delays", digits: 0) on daily data, two trading weeks, and 1 to
-#num("tar_weekly_delays", digits: 0) on weekly data, in each of the eight cells formed by the frequency, the treatment
+#num("tar_weekly_delays", digits: 0) on weekly data. This holds in each of the eight cells formed by the frequency, the treatment
 of the day on which WTI settled below zero and the currency of Shanghai crude. A delay of 1 makes the transition variable the lagged
 level and assumes no delay in the response; it was fixed as the headline reading before any estimate was seen, and the
 other delays stand beside it and are never substituted for it. A delay longer than the number of lags loses an
@@ -478,10 +487,10 @@ observation. An unrestricted version, with a threshold of its own on each side, 
 estimate beside the symmetric one.
 
 The interval for the threshold is the percentile interval of #num("tar_reps", digits: 0) draws of the threshold from the
-fitted model, with its residuals resampled one at a time and, beside it, in blocks of mean length
+fitted model. The model's residuals are resampled one at a time and, beside that, in blocks of mean length
 #num("tar_block", digits: 0), because a long block can inflate the null distribution of a residual bootstrap. The
 bootstraps are run for the two headline cells, daily and weekly with the negative day kept, and, as a check on the
-daily one, for the three other daily cells; the three other weekly cells carry the estimates without them. A fitted model can be unstable, and its simulated series then leaves any plausible range.
+daily one, for the three other daily cells. The three other weekly cells carry the estimates without them. A fitted model can be unstable, and its simulated series then leaves any plausible range.
 A draw whose series passes #num("tar_runaway", digits: 0) times the range of the data is dropped and counted, and where
 more than #num("tar_unreliable_pct", digits: 0) per cent of the draws are dropped the interval is marked as not
 reliable. A widening of the band after the closure is claimed only where the intervals before and after do not
@@ -489,19 +498,19 @@ overlap and neither is marked as not reliable. No consistency result is known fo
 describe the sensitivity of the estimate and are not exact statements of coverage.
 
 The same model is applied to the spread after the closure. The relation of Brent to Shanghai crude and WTI is fitted on
-the days up to #longdate("prewar_end") and applied, out of sample, to the days from #longdate("break_date"), so that the
-threshold after the closure is in the same dollars per barrel as the one before it and the two can be compared. A
+the days up to #longdate("prewar_end") and applied, out of sample, to the days from #longdate("break_date"). The
+threshold after the closure is then in the same dollars per barrel as the one before it, and the two can be compared. A
 relation fitted on the later days would be a different object, with a threshold that could not be compared with the earlier one. Two arms are estimated. In
 the first the spread is taken as it stands, so that the band is centred on zero, which is the model fixed in advance. In
-the second the mean of the spread after the closure is subtracted first, so that a reader can see how much of any
+the second the mean of the spread after the closure is subtracted first. A reader can then see how much of any
 difference in the band is a shift in the mean and not a change in its width. The bootstrap is run on the first arm only.
 Both currencies of Shanghai crude are estimated, the threshold being in dollars per barrel of Brent in either because
 Brent is the dependent variable of the relation, and each currency is compared only with itself. No threshold is
-estimated on weekly data after the closure, because the window holds too few weeks for a model with three regimes, and
-the number of observations in the smaller outer regime is reported with the results (@sec-band).
+estimated on weekly data after the closure, because the window holds too few weeks for a model with three regimes. The
+number of observations in the smaller outer regime is reported with the results (@sec-band).
 
 The band is read at every delay, on the intervals from independent draws and on those from blocks, and beside the
-dispersion of the spread in each window: a more dispersed spread can produce a higher estimated threshold with no change
+dispersion of the spread in each window. A more dispersed spread can produce a higher estimated threshold with no change
 in the cost of arbitrage, so a higher threshold after the closure is not by itself a higher cost.
 
 == Parts of the Design Added After the Fact <sec-posthoc>
@@ -514,28 +523,41 @@ Schwarz criterion selects a different order in each, and the pre-war residuals o
 correlated (@sec-postbreak). The orders the two criteria select are reported beside it.
 
 The reconciliation of the adjustment estimates (@sec-reconciliation) was designed before it was run, but several
-of its parts were each added after earlier estimates had been seen: a third calendar, the thesis's own panel
-without the day on which WTI settled below zero; the estimates at a larger lag order, in logarithms and in yuan;
-the test with two long-run relations imposed, in the setting of #cite(<di2021shanghai>, form: "prose")\; the checks
-that leave out one observation or add dummies for the negative price; the residual diagnostics; and the
-bootstrap. They are checks on the estimates and not further tests with a known error rate.
+of its parts were each added after earlier estimates had been seen:
 
-The treatment of the threshold model after the closure was also added after earlier estimates had been seen: the
+- a third calendar, the thesis's own panel without the day on which WTI settled below zero;
+- the estimates at a larger lag order, in logarithms and in yuan;
+- the test with two long-run relations imposed, in the setting of #cite(<di2021shanghai>, form: "prose")\;
+- the checks that leave out one observation or add dummies for the negative price;
+- the residual diagnostics;
+- the bootstrap.
+
+They are checks on the estimates and not further tests with a known error rate.
+
+The treatment of the threshold model after the closure was also added after earlier estimates had been seen. It covers the
 reliability condition on a claim that the band widened, the flag on specifications that are thin, the three
 further cells that carry the bootstrap and the arm that re-centres the spread after the closure. The reliability
 condition makes a claim harder to reach, and the others add information beside the pre-registered reading and
 replace none of it. The $p$-values of the threshold model's tests come from residuals resampled one at a time, and only
 the interval of the threshold is also drawn in blocks, although the rules of @sec-rules set blocks for the bootstraps.
 The widening of the band is reported on both kinds of interval, and the number of delays at which it stands is
-reported beside the number at which the test of linearity also rejects. The checks of the headline comparison in @sec-postbreak, which test its residuals for serial
-correlation, use standard errors robust to heteroskedasticity, take Shanghai from its main contract, move the
-split date and add dummies on roll days beside a placebo, were also added after the headline had been estimated,
-and each first reproduces it. The same holds for part of the break analysis (@sec-break-method): the test of the
-shift at the known date of the closure, with its simulated reference, its placebo and its sub-windows, the
-simulation of how often the search places a break near the closure, and near the invasion of 2022, by chance, the tests of the stationarity of
-the spread, the spread with the roll gaps of Shanghai taken out and the critical values that allow for
-persistence were added after the two break searches had been run and read.
+reported beside the number at which the test of linearity also rejects. The checks of the headline comparison in @sec-postbreak were also added after the headline had been
+estimated, and each first reproduces it. They test its residuals for serial correlation, use standard errors
+robust to heteroskedasticity, take Shanghai from its main contract, move the split date and add dummies on
+roll days beside a placebo. Part of the break analysis (@sec-break-method) was likewise added after the two
+break searches had been run and read:
+
+- the test of the shift at the known date of the closure, with its simulated reference, its placebo and its
+  sub-windows;
+- the simulation of how often the search places a break by chance near the closure, and near the invasion of
+  2022;
+- the tests of the stationarity of the spread;
+- the spread with the roll gaps of Shanghai taken out;
+- the critical values that allow for persistence.
+
+In the risk chapter the refiner's tail was added on 11 November 2026, after the first tables had measured the holder's
+tail only (@sec-hedging).
 
 One element of the design was dropped and not added: the momentum variant of the threshold model, in which the
-regime is decided by the latest change in the spread rather than by its level, was not built, so the band model
+regime is decided by the latest change in the spread rather than by its level. It was not built, so the band model
 alone is estimated.

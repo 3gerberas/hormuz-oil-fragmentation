@@ -4621,3 +4621,36 @@ of Shanghai puts the pre-war threshold 16 per cent above the dollar one and the 
   paper. The four are now `#cite(<di2021shanghai>, form: "prose")`. The bibliography key and the code's
   `di_` names keep the old label: renaming them would change fingerprinted sources and numbers keys
   after the freeze.
+
+## D-095 — A readability pass over the prose (THS-123, 2026-12-14)
+
+**What was decided.** The prose of every chapter, the appendices and the abstract was edited to be easier to read: long
+sentences were split and lists hidden in sentences became bullet lists. No number, citation, formula, reference or
+verdict was to change, and each edited passage was compared with the original for any shift in a claim's strength or scope.
+
+**Cost.** Prose that had been reviewed was rewritten and had to be checked again. Some sentences stay long because a split
+would separate a cited finding from its citation, or a value from the one it is compared with.
+
+## D-096 — Fixes from a review of the PDF alone: errors and gaps, not density (THS-123, 2026-12-15)
+
+**Decision.** The rendered `thesis.pdf` was reviewed on 14 and 15 December without the source at hand, and every finding
+was then checked against the source. The author chose to fix the errors, the wrong labels and
+pointers and the missing disclosures, and to leave the findings about dense prose. No estimate was rerun and no number changed.
+
+**What changed beyond the errata.**
+- Appendix A, section 7.1 and section 8.2 now say that some detected Brent and WTI roll dates are probably market moves
+  (D-011 recorded it; the thesis did not).
+- Table 6.14 prints the block intervals of T33 beside those from independent draws, so that its "Claim, blocks" column can be checked.
+- Chapter 8 and section 6.10 set the two readings of reversion side by side: the re-estimated relation has an estimated
+  half-life, and the pre-war relation applied after the closure is not shown to revert at the headline delay.
+- Section 8.2 names the settlement times as a reason the daily panel may show Shanghai responding, and says that the band was not
+  estimated on a spread with Shanghai's roll gaps taken out.
+- Section 5.6 lists the refiner's tail among the later additions. The analysis freeze is defined where it is named.
+- Chapter 7 says why Shanghai futures are not the hedge.
+
+**What did not change, and why.**
+- The role "Robustness only" of the spot series in Table 4.1 stays, because the data rules require that label. The caption
+  now says the comparison was not made.
+- The power of the headline test is still given in words. A figure would be a new computed quantity after the freeze, and it
+  stays with the author (`errata.md`, section 3).
+- The labels that overlap the date lines in Figure 6.2 stay, because moving them means redrawing the figure. The caption names the dates.

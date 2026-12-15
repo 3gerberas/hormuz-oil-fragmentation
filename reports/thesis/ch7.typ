@@ -35,9 +35,11 @@ measures below. The windows are those of the rest of the thesis: the pre-war win
 
 The exposure is Shanghai crude in dollars, the Gulf-linked Asian benchmark, which the research design
 fixes as the proxy for the cost of crude to a Gulf-linked Asian refiner. The hedge instrument is Brent
-futures, the headline of the question, with WTI futures beside it as a second instrument. Shengli crude,
-whose spot price #cite(<di2021shanghai>, form: "prose") hedge, is not available from a free source, so
-the exposure here is the Shanghai futures price and the comparison with their effectiveness figures in
+futures, the headline of the question, with WTI futures beside it as a second instrument. Shanghai futures are not used as
+the hedge, because their price is the exposure itself: the hedge would be perfect by construction and would say nothing
+about the Atlantic contracts. Shengli crude,
+whose spot price #cite(<di2021shanghai>, form: "prose") hedge, is not available from a free source. The
+exposure here is therefore the Shanghai futures price, and the comparison with their effectiveness figures in
 @sec-effectiveness is one of order of magnitude only.
 
 A holder of barrels hedges by selling $h$ units of futures for each unit it holds. With $r^s$ the log
@@ -51,29 +53,29 @@ its hedged return is the same series with its sign reversed. The ratio that mini
 hedged return, and the effectiveness it achieves, are the same for the two, so one estimate serves both.
 What differs is which tail is a loss. For a holder a loss is a price fall, the lower tail of $r^h$, and
 for a refiner a price rise, its upper tail. Every measure of risk in this chapter is therefore read on
-both tails, the refiner's first and the holder's beside it. The refiner's tail was added on 11 November 2026, after the planned date of the analysis freeze, 8 November,
-and before the freeze was recorded, when the first tables had measured the holder's tail only. It reads the same
+both tails, the refiner's first and the holder's beside it. The refiner's tail was added on 11 November 2026, when the first tables had measured the holder's tail only.
+That was after the planned date of the analysis freeze, 8 November, from which no new analysis was to be run, and before the freeze was recorded. The refiner's tail reads the same
 returns and the same pre-war estimates from the other side.
 
 All returns are daily log returns between consecutive complete rows of the daily panel (@sec-panel), so
 that both legs of a hedge span the same dates. Where Brent or WTI did not trade on a Shanghai trading day, its
-price is carried forward for at most #num("fill_cap") days (@sec-panel) and kept, so the hedge leg has a return of
+price is carried forward for at most #num("fill_cap") days (@sec-panel) and kept. The hedge leg then has a return of
 zero on that day and a return over two sessions on the next. Few returns are affected, and the effect on the
 measured effectiveness is small. After
 a Shanghai holiday the return spans the holiday for both legs. Each window is differenced within itself.
 The return from the last pre-war day to the first post-break one, across the closure, therefore belongs
-to neither window: it is a log return of #num("bt_closure_return", digits: 4) for Shanghai, a gain for a
-holder and a loss for a refiner, and it is taken up again in @sec-var, with the roll of the Shanghai contract that it contains.
+to neither window. It is a log return of #num("bt_closure_return", digits: 4) for Shanghai, a gain for a
+holder and a loss for a refiner, and @sec-var takes it up again, with the roll of the Shanghai contract that the return contains.
 
 A front-line return on a roll day is a step from one contract to the next and not a price move
 (@sec-contract-mechanics). The step can be measured for Shanghai, for which the vendor's feed carries
 every listed contract, but not for Brent or WTI, whose vendor publishes no per-contract history. The one
 adjustment the three legs can share is to drop every row on which either leg rolled, and that is the
 headline arm. A roll of the other Atlantic contract is not a roll of the hedge and is kept. The arm that
-keeps every row is reported beside it as a sensitivity and never instead of it: in full for the hedge ratios
+keeps every row is reported beside it as a sensitivity and never instead of it. The sensitivity is given in full for effectiveness
 (@tab-change), and in words for the measures of risk, where @sec-var names the readings that change with it. Most Brent and WTI roll
-dates are assumed from the expiry rule (@app-roll-dates), so a step on a day the table does not record
-stays in the data. A log return into or out of a price at or below zero is undefined: the
+dates are assumed from the expiry rule, and some of the detected ones are probably market moves (@app-roll-dates). A step on a day the
+table does not record therefore stays in the data, and a market move taken for a roll is dropped. A log return into or out of a price at or below zero is undefined: the
 #num("hedge_wti_pre_dropped_undefined") returns on either side of the day on which WTI settled below zero
 are dropped in both arms. @tab-returns gives the returns each window keeps and the roll rows each arm
 drops.
@@ -176,10 +178,10 @@ post-break one, so a fall is positive. For Brent it is #fx("hedge_brent_he_diff"
 per cent of the bootstrap draws show no fall. For WTI it is #fx("hedge_wti_he_diff") (interval
 #fx("hedge_wti_he_diff_lo") to #fx("hedge_wti_he_diff_hi")), with #pct("hedge_wti_he_diff_share_le0") per
 cent of the draws showing no fall. The interval of Brent holds zero, and that of WTI lies wholly below
-it, on the side of a rise; and with every row kept, the intervals of both hedges hold zero (@tab-change).
+it, on the side of a rise. With every row kept, the intervals of both hedges hold zero (@tab-change).
 No fall in effectiveness after the closure is therefore detected, and the first part of $H_3$ is not supported.
 Neither interval is read for more. An effectiveness estimated on a window as short as the one after the closure,
-#cnt("hedge_brent_post_nobs") returns, is biased upward by about one over its number of returns, a bias as large as
+#cnt("hedge_brent_post_nobs") returns, is biased upward by about one over its number of returns. That bias is as large as
 the distance of WTI's interval from zero, so the rise for WTI is not read as a result, and it does not survive
 keeping the roll rows either. For the same reason the upper end of Brent's interval is not read as a bound on a fall. The data show no hedge made less effective by the closure, only one that was weak before it and not weaker after it.
 
@@ -192,14 +194,14 @@ keeping the roll rows either. For the same reason the upper end of Brent's inter
 }
 
 Effectiveness is a share, and a share can hold while the risk it is a share of changes. The variance of the hedged
-return, the basis risk that @ch-intro asks about, rose for Shanghai on Brent from #fixed(t18-cell("Brent", "roll days dropped", "Pre-war").at(17), d: 6) before the war to #fixed(t18-cell("Brent", "roll days dropped", "Post-break").at(17), d: 6) after the closure, about threefold, and that of the unhedged return rose by almost the same factor, from #fixed(t18-cell("Brent", "roll days dropped", "Pre-war").at(16), d: 6) to #fixed(t18-cell("Brent", "roll days dropped", "Post-break").at(16), d: 6). For WTI the hedged variance rose from #fixed(t18-cell("WTI", "roll days dropped", "Pre-war").at(17), d: 6) to #fixed(t18-cell("WTI", "roll days dropped", "Post-break").at(17), d: 6), and the unhedged from #fixed(t18-cell("WTI", "roll days dropped", "Pre-war").at(16), d: 6) to #fixed(t18-cell("WTI", "roll days dropped", "Post-break").at(16), d: 6). The hedge removed a similar small share of a risk that had grown, so what it left a refiner exposed to rose about as much as the exposure did. These are point values: the intervals of this section are for ratios and effectiveness and not for variances.
+return, the basis risk that @ch-intro asks about, rose for Shanghai on Brent from #fixed(t18-cell("Brent", "roll days dropped", "Pre-war").at(17), d: 6) before the war to #fixed(t18-cell("Brent", "roll days dropped", "Post-break").at(17), d: 6) after the closure, about threefold. That of the unhedged return rose by almost the same factor, from #fixed(t18-cell("Brent", "roll days dropped", "Pre-war").at(16), d: 6) to #fixed(t18-cell("Brent", "roll days dropped", "Post-break").at(16), d: 6). For WTI the hedged variance rose from #fixed(t18-cell("WTI", "roll days dropped", "Pre-war").at(17), d: 6) to #fixed(t18-cell("WTI", "roll days dropped", "Post-break").at(17), d: 6), and the unhedged from #fixed(t18-cell("WTI", "roll days dropped", "Pre-war").at(16), d: 6) to #fixed(t18-cell("WTI", "roll days dropped", "Post-break").at(16), d: 6). The hedge removed a similar small share of a risk that had grown, so what it left a refiner exposed to rose about as much as the exposure did. These are point values: the intervals of this section are for ratios and effectiveness and not for variances.
 
 #block(breakable: false)[#figure(
   text(size: 9pt, table(
     columns: 8,
     align: (left, left) + (right,) * 6,
     table.header(
-      [Hedge], [Arm], [HE before], [HE after], [Pre-war ratio], [Fall], [Interval], [No fall (%)],
+      [Hedge], [Arm], [HE before], [HE after], [HE, pre-war ratio], [Fall], [Interval], [No fall (%)],
     ),
     ..t18.filter(r => r.at(2) == "Post-break").map(r => {
       let pre = t18-cell(r.at(0), r.at(1), "Pre-war")
@@ -213,7 +215,7 @@ return, the basis risk that @ch-intro asks about, rose for Shanghai on Brent fro
     table.hline(),
   )),
   caption: [The change in HE from the pre-war window to the window after the closure.
-    The pre-war ratio is the effectiveness after the closure of the ratio estimated before it. A fall is
+    HE, pre-war ratio is the effectiveness after the closure of the hedge ratio estimated before it. A fall is
     positive, and the interval is that of the fall. No fall is the share of the bootstrap draws of the
     pre-war value less the post-break value that are zero or below.],
 ) <tab-change>]
@@ -222,11 +224,11 @@ A refiner fixes its ratio before the war and carries it into the closure. Applie
 the closure, the pre-war ratio of Brent removes #fx("hedge_brent_post_he_prewar_ratio") of the variance
 and that of WTI #fx("hedge_wti_post_he_prewar_ratio"), against #fx("hedge_brent_pre_he") and
 #fx("hedge_wti_pre_he") in the window in which they were estimated. Out of sample the ratio did not go
-stale. Keeping the roll rows moves each of these numbers a little and does not change that reading; it does change the reading of the fall in effectiveness for WTI, as noted above (@tab-change).
+stale. Keeping the roll rows moves each of these numbers a little and does not change that reading. It does change the reading of the fall in effectiveness for WTI, as noted above (@tab-change).
 
 @fig-ratio shows how far the ratio moves. In windows as long as the sample after the closure
 (#cnt("hedge_window") trading days, #cnt("hedge_rolling_windows") windows) the ratio of Brent runs from
-#fx("hedge_brent_rolling_ratio_min") to #fx("hedge_brent_rolling_ratio_max"), and the estimate after the
+#fx("hedge_brent_rolling_ratio_min") to #fx("hedge_brent_rolling_ratio_max"). The estimate after the
 closure lies inside that range, so it is not read as a break. The range is taken over every window, the one after the closure included, and its upper end comes from a window wholly before the war. In windows of 52 weeks the last gives
 #fx("hedge_brent_year_last_ratio") for Brent and #fx("hedge_wti_year_last_ratio") for WTI. A window of
 52 weeks is longer than the sample after the closure, so none lies wholly after it and the last two
@@ -241,7 +243,7 @@ their ratio is a dynamic one from a multivariate GARCH model and not a least-squ
 The comparison is of order of magnitude only.
 
 Two things follow for the rest of the chapter. The hedge never removed much of the variance of Shanghai's
-returns, before the war or after it, and no fall was detected after it, so the risk a refiner carried through the closure was the risk of the exposure itself, which is the subject of @sec-var. The daily measure may understate what the hedge does, because Shanghai and the Atlantic futures close at different times of day and news can reach one a day after the other. That is a caveat on the measure. No cause is diagnosed here for the low effectiveness in either window, or for any change in it.
+returns, before the war or after it, and no fall was detected after it. The risk a refiner carried through the closure was therefore the risk of the exposure itself, which is the subject of @sec-var. The daily measure may understate what the hedge does, because Shanghai and the Atlantic futures close at different times of day and news can reach one a day after the other. That is a caveat on the measure. No cause is diagnosed here for the low effectiveness in either window, or for any change in it.
 
 #block(breakable: false)[#figure(
   image("figures/F07_hedge_ratio_rolling.svg", width: 90%),
@@ -359,7 +361,7 @@ returns, before the war or after it, and no fall was detected after it, so the r
   }
 }
 
-The VaR of a position at the confidence level $c$ is the loss that it exceeds on a share #box[$1 - c$] of days, and its ES is the mean loss on the days on which that loss is exceeded, the
+The VaR of a position at the confidence level $c$ is the loss that it exceeds on a share #box[$1 - c$] of days. Its ES is the mean loss on the days on which that loss is exceeded, the
 coherent alternative of #cite(<artzner1999coherent>, form: "prose"). Both are estimated from the daily
 returns of @sec-hedging as the empirical quantile and the mean of the returns beyond it, at 95 and 99 per
 cent. The positions are the unhedged exposure and the hedged one, which carries the pre-war ratio of
@@ -381,8 +383,8 @@ after the closure, on #cnt("hedge_brent_post_nobs"). For a holder it is
 tails the interval after the closure lies wholly above the one before it (@tab-var). The expected
 shortfall rises as well, but its two intervals separate only for the refiner, and only with the roll rows dropped. At 99 per cent the window
 after the closure holds #c19("Brent", "Post-break", "price rise", "unhedged", 99).tail returns beyond its quantile, so the 99 per cent figures are not read here. Hedging changes none of
-this: in every cell, at both levels, for both measures and both tails, the hedged interval overlaps the
-unhedged one, as the low effectiveness of @sec-effectiveness leads one to expect.
+this: in every cell of @tab-var, for both measures and both tails, the hedged interval overlaps the
+unhedged one, and the same holds at 99 per cent, which the table does not show, as the low effectiveness of @sec-effectiveness leads one to expect.
 
 #block(breakable: false)[#figure(
   text(size: 8.5pt, table(
@@ -412,23 +414,23 @@ unhedged one, as the low effectiveness of @sec-effectiveness leads one to expect
 ) <tab-var>]
 
 Whether the pre-war model was right after the closure is a question of coverage. The VaR estimated on
-the pre-war window is held fixed and set against each return after it, and a hit is a loss strictly
-beyond the VaR of its tail, a return below minus the VaR for a holder and above it for a refiner. The return across the closure, from #longdate("prewar_end") to
+the pre-war window is held fixed and set against each return after it. A hit is a loss strictly
+beyond the VaR of its tail: a return below minus the VaR for a holder, and above it for a refiner. The return across the closure, from #longdate("prewar_end") to
 #longdate("break_date"), belongs to neither window and is not scored. If the model were right, hits would
 arrive with probability #box[$1 - c$] and independently of one another. The likelihood-ratio test of
 #cite(<kupiec1995techniques>, form: "prose") checks the first of these and that of
 #cite(<christoffersen1998evaluating>, form: "prose") the second, and the two combine into a test of
 conditional coverage. The first is the test that the second part of $H_3$ names. The windows are short:
 after the closure they hold #cnt("hedge_brent_post_nobs") returns for Brent and
-#cnt("hedge_wti_post_nobs") for WTI, so at 99 per cent only #num(bt("brent", "unhedged", 99, "fall", "expected"))
-hits are expected, too few for the chi-squared approximation behind Kupiec's statistic to be trusted. The exact binomial probability of at least as many hits is therefore reported beside it. Kupiec's test is two-sided, since it rejects too few hits as well as too many, and the exact probability is one-sided, so where hits exceed those expected the two are not like for like: the one-sided Kupiec probability is then half the two-sided one. A cell counts as a rejection when its probability is below 5 per cent. No level was fixed in advance as the primary
+#cnt("hedge_wti_post_nobs") for WTI. At 99 per cent only #num(bt("brent", "unhedged", 99, "fall", "expected"))
+hits are then expected, too few for the chi-squared approximation behind Kupiec's statistic to be trusted. The exact binomial probability of at least as many hits is therefore reported beside it. Kupiec's test is two-sided, since it rejects too few hits as well as too many, while the exact probability is one-sided. Where hits exceed those expected, the two are not like for like: the one-sided Kupiec probability is then half the two-sided one. A cell counts as a rejection when its probability is below 5 per cent. No level was fixed in advance as the primary
 one. This chapter reads the 95 per cent level first, because a correct model expects about #num(bt("brent", "unhedged", 95, "fall", "expected")) hits there and the tests have power, and the 99 per cent level, with about #num(bt("brent", "unhedged", 99, "fall", "expected")), is reported beside it. The cells are not independent replications: the two positions share their days, and the hits at 99 per cent are among those at 95 per cent.
 
 On the holder's tail the pre-war VaR failed at 95 per cent. It was exceeded
 #cnt(bt("brent", "unhedged", 95, "fall", "hits")) times on the sample of Brent and
 #cnt(bt("wti", "unhedged", 95, "fall", "hits")) times on that of WTI, where
 #num(bt("brent", "unhedged", 95, "fall", "expected")) and
-#num(bt("wti", "unhedged", 95, "fall", "expected")) are expected, and Kupiec's test rejects in every cell
+#num(bt("wti", "unhedged", 95, "fall", "expected")) are expected. Kupiec's test rejects in every cell
 ($p < 0.001$, @tab-backtest). Independence is not rejected in any cell of the holder's tail at either
 level, so the test finds no clustering from one day to the next, though with so few hits it has little power to
 find it. At 99 per cent the evidence is thin. The #cnt(bt("brent", "unhedged", 99, "fall", "hits")) hits on Brent, against #num(bt("brent", "unhedged", 99, "fall", "expected")) expected, give #pv(bt("brent", "unhedged", 99, "fall", "kupiec_p")) on Kupiec's test, which does not reject at 5 per cent, and #pv(bt("brent", "unhedged", 99, "fall", "binom_p")) on the exact test, which does. The two are not like for like: the one-sided Kupiec probability, the one for an excess of hits, is half of the two-sided value and so is below 5 per cent, and it rejects. The #cnt(bt("wti", "unhedged", 99, "fall", "hits")) hits on WTI give #pv(bt("wti", "unhedged", 99, "fall", "kupiec_p")) and #pv(bt("wti", "unhedged", 99, "fall", "binom_p")), and neither rejects. At 99 per cent the holder's tail is therefore rejected for Brent on the one-sided reading and on the exact test but not on the two-sided Kupiec test, and not for WTI. The cell is borderline and is not read as a result.
@@ -441,19 +443,19 @@ and #num(bt("wti", "unhedged", 99, "rise", "expected")) are. Every Kupiec probab
 below 0.00001 and the exact probabilities agree, so coverage is rejected at both levels, the 99 per cent
 level included, at which Kupiec's test did not reject the holder's. Neither gap between the tails is tested, since both tails are scored on the same days. At 99 per cent the refiner's
 counts are more than twice the holder's, and at 95 per cent they are higher, but by less. Independence is rejected at
-1 per cent only for WTI at 95 per cent, hedged and unhedged alike (#pv(bt("wti", "unhedged", 95, "rise", "ind_p"))),
-so with the roll rows dropped the test does not show Brent's hits clustering from one day to the next, although
-@fig-backtest shows them gathered in March and from July to September. Both tests have blind spots: neither looks at how far a loss goes beyond the VaR, the independence test sees only clustering from one day to the next, and it is read on neighbouring rows of the kept sample, which skips the dropped roll days. The return across the closure, a log return of
-#num("bt_closure_return", digits: 4) for the exposure, is not scored, but set against the pre-war VaR it is a hit in #beyond("price rise") of the #cells("price rise") cells of @tab-backtest for the refiner and in #beyond("price fall") of the #cells("price fall") for the holder: the closure was a loss for the buyer of crude and a gain for the holder of it. The return includes the roll of the Shanghai contract on #longdate("break_date"), a step of #fixed(roll-gap, d: 2) per cent that the splice introduces. Without the step the return of the exposure is smaller by that amount. It is then still beyond the 95 per cent VaR of the refiner's tail for both instruments and short of the 99 per cent VaR for both, so at 99 per cent the return across the closure is a hit only with the step.
+1 per cent only for WTI at 95 per cent, hedged and unhedged alike (#pv(bt("wti", "unhedged", 95, "rise", "ind_p"))).
+With the roll rows dropped, the test therefore does not show Brent's hits clustering from one day to the next, although
+@fig-backtest shows them gathered in March and from July to September. Both tests have blind spots. Neither looks at how far a loss goes beyond the VaR, and the independence test sees only clustering from one day to the next, read on neighbouring rows of the kept sample, which skips the dropped roll days. The return across the closure, a log return of
+#num("bt_closure_return", digits: 4) for the exposure, is not scored. Set against the pre-war VaR, however, it is a hit in #beyond("price rise") of the #cells("price rise") cells of @tab-backtest for the refiner and in #beyond("price fall") of the #cells("price fall") for the holder: the closure was a loss for the buyer of crude and a gain for the holder of it. The return includes the roll of the Shanghai contract on #longdate("break_date"), a step of #fixed(roll-gap, d: 2) per cent that the splice introduces. Without the step the return of the exposure is smaller by that amount. It is then still beyond the 95 per cent VaR of the refiner's tail for both instruments and short of the 99 per cent VaR for both, so at 99 per cent the return across the closure is a hit only with the step.
 
 With every row kept, the failures at 95 per cent on both tails and at 99 per cent on the refiner's tail are
-the same, but the readings near the line change, so each of the following holds only with the roll rows
-dropped. The refiner's expected shortfall intervals before and after the closure overlap. On the refiner's
+the same. The readings near the line change, however, and each of the following is the reading with every row
+kept. The refiner's expected shortfall intervals before and after the closure overlap. On the refiner's
 95 per cent tail independence is rejected at 1 per cent for Brent unhedged
 (#pv(bt("brent", "unhedged", 95, "rise", "ind_p") + "_unadj")) and no longer for WTI hedged
 (#pv(bt("wti", "hedged", 95, "rise", "ind_p") + "_unadj")). On the holder's 99 per cent tail neither the exact test
 (#pv(bt("brent", "unhedged", 99, "fall", "binom_p") + "_unadj")) nor the one-sided Kupiec test rejects for Brent, so
-the borderline reading above does not survive, and the hedged cells at that level, which are not read, move
+the borderline reading above does not survive. The hedged cells at that level, which are not read, move
 across the line in both directions. In @sec-held the pre-war buffer covers more than half of the shortfall after
 the closure, and the holder's extra excludes zero more clearly.
 
@@ -498,7 +500,7 @@ the refiner's hits are the returns above its lines, those of the holder the retu
 ) <fig-backtest>
 
 These counts describe one window of #cnt("hedge_brent_post_nobs") returns in a single event, and they are
-not independent draws, which is why the test of independence is read beside that of the hit rate. No cause is diagnosed here. A static forecast can fail in any period of stress, and this chapter does not show that the failure after the closure is peculiar to the closure, only that it followed it. The pre-war model is a static forecast that was never updated, so the test asks
+not independent draws, which is why the test of independence is read beside that of the hit rate. No cause is diagnosed here. A static forecast can fail in any period of stress, and this chapter does not show that the failure after the closure is peculiar to the closure, only that it followed it. The pre-war model is a static forecast that was never updated. The test therefore asks
 whether a refiner who set limits before the war was protected during it, and not whether a model
 re-estimated through the closure would have done better. The loss is that of the price of Shanghai crude
 in dollars, a proxy for the cost of an Asian refiner's crude and not a book of positions. Read with
@@ -570,9 +572,9 @@ in every cell. At 99 per cent every interval includes zero, on the #c19("Brent",
 Hedging does not close the gap. With the pre-war ratio of Brent, #fx("hedge_brent_pre_ratio") (interval #fx("hedge_brent_pre_ratio_lo") to
 #fx("hedge_brent_pre_ratio_hi")), the
 expected shortfall of the refiner after the closure is
-#usd-ci(vk("brent", "post", "hedged", 95, "rise", "es_usd")) dollars per barrel and the extra is
+#usd-ci(vk("brent", "post", "hedged", 95, "rise", "es_usd")) dollars per barrel. The extra is
 #usd-ci(bt("brent", "hedged", 95, "rise", "es_extra_usd")), inside the interval of the unhedged one. That is
-what @sec-effectiveness leads one to expect: even the ratio estimated on the returns after the closure
+what @sec-effectiveness leads one to expect. Even the ratio estimated on the returns after the closure
 removes only #pct("hedge_brent_post_he", d: 1) per cent of their variance (#pct("hedge_brent_post_he_lo", d: 1) to
 #pct("hedge_brent_post_he_hi", d: 1) per cent), so a hedge of this kind is not a
 substitute for a buffer.
@@ -580,7 +582,7 @@ substitute for a buffer.
 The figures are per barrel, for the price of Shanghai crude in dollars, which stands in for an Asian
 refiner's cost of crude. They are not a book of positions, and a refiner that bought forward or passes its
 costs through is not this one. They are also after the event: the extra is what the pre-war model missed,
-not what could have been known on #longdate("prewar_end"). The returns beyond the quantile after the closure are few, so the expected shortfall is the mean of that few, and each interval allows for dependence in blocks but not for a
+not what could have been known on #longdate("prewar_end"). The returns beyond the quantile after the closure are few, so the expected shortfall is the mean of that few. Each interval allows for dependence in blocks but not for a
 change of regime within the window. No cause is diagnosed, and no hedging policy is recommended.
 
-The chapter therefore finds two things. The hedge removed little of the variance of the exposure's return and no fall in its effectiveness after the closure was detected, so the first part of $H_3$ is not supported, and the basis risk it left, the variance of the hedged return, rose about threefold with the variance of the exposure. The risk of the exposure itself rose, and a model fitted before the war did not cover it: for a refiner at 95 per cent the expected shortfall after the closure was higher than the buffer of the pre-war model by #usd(bt("brent", "unhedged", 95, "rise", "es_extra_usd")) dollars per barrel.
+The chapter therefore finds two things. The hedge removed little of the variance of the exposure's return, and no fall in its effectiveness after the closure was detected, so the first part of $H_3$ is not supported, and the basis risk it left, the variance of the hedged return, rose about threefold with the variance of the exposure. The risk of the exposure itself rose, and a model fitted before the war did not cover it. For a refiner at 95 per cent, the expected shortfall after the closure was higher than the buffer of the pre-war model by #usd(bt("brent", "unhedged", 95, "rise", "es_extra_usd")) dollars per barrel.

@@ -1,9 +1,30 @@
-#import "template.typ": ph, phnote, phcite, phref, phfig, phtab, phcode, num
+#import "template.typ": ph, phnote, phcite, phref, phfig, phtab, phcode, num, nums, longdate
 
 // Appendix A - roll dates and contract identity (T2) - S7, Fri 13 Nov
 // The table is generated; this file only presents it (see tables/T02_roll_dates.csv).
 
 = Roll Dates and Contract Identity <app-roll-dates>
+
+// The WTI jumps that Brent shares, and the WTI roll dated on the negative settlement. T02 columns: 0 series, 1 and 2
+// contract year and month, 3 computed last day, 6 roll date, 8 method.
+#let contract-label(year, month) = datetime(
+  year: int(year),
+  month: int(month),
+  day: 1,
+).display("[month repr:short] [year]")
+#let iso-day(d) = {
+  let (y, m, day) = d.split("-").map(int)
+  datetime(year: y, month: m, day: day).display("[day padding:none] [month repr:long] [year]")
+}
+#let jumps(series) = csv("tables/T02_roll_dates.csv").slice(1).filter(r => r.at(0) == series and r.at(8) == "jump_detected")
+#let shared-jumps = {
+  let brent = jumps("BZ=F").map(r => r.at(6))
+  let rows = jumps("CL=F").filter(r => brent.contains(r.at(6)))
+  assert(rows.len() > 0 and rows.all(r => r.at(6) > r.at(3)), message: "a WTI jump shared with Brent no longer falls after the last day")
+  rows.map(r => r.at(6))
+}
+#let negative-roll = jumps("CL=F").find(r => r.at(6) == nums.at("wti_negative_settlement"))
+#assert(negative-roll.at(6) < negative-roll.at(3), message: "the negative settlement no longer precedes the last day")
 
 @tab-roll-dates lists every contract switch behind the three front-line series.
 The three series reach it by two different routes, and the Method column records
@@ -17,24 +38,29 @@ return whose modified $z$-score, which is median-based and measured against a
 local baseline, reaches #num("roll_jump_z"). A month whose window holds no such move
 is recorded as an assumed expiry, at the computed date itself. Of
 #num("roll_contract_months_brent_wti") contract months,
-#num("roll_jumps_detected_brent_wti") carry a detected jump. The vendor
-publishes no per-contract history for these two tickers, so the _size_ of each
-splice cannot be recovered, only its approximate date, and the two gap columns
+#num("roll_jumps_detected_brent_wti") carry a detected jump. A detected jump is not proof of a switch, because prices
+alone cannot separate a switch from a market move in the same window, and some of these dates are probably market moves.
+For WTI the date given to the #contract-label(..negative-roll.slice(1, 3)) contract, #longdate("wti_negative_settlement"), is the day of the negative
+settlement, which came before the contract's last day. The WTI dates #shared-jumps.map(iso-day).join(", ", last: " and ") fall
+after the last day of the expiring contract, and Brent has a detected jump on the same days. Where a detected
+date is a market move, the true switch lies on another day, which the table does not record. The vendor
+publishes no per-contract history for these two tickers. The _size_ of each
+splice therefore cannot be recovered, only its approximate date, and the two gap columns
 of the table are not available for any Brent or WTI row.
 
 For Shanghai SC the switch is _observed_ rather than inferred. The series is
 constructed in this thesis from the exchange's per-contract daily listing, so
-the day the front-line contract changes is known exactly, and the two contracts are both quoted on the last day of the old one, which
+the day the front-line contract changes is known exactly. Both contracts are also quoted on the last day of the old one, which
 measures the splice directly. The #num("roll_switches_sc") SC switches are
 therefore reported with two distinct figures, which must not be confused. The
 _roll gap_ compares the two contracts on the last day both are quoted, so it is
-purely the step the splice introduces: its median absolute value is
+purely the step the splice introduces. Its median absolute value is
 #num("roll_gap_abs_median_pct_sc", digits: 2) per cent, and it is positive at
 #num("roll_gap_positive_sc") of #num("roll_switches_sc") switches, a lean in
-one direction and not symmetric noise, although the signs of successive rolls
-may not be independent, so the sign test of @ch-data overstates the evidence. The _spliced return_ is the one-day move
+one direction and not symmetric noise. The signs of successive rolls
+may not be independent, however, so the sign test of @ch-data overstates the evidence. The _spliced return_ is the one-day move
 the constructed series prints on the roll date, which is the gap plus that day's
-genuine market move, and its median absolute value is
+genuine market move. Its median absolute value is
 #num("spliced_return_abs_median_pct_sc", digits: 2) per cent. Only the first is
 an artefact of changing contract, and treating the second as one overstates the
 artefact and can misattribute its direction.
@@ -49,11 +75,6 @@ because that rule is contradicted by SC's early history, as
   "assumed_expiry": "Assumed expiry",
   "observed_switch": "Observed switch",
 )
-#let contract-label(year, month) = datetime(
-  year: int(year),
-  month: int(month),
-  day: 1,
-).display("[month repr:short] [year]")
 #let or-na(v) = if v == "" { "n/a" } else { v }
 
 #figure(
@@ -92,7 +113,7 @@ because that rule is contradicted by SC's early history, as
     Method is how the roll date was established: a jump was detected in the
     window, none was and the computed termination date is used (an assumed
     expiry), or the switch is observed in the SC listing. Gap compares the two contracts
-    on the last day both are quoted, isolating the splice, and Spliced return is
+    on the last day both are quoted, isolating the splice. Spliced return is
     the return the constructed series prints on the roll date, which also
     contains that day's own market move. Both are n/a for Brent and WTI, whose
     vendor publishes no per-contract history.],

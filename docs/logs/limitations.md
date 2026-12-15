@@ -393,6 +393,9 @@ this file (detailed plan section 6).
   simulated for its own window (`p_sim`, `crit_05`) and beside a placebo of the same statistic at every pre-war date. The reference takes the 5 per
   cent partition's breaks as true and the noise as gaussian, so volatility clustering is not reproduced; the placebo's windows overlap (about thirteen
   disjoint ones in the pre-war daily sample) and a real shift in the pre-war spread is in it. The two sub-windows hold as few as 26 daily and 5 weekly rows.
+- **The band is not estimated on a spread without Shanghai's roll gaps (THS-123, D-096).** Only the test of the shift and the 5 per
+  cent break search were repeated with the gaps taken out. The threshold before and after the closure comes from unadjusted
+  levels, so it may carry some of those steps. Section 8.2 says so; nothing was rerun, because the analysis is frozen.
 - **Only the SC leg of the spread can be adjusted for roll gaps (THS-44, D-011, D-056).** T29 takes the measured gaps of the SC rolls out and finds the
   shift and a break near the closure still there; the gaps of Brent's and WTI's rolls are not measurable, because only their continuous series are held,
   so an artefact in either is not excluded. The roll on 2 March itself carries a gap of +1.96 per cent in the Shanghai leg and the six later ones compound to

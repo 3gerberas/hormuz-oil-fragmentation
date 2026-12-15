@@ -99,13 +99,13 @@ not, is labelled I(0). It is an extension of that rule, and is what reads a firs
 difference as stationary. The tests are applied to log prices in levels and in first
 differences, for Brent, WTI and Shanghai SC in dollars and in yuan, over the
 full sample at daily and weekly frequency. The baseline includes a constant and
-no trend, with lags chosen by the Schwarz criterion; the Akaike criterion and a
+no trend, with lags chosen by the Schwarz criterion. The Akaike criterion and a
 constant with a linear trend are reported alongside. The Zivot--Andrews test,
 which allows one break at an unknown date, is reported next to each verdict and
 does not enter it. The weekly window used in the replication is tested as well,
 because the replication assumes integrated series there. It is built as that
-study built it, with stale prices carried forward without a limit, so its
-verdicts are reported apart from those for the thesis's own panels, and the
+study built it, with stale prices carried forward without a limit. Its
+verdicts are therefore reported apart from those for the thesis's own panels, and the
 counts of I(1) and ambiguous verdicts below leave them out.
 
 #figure(
@@ -137,10 +137,12 @@ own panels in @tab-integration, #num("ur_own_i1") are I(1),
 #ur-list(ur-own.filter(r => r.at(28) == "I(1)")) are I(1). The ambiguous
 cases are #ur-list(ur-own.filter(r => r.at(28) == "ambiguous")). In each of
 them ADF and PP fail to reject and KPSS rejects, which is the pattern of a unit
-root, but DF-GLS rejects at 5 per cent, and the rule does not let the three
+root. DF-GLS, however, rejects at 5 per cent, and the rule does not let the three
 tests that share a null be outvoted. The first difference is stationary in all
 #num("ur_diff_total") combinations, on every sample, so no series is integrated of
-order two.
+order two. All are in logarithms: the #num("ur_own_series") of the thesis's own panels and the #num("ur_rep_series") of the
+replication window, both in @tab-integration, and the #num("ur_train_log_series") of the training weeks introduced below. The results for the first differences, for the
+training weeks and under the other specifications quoted here are kept with the code (@app-code) and not in a table of this thesis.
 
 The verdict depends on the deterministic term and not on the lag criterion.
 Replacing the Schwarz criterion with the Akaike changes
@@ -148,7 +150,7 @@ Replacing the Schwarz criterion with the Akaike changes
 thesis's own panels. Adding a linear trend changes #num("ur_changed_under_trend"),
 because with a trend #num("ur_i1_with_trend") of them read I(1). The thesis keeps
 the constant as its baseline, and reports the trend specification beside it
-instead of adopting whichever reads more cleanly. The I(1) verdicts are also close to the margin: in
+instead of adopting whichever reads more cleanly. The I(1) verdicts are also close to the margin. In
 #num("ur_own_i1_marginal") of the #num("ur_own_i1") I(1) verdicts on the
 thesis's own panels, the DF-GLS $p$-value lies within
 #num("ur_marginal_band", digits: 2) of the 5 per cent line, so a small change of
@@ -156,8 +158,9 @@ specification would make them ambiguous.
 
 In the replication window, all #num("ur_rep_spec_rows") combinations of series and
 specification are I(1), so that exercise proceeds on integrated series. That says nothing about the thesis's own panels, which were
-built differently. Because @sec-rank estimates on dollar prices and on two windows, the whole replication window and the training weeks, the part of the window before the
-final year that the replicated study holds back for testing, the same rule was applied to those series as well.
+built differently. @sec-rank estimates on dollar prices and on two windows: the whole replication window, and the training weeks,
+which are the part of the window before the final year that the replicated study holds back for testing. The same
+rule was therefore applied to those series as well.
 On price levels, in dollars and, for Shanghai SC, in yuan, #num("ur_rep_lev_i1") of
 #num("ur_rep_lev_series") series are I(1) over the whole window and #num("ur_train_lev_i1") of #num("ur_train_lev_series") over
 the training weeks. In logarithms over the training weeks
@@ -165,8 +168,8 @@ the training weeks. In logarithms over the training weeks
 #num("ur_train_log_ambiguous") is ambiguous: Shanghai SC in yuan, where none of the
 four tests rejects, KPSS included, so the data do not choose between the two readings. The Zivot--Andrews test does not reject a unit root in any of the
 #num("ur_za_total") combinations at the baseline. With a trend it rejects in all #za-trend.len() combinations on
-the training weeks, in logarithms and in levels, each placing the break on #za-date, so on that window one break
-in a trend is an alternative the data do not rule out. The test sits beside the rule and changes no verdict.
+the training weeks, in logarithms and in levels. Each of them places the break on #za-date, so on that window one
+break in a trend is an alternative the data do not rule out. The test sits beside the rule and changes no verdict.
 
 Four qualifications apply. Shanghai SC enters as unadjusted front-line levels,
 so each contract splice is treated by the tests as an ordinary movement. WTI
@@ -184,7 +187,7 @@ is I(0), and #num("ur_own_ambiguous", digits: 0) are ambiguous, which the rule d
 
 The replication of #cite(<fanelli2026hmm>, form: "prose") starts from a vector
 autoregression in the levels of weekly Brent, Shanghai SC and WTI prices in
-dollars, with a lag order chosen by the Schwarz criterion, and a Johansen trace
+dollars, with a lag order chosen by the Schwarz criterion. It then applies a Johansen trace
 test for the number of cointegrating relations. This section repeats both steps
 on the replication panel, built to reproduce the study's published observation
 counts, and sets the results beside the published ones. A model with $k$ lagged
@@ -198,13 +201,13 @@ not say whether its estimates use the whole sample or only the training sample
 that ends before the test sample begins, so both are used: the full
 #num("jo_n_full") weeks and the #num("jo_n_train") weeks before the test
 sample. It also describes its model as a second-order autoregression while
-writing the error-correction form with two lagged differences, so zero, one and
-two lagged differences are all run, together with the orders the two criteria
+writing the error-correction form with two lagged differences. Zero, one and
+two lagged differences are therefore all run, together with the orders the two criteria
 select, and the headline is the two-lag form of its own equation. That
 specification follows the equation the study prints, which is how it was first
 chosen. A preliminary run on this panel then showed that it came closest to the
-published statistics, so the headline is not an independent test of them: the
-table of every combination, and not the headline alone, is the evidence, and
+published statistics, so the headline is not an independent test of them. The
+evidence is the table of every combination, not the headline alone, and
 neither window was designated primary before the data were seen.
 
 On the training window the Schwarz and Akaike criteria both select
@@ -296,26 +299,29 @@ single relation and several, which @sec-baselines reports across studies,
 therefore also appears within this one panel when only the treatment of the
 prices changes. Rank one holds in some specifications and not in others.
 
-The replication was to be judged by three conditions fixed in advance: the trace test finds one relation at
-5 per cent; the coefficient of Shanghai is significant at 5 per cent and lies within two published standard errors
-of the published #num("vecm_ffr_alpha_sc", digits: 3), from #num("vecm_gate_alpha_lo", digits: 3) to
-#num("vecm_gate_alpha_hi", digits: 3)\; and neither the coefficient of Brent nor that of WTI is significant.
+The replication was to be judged by three conditions fixed in advance:
 
-For the rank condition of the replication, rank one at 5 per cent, the result
-is therefore conditional: it holds for dollar prices on the training window at
+- the trace test finds one relation at 5 per cent;
+- the coefficient of Shanghai is significant at 5 per cent and lies within two published standard errors of the
+  published #num("vecm_ffr_alpha_sc", digits: 3), from #num("vecm_gate_alpha_lo", digits: 3) to
+  #num("vecm_gate_alpha_hi", digits: 3)\;
+- and neither the coefficient of Brent nor that of WTI is significant.
+
+Measured against the rank grid above, the result for the rank condition, rank one at 5 per cent, is
+conditional. It holds for dollar prices on the training window at
 every order tried, on the full window only with two lagged differences, and for
 logarithms in one long-lag combination. The statistics are compared with the
-published ones only descriptively. The published values come with no tolerance;
-the trace test is known to reject too often in samples of this length, and the
+published ones only descriptively. The published values come with no tolerance.
+The trace test is also known to reject too often in samples of this length, and the
 small-sample scaling lowers the statistics without supplying critical values
-for them; and the training window is one of several readings of the study's
+for them. Finally, the training window is one of several readings of the study's
 sample.
 
 Three qualifications apply. The replication panel carries stale prices forward
 without a limit, as the study's does, so some weekly observations are not
 trades. It omits the week of #longdate("wti_negative_settlement"), when WTI
-settled below zero, so that its weekly count equals the published one; the
-omission was inferred from the counts, is not documented in the study, and
+settled below zero, so that its weekly count equals the published one. The
+omission was inferred from the counts and is not documented in the study, and it
 leaves a two-week step that the autoregression treats as one. The integration
 orders of the previous section carry over to the dollar prices used here, on both
 windows. Nothing in this section describes the thesis's own panels.
@@ -327,8 +333,8 @@ error-correction model gives the adjustment coefficient of each series and the
 vector that defines the spread. The cells and the windows are those of the
 previous section, and the headline is again dollar prices with two lagged
 differences. Whether a series adjusts at all is tested twice: by the $t$-test of
-its coefficient, and by the likelihood-ratio test that the coefficient is zero,
-which asks whether the series is weakly exogenous for the long-run relation and
+its coefficient, and by the likelihood-ratio test that the coefficient is zero.
+The second asks whether the series is weakly exogenous for the long-run relation, and it
 does not rest on a standard error taken conditional on the estimated spread. In every dollar cell the two give the same verdict.
 
 #block(breakable: false)[#figure(
@@ -366,20 +372,20 @@ likelihood-ratio statistic is #num("vecm_lr_sc_train", digits: 1) and
 is rejected. For Brent and WTI the statistics in @tab-adjustment are well below
 it in both windows, and their coefficients are small beside their standard
 errors. The same holds in each of the #num("vecm_levels_specs") dollar specifications,
-which include zero and one lagged difference: the adjustment of Shanghai is
+which include zero and one lagged difference. In #num("vecm_sc_cells") of them the adjustment of Shanghai is
 significant at 5 per cent and lies inside the band from
 #num("vecm_gate_alpha_lo", digits: 3) to #num("vecm_gate_alpha_hi", digits: 3)
-that the published estimate and its standard error set, in #num("vecm_sc_cells") of them, and neither Brent nor WTI
-adjusts significantly in #num("vecm_others_cells"). The trace test of the
+that the published estimate and its standard error set, and in #num("vecm_others_cells") neither Brent nor WTI
+adjusts significantly. The trace test of the
 previous section finds one relation in #num("jo_levels_rank1") of these specifications,
 and two on the full window with fewer than two lagged differences, where one is
 imposed here regardless.
 
 In logarithms the pattern holds in part. Neither Brent nor WTI adjusts
-significantly in any of the #num("vecm_logs_specs") specifications, but the adjustment of
-Shanghai is significant in #num("vecm_logs_sc_cells") of them: with no lagged
+significantly in any of the #num("vecm_logs_specs") specifications. The adjustment of
+Shanghai, however, is significant in #num("vecm_logs_sc_cells") of them: with no lagged
 difference in both windows, and at the long order that the Akaike criterion
-selects on the full window, which is the one logarithm specification where the trace test
+selects on the full window. That full-window cell is the one logarithm specification where the trace test
 finds a single relation. It is not significant at one and two lagged
 differences, where the trace test finds two relations, nor at the Akaike order
 on the training window, where it finds none. The published adjustment pattern
@@ -403,10 +409,10 @@ and #num("vecm_constant_full", digits: 3), and it is not compared with the
 published #num("vecm_ffr_constant", digits: 3).
 
 The standard errors of the adjustment coefficients are conditional on the
-cointegrating vector, and the tests are asymptotic on between
-#num("jo_n_train") and #num("jo_n_full") weekly observations of a panel that carries stale prices forward,
-so they are less exact than they look. Against the conditions fixed before the estimates, the replication holds for dollar prices: Shanghai
-adjusts within the published range and in no dollar specification do Brent and WTI adjust significantly, and the trace test finds rank one in
+cointegrating vector. The tests are asymptotic, on between
+#num("jo_n_train") and #num("jo_n_full") weekly observations of a panel that carries stale prices forward.
+The standard errors and the tests are therefore both less exact than they look. Against the conditions fixed before the estimates, the replication holds for dollar prices. Shanghai
+adjusts within the published range, Brent and WTI adjust significantly in no dollar specification, and the trace test finds rank one in
 #num("jo_levels_rank1") of the #num("jo_levels_specs"). In logarithms it finds rank one in only
 #num("jo_logs_rank1") of the #num("jo_logs_specs") specifications.
 
@@ -425,13 +431,13 @@ combination of daily and weekly data; the sample to
 #longdate("reconcile_end_replication")\; and the calendar. One such combination
 is a cell. In the first treatment of the calendar, the thesis's own panel keeps
 the days on which a market was closed as gaps and carries a price forward for at
-most #num("fill_cap") Shanghai trading days; the model is estimated on the
+most #num("fill_cap") Shanghai trading days. The model is estimated on the
 complete rows, and the rows that remain are treated as consecutive. In the
 second, the padded weekdays of the replication carry a price forward without
 limit.
 
-In brief: in this system of three series in dollar prices Shanghai adjusts at every order in
-#num("reconcile_cells_sc_all") of the #num("reconcile_cells") cells, the exception turns on a single week, and the
+In brief, in this system of three series in dollar prices, Shanghai adjusts at every order in
+#num("reconcile_cells_sc_all") of the #num("reconcile_cells") cells, and the exception turns on a single week. The
 sample and lag order of #cite(<di2021shanghai>, form: "prose"), with three series in place of theirs, reverse their
 pattern. The rest of the section shows each of these in turn, and then how far a bootstrap supports them.
 
@@ -547,8 +553,8 @@ The tests are asymptotic, and two checks bear on how far that can be trusted. Th
 residuals of the #num("reconcile_resid_series") equations in the #num("reconcile_cells", digits: 0) cells at the
 headline order are serially correlated at 5 per cent in
 #num("reconcile_resid_lb") of them by the Ljung and Box test, and show conditional
-heteroskedasticity in #num("reconcile_resid_arch") by the ARCH test, so a very small
-$p$-value is not read as strength.
+heteroskedasticity in #num("reconcile_resid_arch") by the ARCH test. A very small
+$p$-value is therefore not read as strength.
 
 A bootstrap of the likelihood-ratio test, which does not rely on the chi-squared approximation, draws
 #num("reconcile_boot_draws") samples from the restricted model in which Shanghai does not adjust. It is read first
@@ -557,14 +563,14 @@ Shanghai is below 5 per cent in #num("reconcile_boot_sig") of the #num("reconcil
 them daily. With independent resampling of the residuals it is below 5 per cent in
 #num("reconcile_boot_iid_sig"), at most #num("reconcile_boot_iid_max_sig", digits: 3) among them\; in the
 weekly cells these $p$-values exceed their chi-squared counterparts. The two differ because a long block
-inflates the distribution of the statistic: it does so on simulated series in which the null is true and the
-innovations are independent, and on these data the median of the
+inflates the distribution of the statistic. A long block has this effect on simulated series in which the null is true and the
+innovations are independent, a check that is kept with the code and not tabulated here (@app-code). On these data the median of the
 bootstrap statistic over the cells lies between
 #num("reconcile_boot_med_block_min", digits: 2) and
 #num("reconcile_boot_med_block_max", digits: 1), against between
 #num("reconcile_boot_med_iid_min", digits: 2) and
-#num("reconcile_boot_med_iid_max", digits: 2) with independent resampling, so its
-$p$-values are conservative there. The residuals here are serially correlated in some equations, where independent
+#num("reconcile_boot_med_iid_max", digits: 2) with independent resampling, so the
+$p$-values of the block bootstrap are conservative there. The residuals here are serially correlated in some equations, where independent
 resampling is not valid either, so neither is taken as the truth. In samples this short the test has little power,
 so a $p$-value above 5 per cent does not show that Shanghai does not adjust. In the weekly cell that holds the day
 the bootstrap $p$-value with independent resampling is #num("reconcile_boot_iid_p_kept", digits: 2) with the
@@ -584,10 +590,10 @@ In @fig-alpha-forest only one interval reaches zero: the weekly cell on the
 replication sample that keeps the day. That cell is the exception at all three
 orders. Its coefficient for Shanghai is
 #num("reconcile_alpha_sc_wk_kept", digits: 2), with a $p$-value of
-#num("reconcile_p_sc_wk_kept", digits: 2), and WTI, which does not adjust in the
+#num("reconcile_p_sc_wk_kept", digits: 2). WTI, which does not adjust in the
 replication, appears to adjust: its coefficient is
 #num("reconcile_alpha_wti_wk_kept", digits: 2), with a standard error of
-#num("reconcile_se_wti_wk_kept", digits: 2), and the weight of WTI in the
+#num("reconcile_se_wti_wk_kept", digits: 2). The weight of WTI in the
 cointegrating vector moves from #num("reconcile_beta_wti_wk_dropped", digits: 2)
 without the day to #num("reconcile_beta_wti_wk_kept", digits: 2) with it (standard errors
 #fixed(rc-row(("Weekly", "Replication", "Nulls preserved, day dropped"), "WTI").at(18), d: 2) and
@@ -608,7 +614,7 @@ that carry it takes the outlier out without changing the spacing. With the
 dummies the coefficient for Shanghai is #num("reconcile_dummy_alpha_sc", digits: 2),
 with a standard error of #num("reconcile_dummy_se_sc", digits: 2) and a $p$-value
 of #num("reconcile_dummy_p_sc", digits: 3), which is the largest of the three
-orders, and the smallest $p$-value for Brent and WTI is
+orders. The smallest $p$-value for Brent and WTI is
 #num("reconcile_dummy_p_others_min", digits: 2). The pre-break window
 of the headline test starts on #longdate("sample_start") and so contains this day. The
 thesis's own panels keep it in the levels models, and the estimates that span it are
@@ -617,11 +623,11 @@ reported beside the same estimates without it, except the rolling windows of
 
 Three further arms test what the dollar model left out. In logarithms, on the
 cells without the day, Shanghai is significant in #num("reconcile_logs_sc") of the
-#num("reconcile_logs_runs") runs, and the exceptions are runs of the weekly cells
+#num("reconcile_logs_runs") runs. The exceptions are runs of the weekly cells
 on the replication sample, as in the previous section: every run on the short
 sample and every daily run is significant. With Shanghai in yuan and Brent and
 WTI in dollars, a mixed system that the trace test mostly finds full rank, it is
-significant in #num("reconcile_yuan_sc") of #num("reconcile_yuan_runs") runs; the
+significant in #num("reconcile_yuan_sc") of #num("reconcile_yuan_runs") runs. The
 exceptions are runs of the weekly cell that holds the day, and runs of the weekly
 short-sample cell with the thesis's calendar at fewer than two lagged differences.
 At three lagged differences, as in the study of #cite(<di2021shanghai>, form: "prose"), the weekly cell that holds
@@ -632,8 +638,8 @@ the day gives a $p$-value for Shanghai of #num("reconcile_k3_p_sc_kept", digits:
 
 A last check puts the model closer to the study of #cite(<di2021shanghai>, form: "prose"). The padded daily rows
 of the short sample number #num("reconcile_di_n"), as in that study, though not
-necessarily on the same days. On them, with
-two cointegrating relations and up to three lagged differences, the likelihood-ratio
+necessarily on the same days. On them the model is estimated with
+two cointegrating relations imposed and up to three lagged differences. The likelihood-ratio
 test that a series does not adjust in either relation has a $p$-value for
 Shanghai whose largest value over the four orders is
 #num("reconcile_di_sc_p_max", digits: 4), and the smallest value for Brent and WTI is
@@ -642,7 +648,7 @@ other two does, which is the reverse of the pattern they report. Neither the ran
 the lag order explains the disagreement. In the cells at the headline order
 neither Brent nor WTI adjusts significantly in #num("reconcile_others_cells") of
 the #num("reconcile_cells"). WTI adjusts in the two daily cells on the short
-sample, as #cite(<di2021shanghai>, form: "prose") found, and Brent in neither, although its $p$-value is at the line in one; both adjust in the daily cell on the
+sample, as #cite(<di2021shanghai>, form: "prose") found, and Brent in neither, although its $p$-value is at the line in one. Both adjust in the daily cell on the
 replication sample that holds the day, and WTI in the weekly one.
 
 // The bootstrap at the block length: the cells below 5 per cent are all daily (T23).
@@ -658,10 +664,10 @@ frequency, the sample, the calendar, the rank or the lag order makes Shanghai st
 adjusting once the one day is dealt with. Logarithms and yuan add a few weekly
 runs in which it does not, listed above. What remains is what the data held here
 do not allow: the other series of the study of #cite(<di2021shanghai>, form: "prose"), such as the OPEC basket and
-Dubai, which are not in the archive and for which a free daily source was not
+Dubai. They are not in the archive, and no free daily source for them was
 available to this thesis. At the block length set in advance, which is read first, the bootstrap puts Shanghai's adjustment below
-5 per cent in #num("reconcile_boot_sig") of the #num("reconcile_boot_cells") cells, all of them daily: in no weekly
-cell, the replication's own included, is it significant on that reading. With independent resampling it is below
+5 per cent in #num("reconcile_boot_sig") of the #num("reconcile_boot_cells") cells, all of them daily. On that reading it is significant in no weekly
+cell, the replication's own included. With independent resampling it is below
 5 per cent in #num("reconcile_boot_iid_sig"). How firmly Shanghai adjusts therefore depends on the frequency and
 on which resampling is read.
 
@@ -726,7 +732,7 @@ table gives the estimates at the order it picks in each.
     align: (left, left, left) + (right,) * 6,
     table.header(
       repeat: true,
-      [Frequency], [Day], [Order], [Obs.], [Rank],
+      [Frequency], [#longdate("wti_negative_settlement")], [Order], [Obs.], [Rank],
       [$alpha$, Shanghai], [$p$], [$p$, Brent], [$p$, WTI],
     ),
     ..pw-cells.map(pw-lines).flatten(),
@@ -764,8 +770,8 @@ With the small-sample factor of Reinsel and Ahn, rank three is found in
 #num("prewar_rank3_specs_ra") under the levels-autoregression reading of its lag
 count and in #num("prewar_rank3_specs_hr") under the other, and rank one in
 #num("prewar_rank1_specs_ra") and #num("prewar_rank1_specs_hr") respectively. Full rank would make
-the three prices stationary in levels, and the unit-root tests of @sec-integration do not support that; the
-Zivot--Andrews rejections there favour a trend with a break, not a stationary level. They found
+the three prices stationary in levels, and the unit-root tests of @sec-integration do not support that. The
+Zivot--Andrews rejections there favour a trend with a break, not a stationary level. The unit-root tests found
 #num("ur_rep_lev_i1") of the #num("ur_rep_lev_series") price series, one of them
 Shanghai SC in yuan, I(1) over the replication window. On the thesis's own panels, in logarithms and over the full sample, the rule finds
 the series I(1) in #num("ur_own_i1", digits: 0) of #num("ur_own_series", digits: 0) combinations and ambiguous in the rest, and
@@ -776,8 +782,8 @@ are therefore those of a model with one relation imposed where the test finds
 three, and describe that relation. They rest on the same asymptotic tests as the
 replication, and no bootstrap of these likelihood-ratio tests has been run. In the daily headline
 cell the residuals of the Shanghai equation before the war are serially correlated, and its adjustment
-rests on a vector that the roll days help to determine; both are examined with the headline test
-(@sec-postbreak). The comparison across the closure keeps the day, as fixed in advance, and two facts of the cells
+rests on a vector that the roll days help to determine. Both are examined with the headline test
+(@sec-postbreak). The comparison across the closure keeps the day, as fixed in advance. Two facts of the cells
 it uses matter for reading it: in the weekly cell Shanghai shows no adjustment before the closure for the closure to
 remove, and in the daily cell Brent and WTI adjust beside it.
 
@@ -804,10 +810,11 @@ The Gregory--Hansen test rejects the null of no cointegration on the ADF statist
 in all #cnt("gh_specs_reject_adf") of #cnt("gh_specs") specifications and on the
 $Z_t$ statistic in #cnt("gh_specs_reject_zt"). That says the spread is
 stationary over #nums.at("sample_start").slice(0, 4) to #nums.at("sample_end").slice(0, 4) as a whole, as it would be if the prices were cointegrated or, as the full rank of the pre-war section
-allows, stationary themselves, and nothing about the closure: the trimming leaves out the last rows of the sample, so the range of dates tried ends before it, on
+allows, stationary themselves. The test result says nothing about the closure. The trimming leaves out the last rows of the
+sample, so the range of dates tried ends before the closure, on
 #longdate("gh_range_last_daily") for daily data and #longdate("gh_range_last_weekly")
-for weekly, so none of the #num("bc_gh_rows") dates the search picks in its headline
-cells can lie within #num("bc_near_days") days of an event of 2026, and none does. The
+for weekly. None of the #num("bc_gh_rows") dates the search picks in its headline
+cells can therefore lie within #num("bc_near_days") days of an event of 2026, and none does. The
 two statistics put the break of the daily headline cell on
 #longdate("gh_head_daily_c_adf_date") and #longdate("gh_head_daily_c_zt_date").
 
@@ -820,9 +827,9 @@ against critical values simulated for the persistence of that cell
 (#num("bp_ar_supf_rejects_daily_t05") of the five). The weekly headline cell is weaker: at 15 per cent trimming it rejects against
 #num("bp_head_weekly_t15_supf_rejects") of the five with white-noise values but
 #num("bp_ar_supf_rejects_weekly_t15") with those for its persistence. The mean of the
-spread was therefore not constant over #nums.at("sample_start").slice(0, 4) to #nums.at("sample_end").slice(0, 4), but how many times it moved is less
+spread was therefore not constant over #nums.at("sample_start").slice(0, 4) to #nums.at("sample_end").slice(0, 4). How many times it moved is less
 clear, since the criterion is expected to choose too many breaks in so persistent a
-series and the intervals of the earlier breaks overlap (@fig-break-dates). The first break of the daily headline cell,
+series, and the intervals of the earlier breaks overlap (@fig-break-dates). The first break of the daily headline cell,
 on #isolong(nums.bp_head_daily_t05_dates.split(",").first()), is a roll date of both the
 Brent and the Shanghai contracts, and the weekly breaks on
 #isolong(nums.bp_head_weekly_t05_dates.split(",").at(1)) are the day on which WTI settled
@@ -835,34 +842,35 @@ below zero.
 ))
 Only the 5 per cent search places a break near the closure: at 15 and 10 per cent a regime short enough
 to hold it is below the minimum length. In the headline cell the interval of the last break reaches the closure, only at its edge, in three of those four coarser searches. At 5 per cent each of the #num("bp_cells_t05")
-cells places one break within #num("bc_near_days") days of an event of 2026, but not all
-follow the closure: #num("bc_bp_after_n") fall #num("bc_bp_after_min") to
-#num("bc_bp_after_max") days on or after #longdate("break_date") and #num("bc_bp_before_n")
+cells places one break within #num("bc_near_days") days of an event of 2026, but not all of the breaks
+follow the closure. Of them, #num("bc_bp_after_n") fall #num("bc_bp_after_min") to
+#num("bc_bp_after_max") days on or after #longdate("break_date"), and #num("bc_bp_before_n")
 fall before it, by #num("bc_bp_before_min") to #num("bc_bp_before_max") days, which no
 response to the closure can explain. In the daily headline cell the break is on
 #isolong(bd-last), #((iso(bd-last) - iso(nums.break_date)).days()) days after the closure,
 with an interval from #isolong(bd-cell.at(9)) to #isolong(bd-cell.at(10)), and the mean
-of the spread rises by \$#fixed(bd-cell.at(11), d: 2) a barrel, a descriptive figure; @sec-validation reports how the same search dates a documented event.
+of the spread rises by \$#fixed(bd-cell.at(11), d: 2) a barrel, a descriptive figure. @sec-validation reports how the same search dates a documented event.
 
 #block(breakable: false)[#figure(
   image("figures/F04_spread_breaks.svg", width: 80%),
   caption: [The daily spread in the headline cell (dollar prices, the day on which WTI
     settled below zero kept), with the breaks of the 5 per cent search as lines with
     90 per cent bands and the mean of each regime. The breaks of the 15 and 10 per cent
-    searches are markers along the top, 2026 events are marked, and roll dates form the
-    rug along the bottom. The lower panel is the last 270 days.],
+    searches are markers along the top, and roll dates form the
+    rug along the bottom. The dashed lines are the candidate dates of @tab-chronology: the start of the military operations
+    on 28 February 2026, the closure on 2 March, the ceasefire on 8 April and the memorandum on 18 June. The lower panel is the last 270 days.],
 ) <fig-break-dates>]
 
 At the known date the test needs no search. The mean of the daily spread from the
 closure is \$#num("cl_shift_daily", digits: 2) a barrel above that of the last 250 rows
 (@tab-shift). Read against the normal, that has $z = #num("cl_z_daily", digits: 1)$, which would
-be strong evidence, but a $z$ with 60 lags on so few rows rejects #whole(t26-head("Daily", "last 250 rows", 60).at(15)) per cent of the time when
+be strong evidence. A $z$ with 60 lags on so few rows, however, rejects #whole(t26-head("Daily", "last 250 rows", 60).at(15)) per cent of the time when
 nothing moved, and #whole(t26-head("Weekly", "last 50 rows", 12).at(15)) per cent of the
-weekly ones at 12 lags. Against a reference simulated for each reading the rise against the recent past is borderline: below 5 per
+weekly ones at 12 lags. Against a reference simulated for each reading, the rise against the recent past is borderline: below 5 per
 cent at the shorter bandwidth against the last 250 and 500 daily rows and the last 50 weeks, and above it at
 the longer bandwidth and against the last 100 weeks (@tab-shift gives every reading). The rise is not distinguishable from nothing against all pre-war
 rows, where it is \$#num("cl_shift_all_daily", digits: 2). Of the two sub-windows, the stretch from the closure to the ceasefire, #num("cl_sub_n_early_daily", digits: 0) days
-and #num("cl_sub_n_early_weekly", digits: 0) weeks, is too short to show a shift at either frequency or to rule one out, and the
+and #num("cl_sub_n_early_weekly", digits: 0) weeks, is too short to show a shift at either frequency or to rule one out. The
 stretch after the ceasefire, the longer of the two, shows one on weekly data and is at the line on daily data
 (@tab-shift).
 
@@ -905,10 +913,10 @@ closure's, all in one episode between #longdate("cl_placebo_first_daily") and
 shift at any pre-war date is \$#num("cl_placebo_max_shift_daily", digits: 2) daily and
 \$#num("cl_placebo_max_shift_weekly", digits: 2) weekly, against
 \$#num("cl_shift_daily", digits: 2) and \$#num("cl_shift_weekly", digits: 2). The rise
-exceeds the shift at every pre-war date tested, and its $z$ is no better than borderline because the spread became
+exceeds the shift at every pre-war date tested. Its $z$ is no better than borderline because the spread became
 #num("cl_ratio_daily", digits: 1) times as noisy after the closure as the pre-war
-residuals were, a rise that its 90 per cent interval, from #num("cl_ratio_lo_daily", digits: 1)
-to #num("cl_ratio_hi_daily", digits: 1), does not put down to chance.
+residuals were. The 90 per cent interval of that ratio, from #num("cl_ratio_lo_daily", digits: 1)
+to #num("cl_ratio_hi_daily", digits: 1), does not put the rise in noise down to chance.
 
 #let cal = csv("tables/T27_closure_calibration.csv").slice(1)
 // T27, one row per scenario. Columns: 0 frequency, 3 scenario, 9 share with a break near the
@@ -919,23 +927,23 @@ to #num("cl_ratio_hi_daily", digits: 1), does not put down to chance.
 A break near the closure is weak evidence beside the shift. With the noise as loud as the
 data show, the search places one near the closure in
 #cal-share("Daily", "no shift, noisier") per cent of simulated daily series and
-#cal-share("Weekly", "no shift, noisier") per cent of weekly ones when nothing moved, so
-a break there is only #num("cl_lr_noisy_daily", digits: 1) and
+#cal-share("Weekly", "no shift, noisier") per cent of weekly ones when nothing moved.
+A break there is therefore only #num("cl_lr_noisy_daily", digits: 1) and
 #num("cl_lr_noisy_weekly", digits: 1) times as likely if the mean moved
 (@sec-break-calibration). The shift survives the removal
 of the Shanghai roll gaps, and the stationarity both searches rest on is supported and not
 proved (@sec-break-premises).
 
 The mean of the constructed spread was higher after the closure by an amount that
-depends on the baseline, but the noise rose with it, and against the reference for that
-noise the rise is borderline against the recent baselines and absent against all pre-war rows.
+depends on the baseline, but the noise rose with it. Against the reference for that
+noise, the rise is borderline against the recent baselines and absent against all pre-war rows.
 The reading that the mean rose at the closure would be refuted if the rise against the
 recent past were no larger than the shifts at dates with no event. It is larger than
 every one of them in dollars and matched in $z$ by one episode in #nums.at("cl_placebo_first_daily").slice(0, 4), so it is not
 refuted, and not established either. WTI carries a weight of
 #num("bp_spread_daily_wti", digits: 2) daily and #num("bp_spread_weekly_wti", digits: 2)
 weekly in the spread, against #num("bp_spread_daily_sc", digits: 2) and
-#num("bp_spread_weekly_sc", digits: 2) for Shanghai, so a rise says that Brent rose against
+#num("bp_spread_weekly_sc", digits: 2) for Shanghai. A rise therefore says that Brent rose against
 the other two prices together, not that Shanghai changed relative to them. These weights come from the static regression that
 constructs the spread and carry no standard error that supports inference.
 These results do not measure the speed of adjustment or show that the market
@@ -963,17 +971,17 @@ In the daily headline cell the Bai--Perron search places a break on #longdate("v
 cent interval of both holds the date (@tab-validation). A break that close is not rare when nothing
 moved. With the mean of the spread left unchanged at the date and noise fitted to the data, the same
 search puts one within #num("bc_near_days") days of it in #num("v22_null_daily_t15_pct", digits: 1) and
-#num("v22_null_daily_t10_pct", digits: 1) per cent of simulated series, against
-#num("v22_found_daily_t15_pct", digits: 1) and #num("v22_found_daily_t10_pct", digits: 1) per cent when
-the simulated series carry the breaks the search found, including the one near the date (the simulation's standard error is at most
-#num("v22_null_se_max_pct", digits: 1) and #num("v22_found_se_max_pct", digits: 1) points on the two rates),
-so the hit is about #num("v22_lr_daily_t15", digits: 0) times as likely if a break is there. That is
+#num("v22_null_daily_t10_pct", digits: 1) per cent of simulated series. When the simulated series carry the breaks the search found, including the one
+near the date, the rates are #num("v22_found_daily_t15_pct", digits: 1) and
+#num("v22_found_daily_t10_pct", digits: 1) per cent (the simulation's standard error is at most
+#num("v22_null_se_max_pct", digits: 1) and #num("v22_found_se_max_pct", digits: 1) points on the two rates).
+The hit is therefore about #num("v22_lr_daily_t15", digits: 0) times as likely if a break is there. That is
 moderate evidence and no more. At 5 per cent trimming, the search that sees the
 closure of 2026, the nearest break is #num("v22_bp_daily_t05_days") days from the date, and the weekly
 headline cell has none within #num("bc_near_days") days at any trimming. Of the #num("v22_bp_cells") cells of
 frequency, calendar, currency and trimming, #num("v22_bp_near_cells") have a break within #num("bc_near_days")
 days, among them every daily cell in yuan, #num("v22_bp_daily_cny_days_min") to
-#num("v22_bp_daily_cny_days_max") days before the invasion, but the cells share one sample and are not that
+#num("v22_bp_daily_cny_days_max") days before the invasion. The cells share one sample, however, and are not that
 many confirmations.
 
 #let v22-rows = (
@@ -1006,14 +1014,14 @@ many confirmations.
 
 No Gregory--Hansen specification dates a break within #num("bc_near_days") days of the invasion. Of the
 #num("v22_gh_specs") specifications of each frequency, the nearest dates fall #num("v22_gh_daily_adf_days") to #num("v22_gh_daily_zt_days") days after it on daily data
-and #num("v22_gh_weekly_zt_days") to #num("v22_gh_weekly_adf_days") on weekly data, and the dates of the whole search cover only
+and #num("v22_gh_weekly_zt_days") to #num("v22_gh_weekly_adf_days") on weekly data. The dates of the whole search cover only
 #num("v22_gh_daily_zt_covered_pct", digits: 0) to #num("v22_gh_daily_adf_covered_pct", digits: 0) and
 #num("v22_gh_weekly_zt_covered_pct", digits: 0) to #num("v22_gh_weekly_adf_covered_pct", digits: 0) per cent
-of their ranges, because they pile up on a few dates, so that failing to find the event is weak evidence
+of their ranges, because they pile up on a few dates, so failing to find the event is weak evidence
 against the search as well. The method can date the invasion, then, but not reliably: within
 #num("v22_bp_daily_t15_days") days in the daily dollar cell at the two coarser trimmings, within days in several others, and neither at the finest
 trimming in that cell nor in the weekly one. The finest is the only trimming that places a break near the
-closure of 2026, so the dates found there are not to be read as a response to it: on a documented event the
+closure of 2026, so the dates found there are not to be read as a response to it. On a documented event the
 same search misses the date in the headline cell at that trimming.
 
 // T30, one row per published figure and specification. Columns: 0 table, 1 quantity, 2 series, 4 ours,
@@ -1029,16 +1037,16 @@ The replication takes Brent spot, the dollar price of the euro and a gold index 
 Liao and Wang, on the days all three are quoted. It gives their sample exactly, 1,514 rows through the day of
 the invasion and 939 after it #cite(<liao2026smooth>). At a lag of #num("v22_lags") in all three tests,
 #num("v22_rep_t2_ok") of the #num("v22_rep_t2_total") statistics of their unit-root table are reproduced to the
-decimals they print, though that lag was found by searching for the one that reproduces their level statistics,
-so this checks the data and the tests and not the choice of lag. With a constant and
+decimals they print, though that lag was found by searching for the one that reproduces their level statistics.
+This therefore checks the data and the tests, not the choice of lag. With a constant and
 #num("v22_johansen_lags") lagged differences their three trace statistics are reproduced as well, so
 that the sequential rule gives one cointegrating relation, as theirs does; their critical values are not the
 asymptotic ones used here. Their estimated coefficients are not reproduced (@tab-validation-replication):
 none of the #num("v22_rep_t4_total") free coefficients matches at the lag that reproduces the trace
-statistics, and no lag from 0 to #num("v22_baseline_lag_max") reproduces them together; only
+statistics, and no lag from 0 to #num("v22_baseline_lag_max") reproduces them together. Only
 #num("v22_rep_t4_pairs_ok") of the #num("v22_rep_t4_pairs_total") pairs of coefficient and lag round to the
-published figure. The data and the tests of the order of integration and of the rank are reproduced and the
-estimates are not, for a reason these results cannot identify, so the replication neither supports nor
+published figure. The data and the tests of the order of integration and of the rank are reproduced, and the
+estimates are not, for a reason these results cannot identify. The replication therefore neither supports nor
 contradicts the adjustment estimates of this thesis.
 
 #block(breakable: false)[#figure(
@@ -1141,7 +1149,7 @@ after the closure is #fixed(nums.at("head_se_post_daily"), d: 3), against #fixed
 it, so that a window this short cannot reliably tell a fall to zero from no fall at all. The estimate after the closure is
 #fixed(nums.at("head_alpha_post_daily"), d: 3), so the fall estimated is the whole of the adjustment before the closure, and it
 gives only $z = #fixed(nums.at("head_z_daily"), d: 2)$. The coefficient before the closure is itself fragile: with a dummy on every
-roll day it falls to #fixed(nums.at("review_roll_a_alpha_pre"), d: 3), so the test is read within the convention of unadjusted
+roll day it falls to #fixed(nums.at("review_roll_a_alpha_pre"), d: 3). The test is therefore read within the convention of unadjusted
 front-line levels, and the checks at the end of this section examine that.
 
 #block(breakable: false)[#figure(
@@ -1178,9 +1186,11 @@ front-line levels, and the checks at the end of this section examine that.
 
 In the window before the closure every series adjusts to the relation (the likelihood-ratio $p$-values of
 @tab-postbreak-model). In the window after it the coefficients of Shanghai and of Brent are not distinguishable from zero
-and that of WTI is. The relation is not the same in the two windows. Shanghai's coefficient in the cointegrating vector,
-normalised on Brent, is #fixed(spec-head.at(17), d: 2) before the closure and #fixed(spec-head.at(18), d: 2) after it, so
-the two coefficients of adjustment are the speeds of different relations, and a coefficient near zero after the closure may
+and that of WTI is. The two readings in the table need not agree, because the standard error takes the estimated vector as given and the
+likelihood-ratio test does not: Brent's coefficient after the closure is about twice its standard error, yet the test does not
+reject. The relation is not the same in the two windows. Shanghai's coefficient in the cointegrating vector,
+normalised on Brent, is #fixed(spec-head.at(17), d: 2) before the closure and #fixed(spec-head.at(18), d: 2) after it.
+The two coefficients of adjustment are therefore the speeds of different relations, and a coefficient near zero after the closure may
 mean that Shanghai hardly enters the relation and not that it does not respond. These coefficients of the vector carry no standard error here. With the vector held at its pre-war value
 the coefficient after the closure is #fixed(nums.at("head_common_alpha_post_daily"), d: 3) (standard error
 #fixed(nums.at("head_common_se_post_daily"), d: 3)), with $z = #num("head_common_z_daily", digits: 2)$ and a one-sided
@@ -1190,7 +1200,7 @@ statement is made about the direction of adjustment across the two windows, beca
 @tab-postbreak-specs gives the test in every specification searched. Of the #num("head_specs_daily", digits: 0) daily
 specifications, #num("head_rejected_daily", digits: 0) reject at 5 per cent. All of them use fewer than two lagged differences, and none of the specifications with two or more does; none is the
 headline, and two of the others lie at the margin of rejection. The headline order of two lagged differences is that of
-the replication, which was itself chosen after a preliminary run (@sec-posthoc), and neither criterion selects it here: the
+the replication, which was itself chosen after a preliminary run (@sec-posthoc), and neither criterion selects it here. The
 Schwarz criterion picks #picked("Pre-war", 26) before the closure and #picked("Post-break", 26) after it, and the Akaike
 criterion picks #picked("Pre-war", 27) before and #picked("Post-break", 27) after. Only an order that both windows estimate has a row: zero to two lagged differences, and in the headline cell the
 orders the criteria select after the closure. The Schwarz order before the closure is not among them, so the
@@ -1198,9 +1208,9 @@ pre-registered rule applied to the pre-war window has no row. With the negative 
 reject ($p = #fixed(sic-dropped-row.at(13), d: 3)$). The two specifications at the margin are the Schwarz order after the
 closure and the Akaike order. With the vector held at its pre-war value
 #spec.filter(r => r.at(0) == "Daily" and r.at(23) == "true").len() of the daily specifications reject, both with the day
-dropped and with fewer lagged differences. None of the #num("head_specs_weekly", digits: 0) weekly comparisons that are not thin rejects (they count both pre-war calendars, where the rank table above counts the weekly specifications after the closure),
-and they carry no information: the weekly sample after the closure has #num("split_n_post_weekly", digits: 0) rows and the
-standard error of the headline weekly coefficient after it is #fixed(nums.at("head_se_post_weekly"), d: 2). The rows are
+dropped and with fewer lagged differences. None of the #num("head_specs_weekly", digits: 0) weekly comparisons that are not thin rejects (they count both pre-war calendars, where the count of ranks earlier in this section takes
+the weekly specifications after the closure). These weekly comparisons carry no information: the weekly sample after the closure has
+#num("split_n_post_weekly", digits: 0) rows, and the standard error of the headline weekly coefficient after it is #fixed(nums.at("head_se_post_weekly"), d: 2). The rows are
 not corrected for the number of specifications tried, and none is picked.
 
 #block(breakable: true)[#figure(
@@ -1239,18 +1249,18 @@ not corrected for the number of specifications tried, and none is picked.
 The data do not show the spread correcting more slowly after the closure. Its slope $rho$ is
 #with-se(vm-row("Pre-war", "Shanghai SC, USD").at(21), vm-row("Pre-war", "Shanghai SC, USD").at(22)) before and
 #with-se(vm-row("Post-break", "Shanghai SC, USD").at(21), vm-row("Post-break", "Shanghai SC, USD").at(22)) after, a
-half-life of #fixed(nums.at("head_half_life_pre_daily"), d: 1) days against #fixed(nums.at("head_half_life_post_daily"), d: 1),
-and the 90 per cent intervals overlap (#fixed(nums.at("head_half_life_lo_pre_daily"), d: 1) to
+half-life of #fixed(nums.at("head_half_life_pre_daily"), d: 1) days against #fixed(nums.at("head_half_life_post_daily"), d: 1).
+The 90 per cent intervals overlap (#fixed(nums.at("head_half_life_lo_pre_daily"), d: 1) to
 #fixed(nums.at("head_half_life_hi_pre_daily"), d: 1) and #fixed(nums.at("head_half_life_lo_post_daily"), d: 1) to
 #fixed(nums.at("head_half_life_hi_post_daily"), d: 1) days). The interval is that of the adjustment rate at the estimated vector, with its ends
 converted into half-lives, so
-it understates the uncertainty, and a half-life describes the response of the spread when nothing else moves.
+it understates the uncertainty. A half-life, moreover, describes the response of the spread when nothing else moves.
 Overlapping intervals do not show that the two half-lives are equal (@sec-inference). What the interval after the
 closure does exclude, at this level, is a half-life longer than #fixed(nums.at("head_half_life_hi_post_daily"), d: 1) days.
 
 With Shanghai priced in yuan the window before the war looks different and the window after it does not. Before the
 closure $hat(alpha)_"SC"$ is #fixed(nums.at("head_alpha_pre_cny_daily"), d: 3) with a standard error of
-#fixed(nums.at("head_se_pre_cny_daily"), d: 3), not distinguishable from zero, where in dollars it is positive at the usual standard error, a reading that the checks at the end of this section qualify; after
+#fixed(nums.at("head_se_pre_cny_daily"), d: 3), not distinguishable from zero, where in dollars it is positive at the usual standard error, a reading that the checks at the end of this section qualify. After
 the closure it is #fixed(nums.at("head_alpha_post_cny_daily"), d: 3) (#fixed(nums.at("head_se_post_cny_daily"), d: 3)). Since the adjustment before the closure is already indistinguishable from zero in yuan, there is no adjustment for the test to find lost. The
 test does not reject, with $z = #num("head_z_cny_daily", digits: 2)$ and
 $p = #num("head_p_cny_daily", digits: 2)$, and none of the #num("head_specs_cny_daily", digits: 0) daily or
@@ -1263,39 +1273,39 @@ units, because the exchange rate moves over the window, and neither currency is 
 The strong form of the law of one price, tested in dollars on each pair, bears little on the closure. In the headline
 specification the pairs with Shanghai are rejected in both windows, daily after the closure at
 $p = #num("lop_p_brent_shanghai_post_daily", digits: 3)$ with Brent and #num("lop_p_shanghai_wti_post_daily", digits: 3) with
-WTI, and Brent and WTI are rejected before the closure ($p = #num("lop_p_brent_wti_pre_daily", digits: 4)$) and not after it
+WTI. Brent and WTI are rejected before the closure ($p = #num("lop_p_brent_wti_pre_daily", digits: 4)$) and not after it
 ($p = #num("lop_p_brent_wti_post_daily", digits: 2)$). Across the specifications of both frequencies Brent and WTI are
 rejected in #num("lop_rejected_brent_wti_pre", digits: 0) of #num("lop_specs_pre", digits: 0) before the closure and
-#num("lop_rejected_brent_wti_post", digits: 0) of #num("lop_specs_post", digits: 0) after it; fewer rejections after the closure are expected from the shorter sample alone and are not read as a return to the law of one price. A rejection is a statement
+#num("lop_rejected_brent_wti_post", digits: 0) of #num("lop_specs_post", digits: 0) after it. Fewer rejections after the closure are expected from the shorter sample alone and are not read as a return to the law of one price. A rejection is a statement
 about the vector and not about whether the pair is cointegrated (@sec-split).
 
-Four checks, added after the headline was estimated (@sec-posthoc), each first reproduce it and then vary one thing.
+Five checks, added after the headline was estimated (@sec-posthoc), each first reproduce it and then vary one thing.
 
 *Residuals.* The headline specification is not the best specified of those searched. Its residuals for Shanghai before the war are
-serially correlated (Ljung and Box, ten lags, $p = #num("review_lb_pre_headline", digits: 4)$), so the pre-war standard
-error is the usual one at a specification that does not describe its own residuals, and all #num("review_resid_rejects", digits: 0)
+serially correlated (Ljung and Box, ten lags, $p = #num("review_lb_pre_headline", digits: 4)$). The pre-war standard
+error is therefore the usual one at a specification that does not describe its own residuals, and all #num("review_resid_rejects", digits: 0)
 daily specifications that reject have residuals of that kind. Of the #num("review_resid_clean", digits: 0) whose residuals
-are white in both windows, #num("review_resid_clean_rejects", digits: 0) rejects; the highest order, with
+are white in both windows, #num("review_resid_clean_rejects", digits: 0) rejects. The highest order, with
 #num("review_highest_order", digits: 0) lagged differences, gives $z = #fixed(nums.at("review_highest_z"), d: 3)$
 ($p = #fixed(nums.at("review_highest_p"), d: 3)$), at the margin.
 
 *Standard errors.* White's standard errors, which allow the variance of the
 shock to move with the regressors, are larger after the closure (#fixed(nums.at("review_se_post_white"), d: 3) against
-#fixed(nums.at("head_se_post_daily"), d: 3)) and lower the headline statistic to #fixed(nums.at("review_z_white_headline"), d: 2)\;
-they do not allow for serial correlation.
+#fixed(nums.at("head_se_post_daily"), d: 3)) and lower the headline statistic to #fixed(nums.at("review_z_white_headline"), d: 2).
+They do not allow for serial correlation.
 
 *Main contract.* Taking Shanghai from its most active contract instead of the nearest gives
 $z = #fixed(nums.at("review_main_z"), d: 2)$ at the headline order.
 
 *Split date.* Moving the split date by each of the shifts tried,
 from #num("review_split_shift_min", digits: 0) to #num("review_split_shift_max", digits: 0) trading days (a negative number is earlier),
-never rejects at the headline order ($z$ from #fixed(nums.at("review_split_z_min"), d: 2) to #fixed(nums.at("review_split_z_max"), d: 2)), but
-#num("review_split_rejects", digits: 0) of the #num("review_split_cells", digits: 0) cells over three orders reject, none of
+never rejects at the headline order ($z$ from #fixed(nums.at("review_split_z_min"), d: 2) to #fixed(nums.at("review_split_z_max"), d: 2)). Of the
+#num("review_split_cells", digits: 0) cells over three orders, however, #num("review_split_rejects", digits: 0) reject, none of
 them at the headline order.
 
-The roll days matter more. The series are unadjusted front-line levels, so each steps on the day a contract rolls. A dummy on every roll day, in the
+*Roll days.* The roll days matter more. The series are unadjusted front-line levels, so each steps on the day a contract rolls. A dummy on every roll day, in the
 estimation of the cointegrating vector and in the regression, does not make the test reject ($z = #fixed(nums.at("review_roll_a_z"), d: 2)$),
-and nor does any other choice of roll days, but it changes what is compared. Shanghai's weight in the pre-war vector shrinks towards zero, from
+and nor does any other choice of roll days. The dummy does change what is compared, however. Shanghai's weight in the pre-war vector shrinks towards zero, from
 #fixed(nums.at("review_roll_none_beta_pre"), d: 2) to #fixed(nums.at("review_roll_a_beta_pre"), d: 2), and its pre-war adjustment
 from #fixed(nums.at("review_roll_none_alpha_pre"), d: 3) to #fixed(nums.at("review_roll_a_alpha_pre"), d: 3). The same number of
 dummies on days that are not roll days leave it at #fixed(nums.at("review_placebo_alpha_pre"), d: 3), with a 90 per cent range of
@@ -1303,7 +1313,7 @@ dummies on days that are not roll days leave it at #fixed(nums.at("review_placeb
 #num("review_placebo_draws", digits: 0) draws is as low. With each window's vector held at its headline value the dummies leave the pre-war
 adjustment at #fixed(nums.at("review_roll_held_alpha_pre"), d: 3). The adjustment coefficient is a sum over rows divided
 by another sum. The roll days make up #share-pct("review_share_rows_any") per cent of the rows and contribute
-#share-pct("review_share_num_any") per cent of the first sum, about their share, so before the war they do not drive the
+#share-pct("review_share_num_any") per cent of the first sum, about their share. Before the war, then, they do not drive the
 regression: it is the vector that they shape. After the closure the dummies do move the regression itself: with each
 window's vector held, the estimate
 rises from #fixed(nums.at("review_roll_none_alpha_post"), d: 3) to #fixed(nums.at("review_roll_held_alpha_post"), d: 3) and the statistic falls
@@ -1322,13 +1332,13 @@ many days as that sample, #num("rolling_width", digits: 0), and the windows are 
 #num("rolling_step", digits: 0) days apart, so that consecutive windows share half their days. With the cointegrating vector
 re-estimated in each window the coefficient runs from #fixed(nums.at("rolling_prewar_alpha_min")) to
 #fixed(nums.at("rolling_prewar_alpha_max")) over the #num("rolling_prewar_windows", digits: 0) windows that end before the
-closure, against #fixed(nums.at("head_alpha_pre_daily"), d: 3) on the whole of that period, and the
+closure, against #fixed(nums.at("head_alpha_pre_daily"), d: 3) on the whole of that period. The
 #num("rolling_level_pct", digits: 0) per cent band from blocks lies wholly above zero in #num("rolling_prewar_positive", digits: 0)
-of them. The window that is the sample after the closure gives #fixed(nums.at("rolling_last_alpha"), d: 3), with a band from
+of those windows. The window that is the sample after the closure gives #fixed(nums.at("rolling_last_alpha"), d: 3), with a band from
 #fixed(nums.at("rolling_last_lo"), d: 3) to #fixed(nums.at("rolling_last_hi"), d: 3), and #num("rolling_prewar_below_last", digits: 0)
-of the earlier windows have an estimate as low or lower. With the vector held at its value before the war the coefficient
+of the earlier windows have an estimate as low or lower. With the vector held at its value before the war, the coefficient
 runs from #fixed(nums.at("rolling_prewar_alpha_min_fixed")) to #fixed(nums.at("rolling_prewar_alpha_max_fixed")) before the
-closure, the last window gives #fixed(nums.at("rolling_last_alpha_fixed"), d: 3), with a band from
+closure. With the vector held, the last window gives #fixed(nums.at("rolling_last_alpha_fixed"), d: 3), with a band from
 #fixed(nums.at("rolling_last_lo_fixed"), d: 3) to #fixed(nums.at("rolling_last_hi_fixed"), d: 3), and
 #num("rolling_prewar_below_last_fixed", digits: 0) of the earlier windows are as low or lower.
 
@@ -1347,22 +1357,23 @@ closure, the last window gives #fixed(nums.at("rolling_last_alpha_fixed"), d: 3)
 These are descriptions and not tests. The windows overlap, so the points are not independent, and each band is that of its
 window alone, so the figure is not read for a trend. Of the #num("rolling_windows", digits: 0) windows,
 #num("rolling_straddling", digits: 0) straddle the closure and mix the two periods, and the last is the only one wholly after
-it, so the estimate after the closure is descriptive and rests on #num("rolling_width", digits: 0) days; and
-#num("rolling_negative_day", digits: 0) hold #longdate("wti_negative_settlement"), the day on which WTI settled below zero,
-and are marked. One relation is imposed in
-every window, although the trace test before the war does not support it (@sec-prewar), and the bands are the bootstrap's
+it, so the estimate after the closure is descriptive and rests on #num("rolling_width", digits: 0) days. The
+#num("rolling_negative_day", digits: 0) windows that hold #longdate("wti_negative_settlement"), the day on which WTI settled
+below zero, are marked. One relation is imposed in
+every window, although the trace test before the war does not support it (@sec-prewar). The bands are the bootstrap's
 because the standard error of each estimate is conditional on the vector. A window of this length cannot tell a fall in
-adjustment from the variation that is there without one, so the figure is read beside the headline comparison of adjustment
+adjustment from the variation that is there without one. The figure is therefore read beside the headline comparison of adjustment
 before and after the closure (@sec-postbreak) and not in place of it.
 
 == The Band of Inaction <sec-band>
 
 The window before the war supports the pre-registered reading of the threshold model, but only weakly, and the band
-it estimates cannot be read as a measured cost of arbitrage. Linearity is rejected at the 5 per cent level at every one of the #num("tar_daily_delays", digits: 0) delays of the daily headline cell and at every one of the #num("tar_weekly_delays", digits: 0) delays of the weekly one, the larger of the $p$-values of the two bootstraps, one simulating the spread as stationary and one as a random walk, being at most
+it estimates cannot be read as a measured cost of arbitrage. Linearity is rejected at the 5 per cent level at every one of the #num("tar_daily_delays", digits: 0) delays of the daily headline cell and at every one of the #num("tar_weekly_delays", digits: 0) delays of the weekly one. Two bootstraps are run, one simulating the spread as
+stationary and one as a random walk, and the larger of their $p$-values is at most
 #num("tar_daily_p_sup_wald_max") and #num("tar_weekly_p_sup_wald_max"). At the headline delay both cells show the
 signature of a partial unit root. The statistic on the slope inside the band, $t_1 = #num("tar_daily_t_in", digits: 2)$
 daily and $#num("tar_weekly_t_in", digits: 2)$ weekly, does not reject a unit root (bootstrap
-$p = #num("tar_daily_p_t_in", digits: 2)$ and $#num("tar_weekly_p_t_in", digits: 2)$), and the statistic outside it,
+$p = #num("tar_daily_p_t_in", digits: 2)$ and $#num("tar_weekly_p_t_in", digits: 2)$). The statistic outside it,
 $t_2 = #num("tar_daily_t_out", digits: 2)$ and $#num("tar_weekly_t_out", digits: 2)$, rejects it
 ($p = #num("tar_daily_p_t_out", digits: 3)$ and $#num("tar_weekly_p_t_out", digits: 3)$). How far that reading holds
 depends on the delay: the outside slope rejects at #num("tar_daily_t_out_sig", digits: 0) of the
@@ -1371,7 +1382,7 @@ depends on the delay: the outside slope rejects at #num("tar_daily_t_out_sig", d
 
 At the headline delay, a delay of #num("tar_headline_m", digits: 0) observation, the estimated threshold is \$#num("tar_daily_lam", digits: 2) a barrel on daily data, which is
 #num("tar_daily_lam_pct", digits: 2) per cent of the mean Brent price of \$#num("tar_mean_brent", digits: 1) in the
-window, and \$#num("tar_weekly_lam", digits: 2) on weekly data, so the band of inaction runs from minus to plus that
+window, and \$#num("tar_weekly_lam", digits: 2) on weekly data. The band of inaction runs from minus to plus that
 amount (@fig-band). The 90 per cent interval of the daily threshold is \$#num("tar_daily_lo", digits: 2) to
 \$#num("tar_daily_hi", digits: 2) with independent draws and \$#num("tar_daily_lo_block", digits: 2) to
 \$#num("tar_daily_hi_block", digits: 2) with blocks, and that of the weekly threshold \$#num("tar_weekly_lo", digits: 2)
@@ -1383,7 +1394,7 @@ to \$#num("tar_weekly_hi", digits: 2) and \$#num("tar_weekly_lo_block", digits: 
   caption: [The pre-war spread of the daily and weekly headline cells (dollar prices, the day on which WTI settled
     below zero kept), with the band of inaction at every delay in the left panels, the headline delay in colour, and
     the estimated threshold against the delay in the right panels. A hollow marker is an estimate pinned at the
-    trimming bound, the dark bar is the 90 per cent interval from independent draws and the grey bar the interval from
+    trimming bound, an arrow marks a value beyond the axis, the dark bar is the 90 per cent interval from independent draws and the grey bar the interval from
     blocks, and a dotted bar is an interval that rests on too many dropped draws to be reliable.],
 ) <fig-band>]
 
@@ -1391,7 +1402,7 @@ Three features limit what the band can be taken to show. First, the estimate is 
 trimming allows. It is pinned at the bound at #num("tar_daily_bound_headline", digits: 0) of the
 #num("tar_daily_delays", digits: 0) daily delays and #num("tar_weekly_bound_headline", digits: 0) of the
 #num("tar_weekly_delays", digits: 0) weekly ones in the headline cells, and in #num("tar_bound_specs", digits: 0) of the
-#num("tar_rows", digits: 0) specifications of all #num("tar_cells", digits: 0) cells, so that there the least-squares threshold is chosen by the
+#num("tar_rows", digits: 0) specifications of all #num("tar_cells", digits: 0) cells. In those specifications the least-squares threshold is chosen by the
 trimming rule and not by the data. Secondly, the threshold moves with the delay, from \$#num("tar_daily_lam_min", digits: 2)
 to \$#num("tar_daily_lam_max", digits: 2) a barrel on daily data and from \$#num("tar_weekly_lam_min", digits: 2) to
 \$#num("tar_weekly_lam_max", digits: 2) on weekly data. Thirdly, the model fitted to the weekly data at one delay is
@@ -1401,16 +1412,16 @@ interval at that delay is marked as not reliable. The unit-root step that preced
 either: the spread is ambiguous under the pre-registered unit-root rule in all #num("tar_ambiguous_cells", digits: 0)
 cells, so in none is it clearly stationary.
 
-The headline cell is one of four daily cells, and the bootstrap is also run on the other three: the cell that drops the
+The headline cell is one of four daily cells, and the bootstrap is also run on the other three. These are the cell that drops the
 day on which WTI settled below zero, and the two that price Shanghai crude in yuan, with and without that day
 (@tab-band-cells). At the headline delay the threshold runs from \$#num("tar_daily_usd_trimmed_lam", digits: 2) a barrel
 with the day dropped to \$#num("tar_daily_cny_trimmed_lam", digits: 2) in yuan with the day dropped, against the headline
-\$#num("tar_daily_lam", digits: 2), and at none of the #num("tar_daily_delays", digits: 0) delays of any of the four cells is the interval marked as not
+\$#num("tar_daily_lam", digits: 2). At none of the #num("tar_daily_delays", digits: 0) delays of any of the four cells is the interval marked as not
 reliable. The intervals from independent draws of the dollar cell that drops the day and of the yuan cell that keeps it
-lie wholly outside the headline interval, and the yuan cell that drops the day has an interval, \$#num("tar_daily_cny_trimmed_lo", digits: 2)
+lie wholly outside the headline interval. The yuan cell that drops the day has an interval, \$#num("tar_daily_cny_trimmed_lo", digits: 2)
 to \$#fixed(nums.at("tar_daily_cny_trimmed_hi")), that contains the headline estimate. The interval therefore says how
 well a threshold is determined within one specification. It does not say how far the threshold moves with the treatment
-of that day and with the currency, and the threshold before the war is better read as a range of dollars than as the
+of that day and with the currency. The threshold before the war is better read as a range of dollars than as the
 single value of the headline cell. The reading of a random walk inside the band does not survive dropping that
 day in dollars: in the dollar cell without it the slope inside the band rejects a unit root
 ($p = #num("tar_daily_usd_trimmed_p_t_in", digits: 3)$), while both yuan cells keep the reading
@@ -1431,7 +1442,7 @@ day in dollars: in the dollar cell without it the slope inside the band rejects 
     align: (left, left, right, right, right),
     table.header(
       repeat: true,
-      [Shanghai priced in], [Negative day], [Threshold (\$ a barrel)],
+      [Shanghai priced in], [#longdate("wti_negative_settlement")], [Threshold (\$ a barrel)],
       [Interval, independent draws], [Interval, blocks],
     ),
     ..(("USD", true), ("USD", false), ("CNY", true), ("CNY", false)).map(c => {
@@ -1453,8 +1464,8 @@ day in dollars: in the dollar cell without it the slope inside the band rejects 
 
 The same model is estimated on the daily spread after the closure. The spread is the deviation of Brent from the relation
 with Shanghai crude and WTI that is fitted on the days up to the end of the pre-war window and applied from
-#longdate("break_date") onwards, so that the threshold after the closure is in the same dollars per barrel as the one
-before it and the two can be compared. No weekly threshold is estimated after the closure: the window has
+#longdate("break_date") onwards. The threshold after the closure is then in the same dollars per barrel as the one
+before it, and the two can be compared. No weekly threshold is estimated after the closure: the window has
 #num("tarpost_weekly_nobs", digits: 0) weeks, and the smaller outer regime holds between
 #num("tarpost_weekly_outer_min", digits: 0) and #num("tarpost_weekly_outer_max", digits: 0) observations across the
 delays, too few for a three-regime model.
@@ -1473,12 +1484,14 @@ better than a linear one, and no threshold is identified there (@sec-threshold).
 outside the band, $t_2 = #num("tarpost_t_out", digits: 2)$ (bootstrap $p = #fixed(nums.at("tarpost_p_t_out"))$), does not
 reject a unit root there, and it rejects at only #num("tarpost_t_out_sig", digits: 0) of the
 #num("tarpost_delays", digits: 0) delays. Nor does the slope inside the band
-($p = #num("tarpost_p_t_in", digits: 2)$), so at the headline delay neither regime is shown to revert, where before
-the war the same delay showed a unit root inside the band and reversion outside it. The spread is also more dispersed after the closure, with a standard deviation of
+($p = #num("tarpost_p_t_in", digits: 2)$), so at the headline delay neither regime is shown to revert. This spread is the deviation from the pre-war relation. The spread
+of the relation re-estimated after the closure (@tab-postbreak-model) is a different series, and its estimated half-life is
+#fixed(nums.at("head_half_life_post_daily"), d: 1) days, so the two findings do not contradict each other. Before
+the war the same delay showed a unit root inside the band and reversion outside it. The spread from the pre-war relation is also more dispersed after the closure, with a standard deviation of
 \$#num("tarpost_spread_sd", digits: 2) against \$#num("tarpost_prewar_spread_sd", digits: 2) before it and a mean of
 \$#fixed(nums.at("tarpost_spread_mean")). Centring it on that mean leaves the threshold at
-\$#num("tarpost_rc_lam", digits: 2) at the headline delay, so the shift in the mean is not what raises it, but a higher
-threshold on a more dispersed spread is not by itself a higher cost of arbitrage.
+\$#num("tarpost_rc_lam", digits: 2) at the headline delay, so the shift in the mean is not what raises it. A higher
+threshold on a more dispersed spread, however, is not by itself a higher cost of arbitrage.
 
 // The dollar delays read on the standard applied to yuan (T32 headline arm, T33): a delay whose lower outer regime
 // after the closure is no larger than the weekly regimes that were set aside, or whose slope outside the band is
@@ -1529,12 +1542,13 @@ overlap. The intervals before the war are narrow, and the threshold there moves 
 interval does, so the test favours finding a widening more than the precision of either band supports.
 
 // T33, one row per currency and delay. Columns: 0 currency, 1 delay, 3 reliable, 4 and 5 the threshold before and
-// after the closure, 15 and 16 the interval before and 17 and 18 after (independent draws), 21 the claim on
-// independent draws, 28 the claim on blocks.
+// after the closure, 15 and 16 the interval before and 17 and 18 after (independent draws), 22 to 25 the same from
+// blocks, 21 the claim on independent draws, 28 the claim on blocks.
 #let cmp = csv("tables/T33_tar_comparison.csv").slice(1)
 #let yes(s) = if s == "true" [Yes] else [No]
 
-#block(breakable: true)[#figure(
+#figure(
+  placement: auto,
   text(size: 8pt, table(
     columns: 9,
     align: (left, right, right, right, right, right, left, left, left),
@@ -1547,9 +1561,9 @@ interval does, so the test favours finding a widening more than the precision of
       if r.at(0) == "USD" [Dollars] else [Yuan],
       r.at(1),
       fixed(r.at(4)),
-      span(r, 15, 16),
+      [#span(r, 15, 16) \ (#span(r, 22, 23))],
       fixed(r.at(5)),
-      span(r, 17, 18),
+      [#span(r, 17, 18) \ (#span(r, 24, 25))],
       yes(r.at(3)),
       yes(r.at(21)),
       yes(r.at(28)),
@@ -1557,23 +1571,23 @@ interval does, so the test favours finding a widening more than the precision of
     table.hline(),
   )),
   caption: [The band threshold before and after #longdate("break_date") at every delay of the daily spread, in dollars per barrel of
-    Brent, with the 90 per cent interval from independent draws. Reliable means that neither interval rests on more than
+    Brent, with the 90 per cent interval from independent draws and, beneath it in parentheses, from blocks. Reliable means that none of the four intervals of a row rests on more than
     #num("tar_unreliable_pct", digits: 0) per cent of dropped draws. A claim of widening needs a higher threshold after the
-    closure, intervals that do not overlap and both reliable, read on independent draws and on blocks.],
-) <tab-band-compare>]
+    closure, intervals that do not overlap and a reliable row, read on independent draws and on blocks.],
+) <tab-band-compare>
 
 In yuan the threshold at the headline delay is \$#num("tarpost_cny_lam_pre", digits: 2) before the closure and
 \$#num("tarpost_cny_lam", digits: 2) after it, a ratio of #num("tarpost_cny_ratio", digits: 2) against
 #num("tarpost_ratio", digits: 2) in dollars, and it is again higher at all #num("tarpost_cny_higher", digits: 0) delays.
 The evidence of a widening is weaker. The intervals from independent draws do not overlap at
-#num("tarpost_cny_widened", digits: 0) delays and those from blocks at #num("tarpost_cny_widened_block", digits: 0),
-the claim stands at #num("tarpost_cny_claim", digits: 0) and #num("tarpost_cny_claim_block", digits: 0), of which
-linearity is rejected at #band-post.at("CNY-claim") and #band-post.at("CNY-claim-block"), the interval
+#num("tarpost_cny_widened", digits: 0) delays and those from blocks at #num("tarpost_cny_widened_block", digits: 0).
+The claim stands at #num("tarpost_cny_claim", digits: 0) and #num("tarpost_cny_claim_block", digits: 0), of which
+linearity is rejected at #band-post.at("CNY-claim") and #band-post.at("CNY-claim-block"). The interval
 after the closure is marked as not reliable at #num("tarpost_cny_unreliable_delays", digits: 0) delays, and the estimate is
 pinned at the trimming bound at #num("tarpost_cny_bound_delays", digits: 0) delays. At the headline delay the claim stands on
 independent draws and not on blocks, but it rests on a lower outer regime that holds only
 #num("tarpost_cny_n_low", digits: 0) of the #num("tarpost_cny_nobs", digits: 0) observations, as few as the outer regimes for which the weekly model
-was set aside, and the same holds at every other delay where the claim stands in yuan, so none of them is counted as
+was set aside. The same holds at every other delay where the claim stands in yuan, so none of them is counted as
 evidence of a widening. In yuan the standard deviation of the spread
 rose from \$#num("tarpost_cny_prewar_spread_sd", digits: 2) to \$#num("tarpost_cny_spread_sd", digits: 2), less than in dollars, where it rose from
 \$#num("tarpost_prewar_spread_sd", digits: 2) to \$#num("tarpost_spread_sd", digits: 2).
@@ -1583,20 +1597,21 @@ blocks, and on the currency in which Shanghai crude is priced. The threshold is 
 both currencies, and in dollars the intervals are apart at most delays on independent draws. Counted only where the
 test of linearity shows a band at all, #band-post.at("USD-linear") of the #num("tarpost_delays", digits: 0), the claim
 stands in dollars at #band-post.at("USD-claim") of them on independent draws and #band-post.at("USD-claim-block") on blocks,
-and at #strict.claim and #strict.claim-block on the standard applied to yuan, never at the headline delay, and in yuan it rests on a thin regime. The thresholds describe how the spread behaved in
-each window and do not give the cost of arbitrage in dollars, and because the spread is also more dispersed after the closure,
+and at #strict.claim and #strict.claim-block on the standard applied to yuan. In dollars it never stands at the headline
+delay, and in yuan it rests on a thin regime. The thresholds describe how the spread behaved in
+each window and do not give the cost of arbitrage in dollars. Because the spread is also more dispersed after the closure,
 a higher threshold does not show that the cost of arbitrage rose. They are not read as a fragmentation of the market. In dollars the
 slope outside the band rejects a unit root after the closure at #num("tarpost_t_out_sig", digits: 0) of the
 #num("tarpost_delays", digits: 0) delays, though not at the headline delay. At one of them the slope is below minus one, as in yuan, so a gradually reverting
 outer regime is found at #strict.revert delays and not at the headline delay. In yuan it rejects at #num("tarpost_cny_t_out_sig", digits: 0) delays, but the lower
-outer regime is as thin at each of them as at the headline delay, and several of the slopes are below minus one, so that
+outer regime is as thin at each of them as at the headline delay. Several of the slopes are also below minus one, so that
 the fitted gap changes sign in each period, which is not a gradual reversion. The yuan estimates therefore cannot say
 whether the outer regime reverts.
 
 In short, the pre-war baseline is reproduced for dollar prices, with rank one in some specifications and not in
-others. In the three-series dollar system no difference between the earlier studies that the data here can test
-makes Shanghai stop adjusting once the day of the negative WTI price is dealt with, although on the bootstrap read
-first its adjustment is significant only in some daily cells, and the other series of the daily study are not
+others. In the three-series dollar system, no difference between the earlier studies that the data here can test
+makes Shanghai stop adjusting once the day of the negative WTI price is dealt with. On the bootstrap read
+first, however, its adjustment is significant only in some daily cells, and the other series of the daily study are not
 tested. The mean of the spread rose after the closure by an amount that is borderline against the noise. A fall in
 Shanghai's adjustment after the closure is not detectable in this sample. The threshold of the band is higher after
 the closure at every delay, but a band is identified after the closure at only some of them, and the claim that it

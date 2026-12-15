@@ -3,9 +3,9 @@
 = Literature Review <ch-literature>
 
 This chapter follows the question of whether the world crude oil market is one
-market from the 1991 to 1993 exchange over regionalisation (@sec-origins),
+market, from the 1991 to 1993 exchange over regionalisation (@sec-origins)
 through cointegration studies (@sec-wave), threshold models (@sec-thresholds)
-and structural-break tests (@sec-breaks-lit), to the two disputes over the
+and structural-break tests (@sec-breaks-lit). It then turns to the two disputes over the
 Shanghai contract before the closure and its use as a hedge (@sec-baselines), and
 ends with what the
 literature on the 2026 event leaves open (@sec-gap). Several of the sources were known to this thesis only from their abstracts, a working paper or a citing paper, and each such case is stated where it arises.
@@ -15,7 +15,7 @@ literature on the 2026 event leaves open (@sec-gap). Several of the sources were
 The question this thesis puts to the 2026 closure can be seen in the data of the
 paper that first tested it. The paper does not open from those data:
 #cite(<weiner1991pool>, form: "prose") begins from Adelman's "one great pool" and
-the policy cases that depend on it, and Saudi Light, a Gulf grade, is one panel
+the policy cases that depend on it. Saudi Light, a Gulf grade, is one panel
 of his tables. For that grade he reports the correlation of month-to-month
 changes in landed prices between January 1980 and March 1987: 0.20 between the
 United States and Japan, 0.52 between the United States and northern Europe, and
@@ -36,8 +36,8 @@ without trading so long as trade would become profitable when prices move
 had to come from prices.
 
 He used two tools. The first was the correlation of month-to-month percentage
-changes in landed prices, computed grade by grade so that differences in quality
-could not pass for regionalisation, and on changes rather than levels because
+changes in landed prices. It was computed grade by grade, so that differences in quality
+could not pass for regionalisation, and on changes rather than levels, because
 the serial correlation of levels made cross-region correlations uninformative
 #cite(<weiner1991pool>, form: "normal", supplement: [pp. 98--101]).
 He chose a monthly horizon, since transport takes two to four weeks and long-term contract
@@ -51,7 +51,7 @@ smaller than that cost when they do not, and estimates both that cost and the
 probability that the pair is regionalised
 #cite(<weiner1991pool>, form: "normal", supplement: [pp. 103--105]). He reports
 that on this measure 11 of 23 region pairs were in different markets more than
-half the time, and 19 of 23 at least a quarter of the time, and he was open
+half the time, and 19 of 23 at least a quarter of the time. He was also open
 about the limits of the estimates: the likelihood was often very flat, and at
 most 96 monthly observations could not separate nonlinear models sharply
 #cite(<weiner1991pool>, form: "normal", supplement: [p. 105]). His Table 2 as printed holds 20 pairs,
@@ -72,19 +72,19 @@ fragmented #cite(<weiner1991pool>, form: "normal", supplement: [p. 103]).
 
 #cite(<rodriguez1993test>, form: "prose") answered in a different framework.
 Following Adelman's comment on Weiner's paper, they argued that regionalisation
-matters for policy only if it gives sellers market power, and should therefore be
+matters for policy only if it gives sellers market power. Regionalisation should therefore, in their view, be
 judged by the antitrust definition of a market: the smallest group of products
 and the smallest area over which sellers could impose a significant and lasting
 price rise. They read Weiner as defining regionalisation by a lack of trade in
-specific crudes, a definition they, following Adelman, called tautological, and
+specific crudes, a definition that they, following Adelman, called tautological. They also
 held that treating each grade as its own product market made geographic markets
 look small by construction
 #cite(<rodriguez1993test>, form: "normal", supplement: [p. 122]).
 Weiner's own paper says that changes in trade flows cannot tell
 whether markets are unified and rests its evidence on prices, so the two accounts
-of his method differ; his reply does not take up the charge. Rodriguez and
+of his method differ. His reply does not take up the charge. Rodriguez and
 Williams tested instead whether four marker crudes, WTI, Brent, Alaska North Slope and Dubai, are cointegrated in the sense of
-Engle and Granger (#cite(<engle1987cointegration>, form: "year")), using the
+Engle and Granger (#cite(<engle1987cointegration>, form: "year")). Their test used the
 method of Johansen (#cite(<johansen1988statistical>, form: "year"),
 #cite(<johansen1991estimation>, form: "year")) on monthly spot prices from
 January 1982 to December 1992
@@ -100,8 +100,8 @@ there, which grade-by-grade comparisons cannot show
 costs were small against prices: moving Mexican Isthmus from northern Europe to
 the United States averaged 1.15 dollars a barrel against an average landed cost
 of 28.90, so that a 5 per cent rise in the United States price would make
-arbitrage likely, and other crudes could close the gap even where the one priced
-there could not, so that no regional supplier could profitably raise its price to
+arbitrage likely. Together with substitution between crudes, which could close the gap even where the one priced
+there could not, this meant, they argued, that no regional supplier could profitably raise its price to
 a consuming region on its own
 #cite(<rodriguez1993test>, form: "normal", supplement: [pp. 124--125]). They did
 not claim to show that producers lack global market power, noting that a cartel
@@ -112,7 +112,7 @@ could exploit even a single great pool
 long-run market-power question the antitrust framing poses, and took their result
 to imply long-run unity, but denied that this answered his own question. His
 original paper, he restated, was motivated by short-term policy issues in supply
-disruptions and energy security, for which the relevant market is the economic
+disruptions and energy security. For those, he argued, the relevant market is the economic
 market, an area in which prices move together through arbitrage, and not the
 antitrust market. A market that is unified in the long run says nothing about the
 short run, which is the horizon of energy-security decisions and is at most a few
@@ -165,10 +165,10 @@ market for imported crude is, and reports results that support Adelman's
 description. #cite(<gulen1997regionalization>, form: "prose") tested for
 cointegration among the prices of fifteen crudes between 1980 and 1995, grouped
 into three sets of similar quality, and concluded that the world crude market is
-unified; a follow-up on weekly data reached similar conclusions
+unified. A follow-up on weekly data reached similar conclusions
 #cite(<gulen1999further>, form: "normal"). Sauer, Gülen, Kleit and Liu, Chen and
 Wan are described from their published abstracts, which for Gülen and Kleit agree
-with how Plante and Strickler and Fattouh report them; the full texts were not
+with how Plante and Strickler and Fattouh report them. The full texts were not
 available to this thesis.
 
 Two later papers qualify that picture without overturning it.
@@ -189,23 +189,24 @@ relationship.
 
 The most recent contribution in this line changes the method as well as the data.
 #cite(<gronwald2024efficiency>, form: "prose") do not test for cointegration at
-all. They measure how far each of seven crude price series departs from a random
-walk, using the order of fractional integration, a measure of how long a shock to a price persists that equals
-one for a random walk, over rolling windows, and read similar
-behaviour across markets as integration. The degree of inefficiency rises in
+all. They measure, over rolling windows, how far each of seven crude price series departs from a random
+walk, and read similar behaviour across markets as integration.
+The measure is the order of fractional integration, which describes how long a shock to a price persists and equals
+one for a random walk. The degree of inefficiency rises in
 extreme episodes and differs markedly across regions before 2006 and converges
 afterwards. It is a departure from the
 cointegration framework that complements it, and it places the Persian Gulf
 among the regions examined.
 
 Read together, these papers share a limit that the 1993 exchange had already
-named. Their samples end before the 2026 closure, and the cointegration tests of
+named: the cointegration tests of
 Sauer and Gülen ask whether prices share a long-run relationship, not how fast
-they correct towards it, which is the substance of Weiner's objection; Kleit's
+they correct towards it, which is the substance of Weiner's objection. Kleit's
 arbitrage costs and the threshold model of Liu, Chen and Wan are the exceptions,
-and the sections that follow start from them. A relationship estimated over one
-long sample is also silent on whether it changed, which the next two sections
-address with models in which adjustment depends on the size of the price gap and
+and the sections that follow start from them. The samples of these papers end before the 2026
+closure, and a relationship estimated over one
+long sample is also silent on whether it changed. The next two sections
+address that with models in which adjustment depends on the size of the price gap, and
 with tests that allow the relationship to break.
 
 == Non-Linearity and Thresholds <sec-thresholds>
@@ -213,7 +214,7 @@ with tests that allow the relationship to break.
 A linear error-correction model pulls a price gap back at the same rate whatever
 its size. #cite(<balke1997threshold>, form: "prose") considered discontinuous
 adjustment: when adjustment has fixed costs, movement towards equilibrium need not be
-instantaneous or linear, and they let the equilibrium error follow a threshold
+instantaneous or linear. They let the equilibrium error follow a threshold
 autoregression that is mean-reverting outside a band and has a unit root inside
 it. It is close in logic to Weiner's switching regression: inside the band the
 gap is smaller than the cost of closing it, so nothing forces it to close.
@@ -246,9 +247,9 @@ lie in the last years of the sample, when differentials varied most
 #cite(<fattouh2010dynamics>, form: "normal").
 
 He suggests that the threshold may reflect transaction costs, including those
-of refining, and does not derive its size. Crudes of different quality do
-not compete directly, so their prices may evolve independently for a period, but
-he argued that they cannot diverge without bound: refiners would take heavy
+of refining, and does not derive its size. Crudes of different quality, he notes, do
+not compete directly, so their prices may evolve independently for a period.
+He argued, however, that they cannot diverge without bound: refiners would take heavy
 crude only if the discount to light crude compensates them for running less
 suitable feedstock #cite(<fattouh2010dynamics>, form: "normal").
 
@@ -272,15 +273,15 @@ costs and making arbitrage easier, so that adjustment is instantaneous.
 
 Two things follow for this thesis. The first is that his results give no clear expectation. Brent against Shanghai crude is a pair of different quality
 with an exchange-settled contract on each side. For light and heavy pairs
-Fattouh finds thresholds of about twelve to fifteen dollars; for WTI and Brent
+Fattouh finds thresholds of about twelve to fifteen dollars. For WTI and Brent
 and for WTI and Dubai, with contracts on both sides, he finds no threshold in the
-adjustment; and he says that his conclusion for pairs of different quality cannot
-be generalised. The thesis therefore holds no prior on the size of the band, and his thresholds are on bilateral differentials, whereas the band here is on a weighted combination of three prices, so their size is at most a guide to an order of magnitude. A
+adjustment. And he says that his conclusion for pairs of different quality cannot
+be generalised. The thesis therefore holds no prior on the size of the band. His thresholds are also on bilateral differentials, whereas the band here is on a weighted combination of three prices, so their size is at most a guide to an order of magnitude. A
 threshold of that order before the closure would give a band against which a
-post-closure estimate can be compared; none would leave no pre-war band to widen,
+post-closure estimate can be compared. No pre-war threshold at all would leave no band to widen,
 and the threshold stage could ask only whether one appears afterwards. The second
 is that a failure to find cointegration is ambiguous in a way the linear
-literature did not allow for: if adjustment is nonlinear, a linear test over a
+literature did not allow for. If adjustment is nonlinear, a linear test over a
 short sample may fail for want of power and say nothing about whether the market
 fragmented (@sec-power). That is why the threshold stage asks whether the band has widened,
 and not only whether prices cointegrate. Fattouh's sample ends in 2007, before the
@@ -294,15 +295,15 @@ relationship that appears to weaken, and the break literature has to be read
 against the threshold literature for that reason.
 #cite(<gregory1996residual>, form: "prose") extended residual-based tests of the
 null of no cointegration to allow one break of unknown date in the cointegrating
-relationship, as a shift in its level, a shift in its level with a non-breaking
-trend, or a shift in both level and slope, because an ordinary test loses power
-when the relationship has shifted. The multiple-break counterpart is due to Bai
+relationship, because an ordinary test loses power when the relationship has shifted.
+The break can be a shift in the level of the relationship, a shift in its level with a non-breaking
+trend, or a shift in both level and slope. The multiple-break counterpart is due to Bai
 and Perron (#cite(<bai1998estimating>, form: "year"),
 #cite(<bai2003computation>, form: "year")), who estimate several breaks at
 unknown dates in a linear model, with a minimum segment length and a limit on
 their number. Bai and Perron are cited for the method without a full reading.
 The post-break window is under a tenth of the sample, and a search with the usual
-trimming of 10 or 15 per cent cannot place a break in so short a tail: Gregory and
+trimming of 10 or 15 per cent cannot place a break in so short a tail. Gregory and
 Hansen search break dates from 15 to 85 per cent of the sample
 #cite(<gregory1996residual>, form: "normal"). The split at the closure is therefore
 fixed in advance and the searches are a check on whether other breaks exist
@@ -311,7 +312,7 @@ fixed in advance and the searches are a check on whether other breaks exist
 The oil applications are few.
 #cite(<caporin2019persistence>, form: "prose") tested WTI and Brent monthly
 from 2000 to 2017 with breaks allowed, and report two, in February 2011 and
-October 2014, around the rise of United States shale oil: the two benchmarks were
+October 2014, around the rise of United States shale oil. They find that the two benchmarks were
 cointegrated before the first, were not while the spread was wide, and had a
 new long-run relationship, which includes shale oil output, once it closed.
 They date breaks with unit-root tests that allow one and the test of Gregory
@@ -322,11 +323,11 @@ a break in or around 2008, after which their means and often their volatilities
 fell. The same breaks distort the tests. They flag
 a differential whenever some variant of the unit-root test fails to reject at 1
 per cent, which happens for 4 of 38 differentials built from daily data, three of
-them involving Urals with its short sample, and for 34 of 59 with monthly data;
-allowing a single break, and choosing the lag length by SIC, the test rejects in all of them
+them involving Urals with its short sample, and for 34 of 59 with monthly data.
+Allowing a single break, and choosing the lag length by SIC, the test rejects in all of them
 #cite(<plante2019closer>, form: "normal"). These are the figures of the working paper of
-2019, which was published as an article in 2021. Their break search uses the sequential
-test of Bai (#cite(<bai1997estimating>, form: "year")), with critical values from
+2019, which was published as an article in 2021. Their break search uses a sequential
+test @bai1997estimating, with critical values from
 #cite(<bai2003computation>, form: "prose") and a trimming parameter of 0.15. A break
 can therefore pass for the absence of mean reversion, which is the failure this
 thesis most needs to avoid.
@@ -335,7 +336,7 @@ thesis most needs to avoid.
 prices are cointegrated, and its title, which ends in the co-movement of weekly
 crude oil spot prices, places it with the cash-price literature. Yang and Zhou
 cite it with Plante and Strickler as work on cash and not futures prices
-#cite(<yang2020transmission>, form: "normal"), whereas Fanelli et al. cite it for
+#cite(<yang2020transmission>, form: "normal"). Fanelli et al., by contrast, cite it for
 Brent, Dubai and WTI being cointegrated, which they describe as futures prices
 #cite(<fanelli2026hmm>, form: "normal"). The paper was not available to this
 thesis and is known only through those citations.
@@ -349,7 +350,7 @@ parameters stay at their pre-intervention values, and one of whether they change
 smoothly. They set it against the test of
 #cite(<seo1998tests>, form: "prose") for structural change in an error-correction
 model, which allows at most one change and may lose power when the change is
-gradual, and against the kernel framework of Phillips and co-authors, which lets
+gradual. They also set it against the kernel framework of Phillips and co-authors, which lets
 the cointegrating matrix be an unknown function of time but tests a parametric
 null #cite(<liao2026smooth>, form: "normal"). They illustrate it with the
 invasion of Ukraine on 24 February 2022, and their results suggest that the relationship changed
@@ -357,8 +358,8 @@ smoothly after the invasion #cite(<liao2026smooth>, form: "normal"). Their
 simulations are a caution for a short post-intervention sample. In a simulated
 system of two series with one cointegrating relationship and 200
 post-intervention observations, the first test has an actual size of 0.101
-against a nominal 0.05 and power of 0.252 against the smooth change simulated,
-and the second a size of 0.084 and power of 0.127 against an abrupt break
+against a nominal 0.05 and power of 0.252 against the smooth change simulated.
+The second has a size of 0.084 and power of 0.127 against an abrupt break
 #cite(<liao2026smooth>, form: "normal"). These are rejection rates for tests of
 whether parameters are stable and whether a change is smooth, which cover the
 adjustment coefficients and the cointegrating vector together. They are not the power of a test of the rank or of
@@ -389,18 +390,18 @@ differ in frequency, sample and the set of series, so a disagreement between
 them cannot be attributed to any one of those. The Zanatta result also rests on a
 classification that is not clear-cut. His text reports p-values of the
 DF-GLS test of 0.0097 for Dubai and
-0.0191 for WTI and concludes that the series are non-stationary, while his Table
-3.2 lists DF-GLS p-values of 0.0496, 0.0237, 0.0478 and 0.0162 for Brent, WTI,
+0.0191 for WTI and concludes that the series are non-stationary. The table of results in
+that study, however, lists DF-GLS p-values of 0.0496, 0.0237, 0.0478 and 0.0162 for Brent, WTI,
 Shanghai and Dubai, all below 0.05
 #cite(<zanatta2025statarb>, form: "normal", supplement: [p. 44]). In his
 table the ADF and PP tests fail to reject and the KPSS test rejects for all four
-series, so the DF-GLS rejections conflict with them, and under the decision rule
+series, so the DF-GLS rejections conflict with them. Under the decision rule
 of @sec-rules the result would be reported as ambiguous.
 
 #cite(<fanelli2026hmm>, form: "prose") are explicit about what a cointegrating
 vector estimated over one sample assumes. In standard cointegration analysis, they
 write, the cointegrating vector is constant over time, whereas earlier work on
-Brent and WTI documents breaks in it and a dependence on the time window, so they
+Brent and WTI documents breaks in it and a dependence on the time window. They therefore
 model the spread as a regime-switching process whose hidden states stand for
 different market regimes. That is where their baseline meets
 this thesis: they allow for change through the dynamics of the spread, and this
@@ -443,7 +444,7 @@ data: the restriction that Shanghai's adjustment coefficient is zero is not
 rejected, so it is weakly exogenous, while it is rejected for Brent and WTI at the
 5 per cent level.
 
-#figure(
+#block(breakable: false)[#figure(
   table(
     columns: (auto, auto, 1fr, 1fr, 1fr),
     align: (left, left, left, left, left),
@@ -458,30 +459,30 @@ rejected, so it is weakly exogenous, while it is rejected for Brent and WTI at t
     relationship. Fanelli et al. report coefficients with standard errors in
     parentheses and three asterisks for significance at 1 per cent. Zhang et al.
     report the statistic of a test of $alpha = 0$ for each of two cointegrating
-    vectors, with a rejection at the 5 per cent level marked by their asterisk.
+    vectors, and the words state whether it rejects at the 5 per cent level.
     Yang and Zhou report significance of the error-correction term only.],
-) <tab-alpha>
+) <tab-alpha>]
 
 The studies differ in frequency, sample and calendar treatment, and each of the
 three differences can be separated from the others. Zhang et al. carry the previous
 trading day's observation forward where their nine series, from markets whose
 trading times differ, are missing a day, which is the unbounded and unflagged carrying that
 @ch-data does not allow #cite(<di2021shanghai>, form: "normal"). This thesis
-separates the three in the reconciliation of @ch-results, which also separates a
-fourth: the one day, #longdate("wti_negative_settlement"), on which the front-month WTI contract settled at a negative price, that the
-panel built to replicate the study of #cite(<fanelli2026hmm>, form: "prose") omits (@sec-panel) and this thesis keeps.
+separates the three in the reconciliation of @ch-results. That reconciliation also separates a
+fourth: the one day, #longdate("wti_negative_settlement"), on which the front-month WTI contract settled at a negative price. The
+panel built to replicate the study of #cite(<fanelli2026hmm>, form: "prose") omits that day (@sec-panel), and this thesis keeps it.
 
 The use of Shanghai crude as a hedge has been studied less.
 #cite(<ederington1979hedging>, form: "prose") set out the minimum-variance
 approach to hedging that later work follows, for futures markets that were new at
 the time. #cite(<di2021shanghai>, form: "prose") apply it to Shanghai crude with
 a time-varying ratio from a multivariate GARCH model, hedging the spot price of the
-Chinese grade Shengli, and report an effectiveness of #num("hedge_di_he_sc", digits: 2)
+Chinese grade Shengli. They report an effectiveness of #num("hedge_di_he_sc", digits: 2)
 for the Shanghai contract, #num("hedge_di_he_brent", digits: 2) for Brent futures
 and #num("hedge_di_he_wti", digits: 2) for WTI futures, so that Shanghai is the
 better hedge of a Chinese grade. Their data end in December 2019, before the
-closure, so their figures are a point of reference for the pre-war hedge, although their exposure is Shengli spot and not the contract itself,
-and say nothing about whether it changed. The tests of the value-at-risk model that @ch-risk
+closure. Their figures are therefore a point of reference for the pre-war hedge, although their exposure is Shengli spot and not the contract itself,
+and say nothing about whether the hedge's effectiveness changed. The tests of the value-at-risk model that @ch-risk
 applies, those of #cite(<kupiec1995techniques>, form: "prose") and
 #cite(<christoffersen1998evaluating>, form: "prose"), come from the literature on
 the validation of risk models and are set out in @sec-risk-background.
@@ -495,7 +496,7 @@ path into a monthly VAR of United States inflation and inflation expectations.
 The price is that of WTI, and Brent stood above it before the war.
 #cite(<dauphas2026bgvar>, form: "prose") follow the shock through a Bayesian
 global vector autoregression of fourteen economies, with the Brent price taken as
-given, and #cite(<mertzanis2026inflation>, form: "prose") follows United States
+given. #cite(<mertzanis2026inflation>, form: "prose") follows United States
 inflation compensation through the war with a chronology of news and daily market
 data. All three study the macroeconomic side of the shock, and none takes up
 whether the benchmarks still move together.

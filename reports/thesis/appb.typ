@@ -57,7 +57,7 @@ and #cal-share("Weekly", "no shift, noisier (total)") with the noise scaled to t
 spread). A break in the chosen partition is therefore #num("cl_lr_daily", digits: 0) and
 #num("cl_lr_weekly", digits: 0) times as likely if the mean moved as if nothing moved and
 the noise were unchanged, but only #num("cl_lr_noisy_daily", digits: 1) and
-#num("cl_lr_noisy_weekly", digits: 1) times as likely against the noise as observed: with
+#num("cl_lr_noisy_weekly", digits: 1) times as likely against the noise as observed. With
 that noise it does not by itself reject an unchanged mean, and the shift test, which needs
 no search, carries the evidence. The criterion uses nearly all five breaks
 (#fixed(cal-at("Daily", "no shift", 14), d: 1) on average daily), which makes its
@@ -75,9 +75,9 @@ The interval of the break date is about right when the noise is as it was, and s
 louder. Where the mean moved and the chosen partition has a break within #num("cl_window_days") days of the closure,
 the 90 per cent interval of that break holds the true date in #cal-whole("Daily", "shift", col: 12) and
 #cal-whole("Weekly", "shift", col: 12) per cent of those series, at a median distance of
-#num("cl_error_daily", digits: 0) and #num("cl_error_weekly", digits: 0) days, but in
+#num("cl_error_daily", digits: 0) and #num("cl_error_weekly", digits: 0) days. With the noise louder, however, the shares are
 #cal-whole("Daily", "shift, noisier", col: 12) and
-#cal-whole("Weekly", "shift, noisier", col: 12) per cent with the noise louder. Counted over all series, including those with no break near the closure,
+#cal-whole("Weekly", "shift, noisier", col: 12) per cent. Counted over all series, including those with no break near the closure,
 the shares are lower. The noise is gaussian, so
 volatility clustering is not reproduced and the false-alarm rates are, if anything, too low.
 
@@ -112,7 +112,7 @@ volatility clustering is not reproduced and the false-alarm rates are, if anythi
 The shift test of the headline cell has counterparts in the other cells of currency and
 calendar. Across the #num("cl_cells_daily") daily cells the simulated p-value is below 5 per
 cent against the last 250 rows in #num("cl_sig_recent_daily") of them, and against all
-pre-war rows in #num("cl_sig_all_daily"); across the weekly cells, in #num("cl_sig_recent_weekly")
+pre-war rows in #num("cl_sig_all_daily"). Across the weekly cells the counts are #num("cl_sig_recent_weekly")
 and #num("cl_sig_all_weekly").
 
 === Premises of the shift and of the search <sec-break-premises>
@@ -122,19 +122,19 @@ spread is stationary by the test of Phillips and Ouliaris in all
 #num("cc_eg_cells") cells, which takes no lag. By the test of Engle and Granger it is in
 #num("cc_eg_reject") of them when the lag is chosen by the Schwarz criterion but in only
 #num("cc_eg_reject_aic") when the Akaike criterion chooses it, which picks much longer
-lags. Neither test allows a break in a window in which the mean of the spread moves
-several times, so a rejection is the stronger result, and the premise is supported and
+lags. Neither test allows a break, and in this window the mean of the spread moves
+several times. A rejection is therefore the stronger result, and the premise is supported and
 not proved.
 
 The Shanghai contract rolled on the closure date with a gap of
 #num("cc_gap_closure_pct", digits: 1) per cent between the two contracts, and the
 #num("cc_rolls_after") rolls after it compound to #num("cc_gap_after_pct", digits: 1) per
-cent, all in the same direction, so the unadjusted Shanghai level is inflated after the
-closure and the spread lowered. With those gaps taken out the shift against all pre-war
+cent, all in the same direction. The unadjusted Shanghai level is therefore inflated after the
+closure, and the spread lowered. With those gaps taken out the shift against all pre-war
 rows is \$#num("cc_adj_shift_all_daily", digits: 2) daily and
 \$#num("cc_adj_shift_all_weekly", digits: 2) weekly, where it was
-\$#num("cc_unadj_shift_all_daily", digits: 2) and \$#num("cc_unadj_shift_all_weekly", digits: 2),
-and against the last 250 rows (50 weeks) it is \$#num("cc_adj_shift_daily", digits: 2) and
+\$#num("cc_unadj_shift_all_daily", digits: 2) and \$#num("cc_unadj_shift_all_weekly", digits: 2).
+With the gaps taken out, against the last 250 rows (50 weeks) it is \$#num("cc_adj_shift_daily", digits: 2) and
 \$#num("cc_adj_shift_weekly", digits: 2), where it was \$#num("cc_unadj_shift_daily", digits: 2)
 and \$#num("cc_unadj_shift_weekly", digits: 2). The shift is therefore not a roll artefact of
 the Shanghai leg, and the baseline still decides its size. The nearest break of the 5 per
@@ -144,19 +144,19 @@ cent search is still within #num("bc_near_days") days of the closure in
 moves. In the daily headline cell it is on
 #isolong(t29-head("Daily", "SC roll-adjusted").at(12)),
 #from-closure(int(t29-head("Daily", "SC roll-adjusted").at(13))) the closure, where it was
-#isolong(t29-head("Daily", "unadjusted").at(12)); in the weekly one it is on
+#isolong(t29-head("Daily", "unadjusted").at(12)). In the weekly one it is on
 #isolong(t29-head("Weekly", "SC roll-adjusted").at(12)), where it was
 #isolong(t29-head("Weekly", "unadjusted").at(12)). The date of a break near the closure is
-therefore not to be read closely. The series for Brent and WTI are spliced front-month series and the gap
-at one of their rolls cannot be told from the market's move on the day, so they are not
+therefore not to be read closely. The series for Brent and WTI are spliced front-month series, and the gap
+at one of their rolls cannot be told from the market's move on the day. They are therefore not
 adjusted, and an artefact in either is not excluded.
 
 == Sweeps of the Specification <sec-sweeps>
 
 A reader can ask six things of the headline test: whether it depends on where the sample starts, on the date
 of the break, on the cutoff, on the currency, on the frequency, and on how the gaps in the calendar are
-filled. Three were varied in the course of the analysis, the date of the break, the currency and the
-frequency, and the calendar was treated in two ways in the estimates the headline rests on. The start of the sample and the cutoff were not varied,
+filled. Three were varied in the course of the analysis: the date of the break, the currency and the
+frequency. The calendar was treated in two ways in the estimates the headline rests on. The start of the sample and the cutoff were not varied,
 and neither was the cap on forward-filling. @tab-sweeps gives what was done for each and where it is
 reported, each result beside the headline and none in its place.
 
@@ -183,7 +183,7 @@ reported, each result beside the headline and none in its place.
 ) <tab-sweeps>
 
 The start of the sample, the cutoff and the cap on forward-filling were not varied. Each is a constant of the
-configuration that every stage reads, so a sweep would rebuild every table for each value and keep the results apart from the published
+configuration that every stage reads. A sweep would therefore rebuild every table for each value and keep the results apart from the published
 ones, and the thesis has no module that does so. The cutoff is the most important of the three. The window after
 the closure ends on #longdate("sample_end"), so a later cutoff would lengthen it, and what a longer window
 would show is left to further work.

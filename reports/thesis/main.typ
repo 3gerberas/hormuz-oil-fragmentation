@@ -59,10 +59,13 @@ Hanoi, November 2026
 #set align(left)
 #set par(justify: true, first-line-indent: 1.5em)
 
-#heading(outlined: false, numbering: none)[Acknowledgements]
+// The public copy skips this page until the text is written: drop the condition then.
+#if not public [
+  #heading(outlined: false, numbering: none)[Acknowledgements]
 
-// TODO S7 (Thu 12 Nov)
-#phs[#text(fill: luma(110))[_Placeholder: the acknowledgements, written in the final week._]]
+  // TODO S7 (Thu 12 Nov)
+  #phs[#text(fill: luma(110))[_Placeholder: the acknowledgements, written in the final week._]]
+]
 
 #heading(outlined: false, numbering: none)[Abstract]
 
@@ -89,22 +92,23 @@ The speed at which Shanghai crude corrects departures from its long-run relation
 detectably lower after the closure (on daily data the statistic comparing that speed before and after the closure is
 $z = #num("head_z_daily", digits: 2)$, with one-sided $p = #num("head_p_daily", digits: 2)$), although #cnt("head_rejected_daily") of the
 #cnt("head_specs_daily") daily specifications tried do reject at 5 per cent. The threshold of the band within which arbitrage does
-not act is higher after the closure at #cnt("tarpost_higher") of #cnt("tarpost_delays") delays, a delay being the number of periods
-with which the market is allowed to respond to the gap, but the evidence that the band widened does not hold at the delay fixed in
-advance. Under the rule fixed in advance it holds at #cnt("tarpost_claim") of the delays on one way of resampling
-and #cnt("tarpost_claim_block") on the other, but a band is detected after the closure at only
-#band-post.at("USD-linear") of the #cnt("tarpost_delays") delays, and of those it holds at #band-post.at("USD-claim") and
+not act is higher after the closure at #cnt("tarpost_higher") of #cnt("tarpost_delays") delays (a delay is the number of periods
+with which the market is allowed to respond to the gap), on a spread that is itself more dispersed. The evidence that the band
+widened, however, is incomplete. The rule fixed in advance, together with a condition of reliability added later, is met at
+#cnt("tarpost_claim") of the delays on one way of resampling and #cnt("tarpost_claim_block") on the other, and not at the
+delay fixed in advance. A band is detected after the closure at only
+#band-post.at("USD-linear") of the #cnt("tarpost_delays") delays, and of those the claim holds at #band-post.at("USD-claim") and
 #band-post.at("USD-claim-block"). The cointegrating rank is lower after the closure, but it falls from full rank, which stationary series would also
 produce, and the comparison is descriptive. The thesis therefore does not claim that the market fragmented, and a window of
 #num("desc_n_post") daily sessions is too short to show that it stayed integrated.
 
 The risk results part company. The minimum-variance hedge of Shanghai crude with Brent futures removed little of
-the variance of its daily return before the closure or after it, and no fall in its effectiveness was detected, but a value-at-risk model fitted before the closure was exceeded more often than
-its level allows, on the loss tails of both a refiner and a holder of crude at 95 per cent and for a refiner at
-99 per cent, and a refiner that held the 95 per cent expected shortfall estimated before the closure as a buffer fell
+the variance of its daily return before the closure or after it, and no fall in its effectiveness was detected. A value-at-risk model fitted before the closure, however, was exceeded more often than
+its level allows: on the loss tails of both a refiner and a holder of crude at 95 per cent, and for a refiner at
+99 per cent. A refiner that held the 95 per cent expected shortfall estimated before the closure as a buffer fell
 short of the expected shortfall after the closure by \$#num("bt_brent_unhedged_95_rise_es_extra_usd", digits: 2) a barrel
 (interval \$#num("bt_brent_unhedged_95_rise_es_extra_usd_lo", digits: 2) to \$#num("bt_brent_unhedged_95_rise_es_extra_usd_hi", digits: 2)). The refiner's tail was added after the planned date of
-the analysis freeze.
+the analysis freeze, from which no new analysis was to be run.
 
 #v(0.5em)
 _Keywords_: Strait of Hormuz, crude oil, cointegration, structural break, threshold autoregression, Shanghai
